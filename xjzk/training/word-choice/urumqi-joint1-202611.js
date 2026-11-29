@@ -60,7 +60,7 @@ window.joint1WordChoice = {
     {
       "text": "researcher",
       "forms": {
-        "noun": "researcher"
+        "noun": "researcher", "nounPlural": "researchers"
       }
     },
     {

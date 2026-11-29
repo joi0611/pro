@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
   <title>中考英语选词填空训练系统 | 新疆学生无限进步</title>
   <style>
@@ -1770,6 +1770,160 @@
       .word-home-card { transition: none; }
       html { scroll-behavior: auto !important; }
     }
+
+    .mobile-chain-nav, .mobile-article-title { display: none; }
+
+    @media (max-width: 760px) {
+      .word-library-hero { gap: 7px; padding-block: 10px; }
+      .word-library-hero p { margin-block: 4px; line-height: 1.4; font-size: 13px; }
+      .word-home-progress-card { margin-block: 8px; }
+      .word-home-progress-card::before, .word-home-progress-card::after { display: none; }
+      .lesson-group-title { margin-block: 10px 5px; }
+      .word-library-hero h2 { margin-block: 4px; font-size: 23px; line-height: 1.25; }
+      .word-library-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .word-library-tool { min-height: 44px; }
+      .word-home-progress-card { padding: 12px; gap: 8px; }
+      .word-home-progress-icon { display: none; }
+      .lesson-group-title h3 { font-size: 17px !important; }
+      .lesson-group .word-home-card {
+        grid-template-columns: 30px minmax(0, 1fr) 92px;
+        min-height: 0;
+        gap: 7px;
+        margin-bottom: 5px;
+        padding: 3px 6px 3px 0;
+        border-radius: 8px;
+      }
+      .word-home-index { min-height: 42px; font-size: 14px; }
+      .word-home-badges { min-height: 0; }
+      .word-home-badges:empty { display: none; }
+      .word-home-card .official-exam-badge, .word-home-card .latest-update-badge {
+        min-height: 0;
+        padding: 1px 6px;
+        font-size: 10px;
+      }
+      .word-home-main > strong { margin: 0; font-size: 14px; }
+      .word-home-main > small { margin: 0; font-size: 11px; line-height: 1.3; }
+
+      body.training-active:not(.reading-mode):not(.locked) { overflow: hidden; }
+      body.training-active:not(.reading-mode):not(.locked) .app {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100dvh;
+        max-width: none;
+        margin: 0;
+        padding: env(safe-area-inset-top) 8px env(safe-area-inset-bottom);
+        display: grid;
+        grid-template-rows: auto minmax(0, 1fr) auto;
+        gap: 5px;
+      }
+      body.training-active:not(.reading-mode):not(.locked) .workbook-site-header,
+      body.training-active:not(.reading-mode):not(.locked) .site-footer,
+      body.training-active:not(.reading-mode):not(.locked) .app > header { display: none !important; }
+      body.training-active:not(.reading-mode):not(.locked) .mobile-article-title {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 8px;
+        align-items: center;
+        color: #32224b;
+        padding-top: 4px;
+      }
+      .mobile-article-title strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .mobile-article-title button, .mobile-chain-nav button {
+        min-height: 44px;
+        padding: 4px 9px;
+        border: 1px solid #d8c9ee;
+        border-radius: 7px;
+        color: #4e2a99;
+        background: #fff;
+        font: inherit;
+        font-size: 13px;
+      }
+      body.training-active:not(.reading-mode):not(.locked) .main-grid {
+        grid-row: 2;
+        display: block;
+        min-height: 0;
+        overflow: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        margin: 0;
+      }
+      body.training-active:not(.reading-mode):not(.locked) .main-grid > .panel { margin: 0; padding: 9px; }
+      body.training-active:not(.reading-mode):not(.locked) .main-grid > .panel > h2 { display: none; }
+      body.training-active:not(.reading-mode):not(.locked) .source-badge { margin: 0 0 6px; font-size: 11px; }
+      body.training-active:not(.reading-mode):not(.locked) .passage { padding: 0; font-size: 15px; line-height: 1.48; }
+      body.training-active:not(.reading-mode):not(.locked) .passage br + br { display: none; }
+      body.training-active:not(.reading-mode):not(.locked) .blank-wrap { gap: 2px; }
+      body.training-active:not(.reading-mode):not(.locked) .later-btn {
+        min-width: 24px; min-height: 26px; width: 24px; height: 26px; padding: 0; font-size: 12px;
+      }
+      body.training-active:not(.reading-mode):not(.locked) .blank { min-width: 0; min-height: 28px; padding: 1px 5px; font-size: 12px; line-height: 1.25; }
+      body.training-active:not(.reading-mode):not(.locked) .toolbar {
+        grid-row: 3;
+        position: static;
+        min-height: 0;
+        max-height: 46dvh;
+        overflow: auto;
+        overscroll-behavior: contain;
+        margin: 0;
+        padding: 6px;
+        border: 1px solid #ded0f2;
+        border-radius: 11px 11px 0 0;
+        background: #fff;
+        box-shadow: 0 -5px 16px #3e236515;
+      }
+      body.training-active:not(.reading-mode):not(.locked) .mobile-chain-nav {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto auto;
+        gap: 4px;
+        align-items: center;
+        margin-bottom: 4px;
+      }
+      .mobile-chain-nav { position: sticky; top: 0; z-index: 2; background: #fff; }
+      .mobile-chain-nav strong { text-align: center; font-size: 13px; }
+      .mobile-chain-nav button:disabled { opacity: .45; }
+      body.training-active:not(.reading-mode):not(.locked) .toolbar-head {
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 4px;
+        margin: 0 0 4px;
+      }
+      body.training-active:not(.reading-mode):not(.locked) .toolbar-head h2 { font-size: 13px; margin: 0; }
+      body.training-active:not(.reading-mode):not(.locked) .toolbar-head .btn { min-height: 40px; padding: 4px 7px; font-size: 12px; }
+      body.training-active:not(.reading-mode):not(.locked) .word-bank { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+      body.training-active:not(.reading-mode):not(.locked) .word { min-height: 44px; padding: 4px 5px; }
+      body.training-active:not(.reading-mode):not(.locked) .word .term { font-size: 14px; overflow-wrap: anywhere; }
+      body.training-active:not(.reading-mode):not(.locked) .word .tag { font-size: 10px; }
+      body.training-active:not(.reading-mode):not(.locked) .word.dim { display: none; }
+      body.training-active:not(.reading-mode):not(.locked) .toolbar:has(.inline-pos-panel) > :is(.toolbar-head, .word-bank),
+      body.training-active:not(.reading-mode):not(.locked) .toolbar:has(#transformModal.show) > :is(.toolbar-head, .word-bank) { display: none; }
+      body.training-active:not(.reading-mode):not(.locked) .toolbar .inline-pos-panel {
+        position: static;
+        width: auto;
+        max-width: none;
+        padding: 6px;
+        transform: none;
+      }
+      body.training-active:not(.reading-mode):not(.locked) .inline-pos-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+      body.training-active:not(.reading-mode):not(.locked) .inline-pos-grid .choice { min-height: 44px; padding: 4px 2px; }
+      body.training-active:not(.reading-mode):not(.locked) .toolbar #transformModal.show { display: block; position: static; padding: 0; background: none; }
+      body.training-active:not(.reading-mode):not(.locked) #transformModal .modal {
+        width: auto;
+        max-width: none;
+        max-height: none;
+        padding: 7px;
+        box-shadow: none;
+      }
+      body.training-active:not(.reading-mode):not(.locked) #transformModal .rule { min-height: 44px; padding: 4px 7px; font-size: 14px; line-height: 1.3; }
+      body.training-active:not(.reading-mode):not(.locked) #transformModal h3 { margin-block: 0 4px; font-size: 16px; }
+      body.training-active:not(.reading-mode):not(.locked) #transformHint { font-size: 12px; line-height: 1.4; }
+      body.training-active:not(.reading-mode):not(.locked) .rule-options { gap: 4px; margin-top: 5px; }
+      body.training-active:not(.reading-mode):not(.locked) .feedback-card { padding: 8px 10px; }
+      body.training-active:not(.reading-mode):not(.locked) .analysis-row { padding: 8px; line-height: 1.45; }
+      body.training-active:not(.reading-mode):not(.locked) .formula-box { margin-top: 4px; padding: 6px; font-size: 13px; line-height: 1.4; }
+      body.training-active:not(.reading-mode):not(.locked) .toast { top: calc(env(safe-area-inset-top) + 52px); bottom: auto; font-size: 12px; }
+    }
   </style>
 </head>
 <body class="module-word-choice locked">
@@ -1870,15 +2024,37 @@
       <button class="question-tab" data-question="qiongkushitaiVillage" type="button">新疆琼库什台村的变迁</button>
     </section>
 
+    <div class="mobile-article-title">
+      <button type="button" id="mobileLibraryBtn">‹ 题库</button>
+      <strong id="mobileArticleTitle"></strong>
+      <button type="button" id="mobileNotebookBtn">错题本</button>
+    </div>
     <section class="toolbar" aria-label="备选词词性打标签区">
+      <nav class="mobile-chain-nav" aria-label="逐空答题">
+        <button type="button" id="mobilePrevBlank">上一空</button>
+        <strong id="mobileChainStatus" aria-live="polite"></strong>
+        <button type="button" id="mobileNextBlank">下一空</button>
+        <button type="button" id="mobileSubmitBtn">提交</button>
+      </nav>
       <div class="toolbar-head">
-        <h2>模块一：备选词“词性打标签”区</h2>
+        <h2>备选词</h2>
         <div class="head-actions">
           <button class="btn" id="autoCorrectBtn" type="button">查看标准标签</button>
           <button class="btn secondary" id="clearFilterBtn" type="button">清除筛选</button>
         </div>
       </div>
       <div class="word-bank" id="wordBank"></div>
+  <div class="modal-layer" id="transformModal">
+    <div class="modal">
+      <h3 id="transformTitle">选择变形规则</h3>
+      <div id="transformHint"></div>
+      <div class="rule-options" id="ruleOptions"></div>
+      <div class="actions">
+        <button class="btn secondary" data-close="transformModal" type="button">稍后决定</button>
+      </div>
+    </div>
+  </div>
+
     </section>
 
     <main class="main-grid">
@@ -1957,16 +2133,6 @@
     </div>
   </div>
 
-  <div class="modal-layer" id="transformModal">
-    <div class="modal">
-      <h3 id="transformTitle">选择变形规则</h3>
-      <div id="transformHint"></div>
-      <div class="rule-options" id="ruleOptions"></div>
-      <div class="actions">
-        <button class="btn secondary" data-close="transformModal" type="button">稍后决定</button>
-      </div>
-    </div>
-  </div>
 
   <div class="modal-layer notebook-modal" id="notebookModal">
     <div class="modal">
@@ -2007,7 +2173,7 @@
   <script src="../grammar/grammar-word-data.js?v=20260920-1"></script>
   <script src="urumqi08-midterm-202611.js?v=20261126-main"></script>
 <script src="urumqi126-cihu-midterm-20261026.js?v=20261126-main"></script>
-<script src="urumqi-joint1-202611.js?v=20261126-main"></script>
+<script src="urumqi-joint1-202611.js?v=20261129"></script>
 <script src="word-choice-reading.js?v=20260920-1"></script>
   <script>
     const loginCodes = new Set();
@@ -4466,8 +4632,8 @@ const questionBank = {
       const list = document.getElementById("lessonList");
       if (!list) return;
       const entries = getSortedWordChoiceEntries();
-      const groups = { "中考练习篇目": [], "初阶": [] };
-      entries.forEach(entry => groups[getWordChoiceGroup(entry[1])].push(entry));
+      const groups = { "新疆中考真题": [], "中考练习篇目": [], "初阶": [] };
+      entries.forEach(entry => groups[getWordChoiceOfficialYear(entry[1]) ? "新疆中考真题" : getWordChoiceGroup(entry[1])].push(entry));
       const doneCount = entries.filter(([key]) => Boolean(wordChoiceDoneArticles[key])).length;
       const percent = entries.length ? Math.round(doneCount / entries.length * 100) : 0;
       const progressCount = document.getElementById("libraryProgressCount");
@@ -4491,7 +4657,7 @@ const questionBank = {
         const startLabel = done ? '重新训练' : '开始训练';
         return '<article class="word-home-card' + (officialYear ? ' official-exam-card' : '') + (done ? ' is-done' : '') + '"><span class="word-home-index">' + serial + '</span><div class="word-home-main"><div class="word-home-badges">' + badge + '</div><strong>' + safeTitle + '</strong><small>' + escapeHtml(source) + '</small></div><div class="word-home-actions">' + readingButton + '<button class="word-home-start" type="button" data-start-article="' + key + '" aria-label="' + startLabel + '：' + safeTitle + '"><span class="word-home-action-label">' + startLabel + '</span><span class="word-home-action-arrow" aria-hidden="true">→</span></button></div></article>';
       };
-      list.innerHTML = ["中考练习篇目", "初阶"].filter(name => groups[name].length).map(name =>
+      list.innerHTML = Object.keys(groups).filter(name => groups[name].length).map(name =>
         '<section class="lesson-group" data-library-group="' + name + '"><div class="lesson-group-title"><h3>' + name + '</h3><span>' + groups[name].length + ' 篇</span></div>' + groups[name].map(renderCard).join("") + '</section>'
       ).join("");
       list.querySelectorAll("[data-start-article]").forEach(button => {
@@ -4713,6 +4879,8 @@ const questionBank = {
       blankClues = JSON.parse(JSON.stringify(data.blankClues));
       clueFormulas = JSON.parse(JSON.stringify(data.clueFormulas));
       document.getElementById("passage").innerHTML = data.passageHtml;
+      document.getElementById("mobileArticleTitle").textContent = getArticleTitle(key);
+      document.querySelector(".main-grid").scrollTop = 0;
       document.getElementById("articleSource").textContent = `来源：${data.source || "名校优质真题"}`;
       resetStateForQuestion();
       renderWords();
@@ -4875,7 +5043,10 @@ const questionBank = {
       state.selectedBlank = blankId;
       highlightClues(blankId);
       closeInlinePosPanel();
-      const wrap = anchor.closest(".blank-wrap");
+      state.activeNeed = null;
+      transformModal.classList.remove("show");
+      const mobile = matchMedia("(max-width: 760px)").matches;
+      const wrap = mobile ? document.querySelector(".toolbar") : anchor.closest(".blank-wrap");
       const panel = document.createElement("div");
       panel.className = "inline-pos-panel";
       panel.id = "inlinePosPanel";
@@ -4888,6 +5059,13 @@ const questionBank = {
         <div class="formula-box" id="formulaBox">${clueFormulas[blankId] || "先观察空前、空后的高亮线索词，再判断词性。"}</div>
       `;
       wrap.appendChild(panel);
+      if (mobile) {
+        document.querySelectorAll(".blank").forEach(btn => btn.classList.toggle("active", btn === anchor));
+        anchor.scrollIntoView({ behavior: "instant", block: "nearest" });
+        renderWords();
+        wrap.scrollTop = 0;
+        return;
+      }
       const anchorRect = anchor.getBoundingClientRect();
       const panelRect = panel.getBoundingClientRect();
       let left = anchorRect.left;
@@ -4915,7 +5093,7 @@ const questionBank = {
       posModal.classList.remove("show");
       closeInlinePosPanel();
       renderWords();
-      showToast(`已锁定空缺 ${state.selectedBlank}：需要 ${labelFor(pos)}。顶部可用词已高亮。`);
+      showToast(`已锁定空缺 ${state.selectedBlank}：需要 ${labelFor(pos)}。可用词已高亮。`);
     }
 
     function applyStandardTags(options = {}) {
@@ -4929,7 +5107,7 @@ const questionBank = {
       });
       closePopovers();
       renderWords();
-      if (!options.silent) showToast("已恢复系统标准词性标签。学生可点击词卡查看或微调。");
+      if (!options.silent) showToast("已显示标准词性标签。");
     }
 
     function autoCorrectTags() {
@@ -5105,6 +5283,8 @@ const questionBank = {
         </label>
       `).join("");
       transformModal.classList.add("show");
+      updateProgress();
+      document.querySelector(".toolbar").scrollTop = 0;
     }
 
     function applyRule(rule, output) {
@@ -5125,6 +5305,16 @@ const questionBank = {
       document.getElementById("progressText").textContent = `${done} / ${Object.keys(blanks).length}`;
       document.getElementById("modeText").textContent = state.activeNeed ? `正在筛选：${labelFor(state.activeNeed)}` : "先手动标词性，错了会即时提示";
       renderWordChoiceReadingStatus();
+      const ids = Object.keys(blanks);
+      const index = ids.indexOf(String(state.selectedBlank));
+      const step = document.getElementById("inlinePosPanel") ? "判断词性"
+        : transformModal.classList.contains("show") ? "确认词形"
+        : state.answers[state.selectedBlank]?.rule ? "已填入"
+        : state.activeNeed ? "选词" : "点击原文空格";
+      document.getElementById("mobileChainStatus").textContent =
+        (index < 0 ? "" : "第 " + ids[index] + " 空 · ") + step + " · " + done + "/" + ids.length;
+      document.getElementById("mobilePrevBlank").disabled = index <= 0;
+      document.getElementById("mobileNextBlank").disabled = index >= ids.length - 1;
     }
 
     function isWordChoiceArticleComplete() {
@@ -5225,7 +5415,9 @@ const questionBank = {
         <p>逐空反馈如下；词性转换、时态、单复数等问题会单独标注。</p>` +
         records.map(item => `<div class="analysis-row ${item.ok ? "correct" : "wrong"}"><b>空缺 ${escapeHtml(item.blankId)}</b>${item.ok ? "<span class=\"error-reason\" style=\"background:#dff3e5;color:#23713b\">正确</span>" : `<span class="error-reason">${escapeHtml(item.errorType)}</span>`}<br>你的答案：${escapeHtml(item.mine)}<br>正确答案：<strong>${escapeHtml(item.correct)}</strong>${item.ok ? "" : `<br>${escapeHtml(item.explanation)}`}<br>正确路径：${escapeHtml(item.targetPath)}${item.ok ? "" : `<div class="row-actions"><button class="mini-btn" type="button" data-review-question="${escapeHtml(item.questionKey)}" data-review-blank="${escapeHtml(item.blankId)}">加入错题本并回看</button></div>`}</div>`).join("");
       box.classList.add("show");
-      renderWordChoiceReadingStatus();
+      closeInlinePosPanel();
+      transformModal.classList.remove("show");
+      updateProgress();
       box.scrollIntoView({ behavior: "smooth", block: "start" });
     }
 
@@ -5245,6 +5437,7 @@ const questionBank = {
       });
       closeInlinePosPanel();
       clearClues();
+      transformModal.classList.remove("show");
       document.getElementById("analysis").classList.remove("show");
       renderWords();
       renderWordChoiceReadingStatus();
@@ -5322,7 +5515,8 @@ const questionBank = {
       }
     });
 
-    document.getElementById("passage").addEventListener("click", event => {
+    document.addEventListener("click", event => {
+      if (!event.target.closest("#passage, #inlinePosPanel")) return;
       const formulaBtn = event.target.closest("[data-show-formula]");
       if (formulaBtn) {
         event.stopPropagation();
@@ -5401,6 +5595,29 @@ const questionBank = {
     document.getElementById("autoCorrectBtn").addEventListener("click", autoCorrectTags);
     document.getElementById("closeTagBtn").addEventListener("click", closePopovers);
     document.getElementById("submitBtn").addEventListener("click", submit);
+    const mobileTrainingLayout = matchMedia("(max-width: 760px)");
+    const trainingToolbar = document.querySelector(".toolbar");
+    const ruleDialogHome = document.getElementById("notebookModal");
+    function syncTrainingLayout() {
+      if (mobileTrainingLayout.matches) trainingToolbar.append(transformModal);
+      else ruleDialogHome.before(transformModal);
+
+      if (document.getElementById("inlinePosPanel")) {
+        document.querySelector("#passage .blank.active")?.click();
+      }
+    }
+    mobileTrainingLayout.addEventListener("change", syncTrainingLayout);
+    syncTrainingLayout();
+    document.getElementById("mobileSubmitBtn").addEventListener("click", submit);
+    document.getElementById("mobileLibraryBtn").addEventListener("click", showLibrary);
+    document.getElementById("mobileNotebookBtn").addEventListener("click", openNotebook);
+    function moveMobileBlank(offset) {
+      const ids = Object.keys(blanks);
+      const next = ids[ids.indexOf(String(state.selectedBlank)) + offset];
+      if (next) document.getElementById("passage").querySelector('[data-blank="' + next + '"]')?.click();
+    }
+    document.getElementById("mobilePrevBlank").addEventListener("click", () => moveMobileBlank(-1));
+    document.getElementById("mobileNextBlank").addEventListener("click", () => moveMobileBlank(1));
     document.getElementById("resetBtn").addEventListener("click", resetAll);
     document.querySelectorAll("[data-question]").forEach(btn => {
       btn.addEventListener("click", () => loadQuestion(btn.dataset.question));
