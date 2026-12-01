@@ -1,0 +1,33 @@
+
+.reading-mobile-nav{display:none}
+@media(max-width:760px){
+body.module-reading-comprehension > #practiceView{inset:80px 0 0;display:block;height:auto;overflow:hidden}
+#practiceView > main{position:absolute;inset:0 0 auto;height:38%;min-height:0;max-height:none;overflow:auto;padding:8px 12px}
+#practiceView > aside{position:absolute;inset:38% 0 0;height:auto;max-height:none;display:flex;flex-direction:column;overflow:hidden;padding:8px 10px calc(8px + env(safe-area-inset-bottom));border-radius:14px 14px 0 0;box-shadow:0 -4px 15px #30204018}
+#practiceView .article{font-size:14px;line-height:1.42;margin:0}
+#practiceView .article p{margin:4px 0;padding-left:4px}
+#practiceView aside > .card{padding:7px 9px;margin-bottom:5px;flex:none}
+#practiceView aside > .card[data-mobile-step]{display:none;min-height:0;overflow:auto;overscroll-behavior:contain;flex:1}
+#practiceView aside > .card.mobile-step-active{display:block}
+#practiceView .reading-mobile-nav{display:flex;gap:5px;flex:none;margin-bottom:6px}
+#practiceView .reading-mobile-nav button{flex:1;min-height:34px;margin:0;padding:5px 3px;font-size:12px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink)}
+#practiceView .reading-mobile-nav button.active{background:var(--brand);color:#fff}
+#practiceView .step-title{font-size:13px;line-height:1.3;margin-bottom:4px}
+#practiceView .stem,#practiceView .step-question{font-size:14px;line-height:1.35;margin-bottom:4px}
+#practiceView .hint,#practiceView .analysis{font-size:12px;line-height:1.38}
+#practiceView .compare-answer{font-size:13px;line-height:1.35;padding:7px 9px;margin-bottom:5px}
+#practiceView .action,#practiceView aside button{min-height:36px;font-size:12px;padding:5px 9px}
+#practiceView .feedback,#practiceView .answer-sentence{font-size:12px;line-height:1.4;padding:6px 8px}
+#practiceView .compare{padding-top:4px;margin-top:4px}
+body.module-reading-comprehension:has(#homeView:not(.hidden)){overflow:auto}
+}
+@media(max-width:760px){
+#practiceView > main{height:34%}
+#practiceView > aside{inset:34% 0 0}
+#practiceView #options .compare-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 5px;margin:2px 0;padding:4px 6px;font-size:11px;line-height:1.25}
+#practiceView #options .compare-feedback{grid-column:1 / -1;margin:0;padding:0;border:0;background:transparent;font-size:11px;line-height:1.25}
+#practiceView #options .trap-label{margin:0;padding:1px 4px;font-size:10px;line-height:1.3;align-self:start}
+#practiceView #options .feedback{font-size:11px;line-height:1.3;margin-top:2px;padding:5px 6px}
+#practiceView #finalStem{font-size:12px}
+#practiceView #stem{text-align:left;word-spacing:normal}
+}

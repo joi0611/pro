@@ -328,9 +328,9 @@ window.joint1Reading = [
         ],
         "evidence": "You can stick them and move them again and again.",
         "keywordTip": "圈出 special、glue，回原文定位证据。",
-        "explanation": "them 指前一句的 small pieces of paper，也就是便利贴纸张。这种胶水让纸条贴得住，也能揭下后再贴到别处，所以选 A。",
+        "explanation": "胶水既能粘住又能反复移动，这是便利贴的特点。原文发明胶水的人是 Silver，上市是 1980 年。",
         "compare": [
-          "A：这种胶水让纸条能反复粘贴和移动。",
+          "A：可以粘住并反复揭贴。",
           "B：胶水由 Silver 发明，而且不强。",
           "C：纸条掉出来发生在使用胶水之前。",
           "D：便利贴在 1980 年上市。"
@@ -350,8 +350,8 @@ window.joint1Reading = [
           "How",
           "tell the story"
         ],
-        "evidence": "In 1968",
-        "keywordTip": "圈出 How、tell the story，回原文定位证据。",
+        "evidence": "In 1968 → Years later → In 1980",
+        "keywordTip": "How / tell the story 问叙述方式，要扫描全文的时间标记，不能只停在一个年份。",
         "explanation": "从 1968 年意外做出弱胶，到 Years later 尝试应用，再到 In 1980 上市，按时间顺序叙述。",
         "compare": [
           "A：只提到 3M，没有比较公司。",
