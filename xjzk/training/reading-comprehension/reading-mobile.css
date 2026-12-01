@@ -31,3 +31,5 @@ body.module-reading-comprehension:has(#homeView:not(.hidden)){overflow:auto}
 #practiceView #finalStem{font-size:12px}
 #practiceView #stem{text-align:left;word-spacing:normal}
 }
+
+@media(max-width:760px){body.module-reading-comprehension:has(#practiceView:not(.hidden)){overflow:hidden}body.module-reading-comprehension > #practiceView:not(.hidden){position:fixed;bottom:0;margin:0;width:100%;z-index:20}#practiceView.hidden{display:none!important}}

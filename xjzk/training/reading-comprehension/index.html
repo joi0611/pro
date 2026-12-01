@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
@@ -56,6 +56,8 @@
       border-color: var(--brand);
       color: #105244;
     }
+    .tab.translation-locked { color: var(--muted); border-style: dashed; background: #faf8fc; }
+    .tab.translation-locked:disabled { cursor: not-allowed; opacity: 1; }
     .qtab.done { color: var(--good); border-color: #94d2ad; }
     .qtab.wrong { color: var(--bad); border-color: #f0aaa3; }
     .app {
@@ -83,6 +85,9 @@
     }
     h2 { margin: 0; font-size: 22px; }
     .meta { color: var(--muted); font-size: 13px; }
+    .latest-update-badge{display:inline-block;margin:4px 0;padding:3px 8px;border-radius:6px;background:linear-gradient(115deg,#f6a24b,#e86f45 45%,#b9364c);border:1px solid #f8d0b0;color:#fff;font-size:11px;font-style:normal;font-weight:800;}
+    .grammar-print-btn,
+    .reading-print-btn { flex: 0 0 auto; margin-top: 0; }
     .article {
       max-width: 920px;
       margin: 0 auto 60px;
@@ -403,6 +408,18 @@
       font-family: "Microsoft YaHei", Arial, sans-serif;
       font-size: 13px;
     }
+    /* ===== 复盘增强：原文对照 + 红绿标词 + 陷阱徽章 ===== */
+    .rev-optwrap { line-height: 1.8; }
+    .w-red { color: #c62828; font-weight: 700; }
+    .w-green { color: #1b7a45; font-weight: 700; }
+    .rev-evidence { margin-top: 6px; padding: 7px 10px; border-left: 3px solid #9fd1ab; background: #f4faf6; border-radius: 0 6px 6px 0; font-family: Georgia, "Times New Roman", serif; font-size: 14px; color: #2c3e37; }
+    .rev-evidence .cap { display: block; font-family: "Microsoft YaHei", Arial, sans-serif; font-size: 11px; color: #6b7480; margin-bottom: 2px; font-weight: 600; }
+    .rev-trapchip { display: inline-flex; align-items: center; height: 22px; margin-left: 6px; padding: 0 8px; border-radius: 999px; font-size: 11.5px; font-weight: 800; }
+    .rev-trapchip.bad { background: #fdecec; border: 1px solid #f0b1b1; color: #a32d2d; }
+    .rev-trapchip.good { background: #e8f7ef; border: 1px solid #9bd6b4; color: #116339; }
+    .rev-absnote { display: block; margin-top: 4px; font-family: "Microsoft YaHei", Arial, sans-serif; font-size: 12px; color: #a32d2d; }
+    .rev-legend { font-size: 12px; color: #6b7480; margin: 8px 0; line-height: 1.6; }
+    .rev-legend b.red { color: #c62828; } .rev-legend b.green { color: #1b7a45; }
     .feedback {
       display: none;
       margin-top: 10px;
@@ -513,105 +530,60 @@
       text-shadow: 0 1px 1px rgba(0,0,0,.18);
     }
     .hidden { display: none !important; }
+
+    /* ===== 本篇完成后的逐段翻译 ===== */
+    .translation-view { min-height: calc(100vh - 116px); padding: 24px; background: #faf8fc; }
+    .translation-shell { max-width: 1080px; margin: 0 auto; }
+    .translation-summary, .translation-panel { border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+    .translation-summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 18px; margin-bottom: 14px; }
+    .translation-summary-main { display: flex; align-items: center; gap: 14px; }
+    .translation-check { width: 42px; height: 42px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 50%; background: #e8f7ef; color: #087443; font-size: 25px; font-weight: 900; }
+    .translation-summary strong { display: block; font-size: 18px; }
+    .translation-score { color: var(--muted); }
+    .translation-score b { color: #087443; font-size: 18px; }
+    .translation-panel { padding: 18px; }
+    .translation-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+    .translation-head h2 { margin-bottom: 3px; }
+    .translation-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+    .translation-actions .action { margin-top: 0; min-height: 44px; }
+    .translation-tip { display: flex; align-items: center; gap: 8px; margin: 14px 0; padding: 10px 12px; border: 1px solid #d8c8ef; border-radius: 8px; background: #f7f2fc; color: #55357f; font-size: 14px; font-weight: 700; }
+    .translation-tip-mark { width: 25px; height: 25px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 50%; background: var(--brand); color: #fff; font-size: 13px; }
+    .translation-paragraph { margin-top: 12px; padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+    .translation-paragraph-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 9px; }
+    .paragraph-number { display: inline-flex; align-items: center; min-height: 30px; padding: 3px 10px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 13px; font-weight: 800; }
+    .translation-toggle { min-height: 38px; padding: 0 10px; border-color: #d8c8ef; background: #f7f2fc; color: #55357f; font-weight: 700; }
+    .translation-english { margin: 0; color: #231b2e; font-family: Georgia, "Times New Roman", serif; font-size: 18px; line-height: 1.9; }
+    .translation-word { border-radius: 3px; cursor: help; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+    .translation-word:hover, .translation-word:focus-visible { background: #efe7fa; color: #4d3273; }
+    .translation-chinese { margin: 11px 0 0; padding: 11px 13px; border-left: 3px solid #bda8d8; border-radius: 0 8px 8px 0; background: #f8f4fc; color: #3f3549; font-size: 16px; line-height: 1.8; }
+    .translation-expressions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+    .expression-label, .expression-chip { display: inline-flex; align-items: center; min-height: 30px; padding: 3px 9px; border-radius: 999px; background: #f3eef9; color: #4d3273; font-size: 13px; }
+    .expression-label { font-weight: 800; }
+    .translation-empty { padding: 26px 18px; text-align: center; color: var(--muted); border: 1px dashed #bda8d8; border-radius: 8px; background: #faf8fc; }
+    .word-card-layer { position: fixed; inset: 0; z-index: 1200; display: none; place-items: center; padding: 18px; background: rgba(25, 20, 31, .38); }
+    .word-card-layer.show { display: grid; }
+    .word-card { position: relative; width: min(100%, 430px); max-height: min(82vh, 620px); overflow: auto; padding: 23px; border: 1px solid var(--line); border-top: 5px solid var(--brand); border-radius: 8px; background: #fff; box-shadow: 0 24px 64px rgba(42, 27, 58, .22); }
+    .word-card-close { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; padding: 0; border: 0; background: #f3eef9; color: #4d3273; font-size: 27px; line-height: 1; }
+    .word-card-label { margin: 0 48px 3px 0; color: var(--muted); font-size: 13px; }
+    .word-card-title-row { display: flex; align-items: center; gap: 9px; margin-right: 48px; }
+    .word-card h3 { margin: 0; font-size: 28px; line-height: 1.25; }
+    .word-card-title-link { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none; border-bottom: 2px dotted #bda8d8; text-underline-offset: 4px; touch-action: manipulation; }
+    .word-card-title-link::after { content: "\2197"; margin-left: 6px; color: #7655a6; font-family: Arial, sans-serif; font-size: 15px; vertical-align: super; }
+    .word-card-title-link:hover, .word-card-title-link:focus-visible { color: #55357f; border-bottom-color: #7655a6; outline: 3px solid #e7dcf5; outline-offset: 4px; }
+    .word-card-speaker { width: 44px; height: 44px; display: inline-grid; place-items: center; flex: 0 0 auto; padding: 0; border: 1px solid #bda8d8; border-radius: 50%; background: #f7f2fc; color: #55357f; }
+    .word-card-speaker svg { width: 21px; height: 21px; fill: currentColor; }
+    .word-card-speaker.playing { border-color: var(--brand); background: var(--brand); color: #fff; }
+    .word-card-speaker:disabled { cursor: wait; opacity: .72; }
+    .word-card-phonetic { color: #7655a6; font-family: Arial, sans-serif; }
+    .word-card-meaning { margin: 15px 0; padding: 12px; border-radius: 8px; background: #f7f2fc; color: #352642; font-weight: 700; }
+    .word-card-context { margin: 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); }
+    .word-card-context strong { display: block; margin-bottom: 4px; color: var(--ink); }
     @media (max-width: 980px) {
       .app { display: block; height: auto; }
       main, aside { overflow: visible; }
       main { border-right: 0; border-bottom: 1px solid var(--line); }
       .article-row { grid-template-columns: 74px minmax(0, 1fr); gap: 10px; }
       .paragraph-visual { width: 74px; max-height: 96px; }
-    }
-
-    /* 手机版：原文固定在上方，训练步骤在底部浮窗中逐步切换 */
-    @media (max-width: 760px) {
-      body.module-reading-comprehension { min-height: 100vh; min-height: 100svh; overflow: hidden; }
-      body.module-reading-comprehension > .workbook-site-header { display: none; }
-      body.module-reading-comprehension > .reading-module-header {
-        position: fixed; inset: 0 0 auto; z-index: 60;
-        min-height: 0; padding: 7px 10px 8px; gap: 6px;
-        display: block; background: rgba(255,255,255,.97);
-        box-shadow: 0 1px 0 var(--line); backdrop-filter: blur(10px);
-      }
-      .reading-module-header > div:first-child { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-      .reading-module-header h1 { font-size: 14px; line-height: 1.25; white-space: nowrap; }
-      .reading-module-header .stats { font-size: 10px; }
-      .reading-module-header .topbar { display: block; margin-top: 5px; }
-      #passageTabs { display: none; }
-      #questionTabs { display: flex; gap: 5px; overflow-x: auto; scrollbar-width: none; }
-      #questionTabs::-webkit-scrollbar { display: none; }
-      #questionTabs .qtab { flex: 0 0 auto; min-height: 32px; height: 32px; padding: 0 9px; font-size: 12px; }
-      body.module-reading-comprehension > #practiceView {
-        position: fixed; inset: 80px 0 0; display: block !important;
-        width: 100%; height: auto; overflow: hidden; background: #faf8fc;
-      }
-      body.module-reading-comprehension > #practiceView.hidden { display: none !important; }
-      #practiceView > main {
-        position: absolute; inset: 0 0 auto; height: 38%; min-height: 170px; max-height: 38%;
-        overflow: auto; overscroll-behavior: contain; padding: 10px 13px 12px;
-        border: 0; border-bottom: 1px solid var(--line); background: #fff;
-      }
-      #practiceView .passage-head { margin: 0 auto 4px; align-items: flex-start; }
-      #practiceView .passage-head h2 { font-size: 16px; line-height: 1.3; }
-      #practiceView .passage-head .meta { font-size: 10px; line-height: 1.35; }
-      #practiceView .article {
-        margin: 0 auto; font-size: 13px; line-height: 1.48; max-width: 100%;
-      }
-      #practiceView .article p { margin: 5px 0; padding-left: 5px; text-indent: 1em; }
-      #practiceView .article-row { grid-template-columns: 52px minmax(0,1fr); gap: 6px; margin: 6px 0; }
-      #practiceView .paragraph-visual { width: 52px; max-height: 66px; padding: 3px; }
-      #practiceView > aside {
-        position: absolute; inset: 38% 0 0; overflow: auto; overscroll-behavior: contain;
-        padding: 8px 10px calc(86px + env(safe-area-inset-bottom)); background: #faf8fc;
-      }
-      #practiceView aside > .card { padding: 9px 10px; margin-bottom: 7px; border-radius: 10px; }
-      #practiceView aside > .card:first-child { padding: 8px 10px; }
-      #practiceView .step-title { gap: 6px; margin-bottom: 5px; font-size: 13px; line-height: 1.3; }
-      #practiceView .badge { width: 22px; height: 22px; font-size: 11px; flex: 0 0 22px; }
-      #practiceView .stem, #practiceView .step-question { margin-bottom: 5px; font-size: 13px; line-height: 1.4; }
-      #practiceView .hint, #practiceView .analysis { font-size: 11px; line-height: 1.4; }
-      #practiceView .action, #practiceView aside button { min-height: 38px; height: auto; padding: 6px 10px; margin-top: 6px; font-size: 12px; }
-      #practiceView .option-list, #practiceView .sentence-compare { gap: 5px; }
-      #practiceView .compare { margin-top: 6px; padding-top: 6px; }
-      #practiceView .compare-row { margin: 5px 0; padding: 7px; font-size: 11px; line-height: 1.4; }
-      #practiceView .compare-tags { gap: 4px; }
-      #practiceView .compare-tag { min-height: 30px; padding: 3px 7px; font-size: 10px; }
-      #practiceView .compare-answer { margin-bottom: 5px; padding: 7px 8px; font-size: 12px; line-height: 1.4; }
-      #practiceView .compare-feedback, #practiceView .analysis, #practiceView .feedback { padding: 7px; margin-top: 6px; font-size: 11px; line-height: 1.45; }
-      #practiceView .sentence-box { padding: 7px; font-size: 12px; line-height: 1.45; }
-    }
-
-    /* Official exam mobile layout: passage above, training steps in a bottom panel. */
-    @media (max-width: 760px) {
-      body.module-reading-comprehension > #practiceView.is-official-reading {
-        display: block !important; inset: 80px 0 0; height: auto; overflow: hidden;
-      }
-      #practiceView.is-official-reading > main {
-        position: absolute; inset: 0 0 auto; height: 40%; min-height: 150px; max-height: 40%;
-        overflow: auto; overscroll-behavior: contain; padding: 7px 11px 9px;
-      }
-      #practiceView.is-official-reading > aside {
-        position: fixed; inset: auto 0 0; height: 60%; max-height: 60%;
-        overflow: auto; overscroll-behavior: contain; padding: 7px 9px calc(10px + env(safe-area-inset-bottom));
-        border-top: 1px solid var(--line); border-radius: 14px 14px 0 0;
-        background: rgba(250,248,252,.98); box-shadow: 0 -5px 18px rgba(40,24,58,.10);
-      }
-      #practiceView.is-official-reading .passage-head { margin-bottom: 3px; }
-      #practiceView.is-official-reading .article { font-size: 12.5px; line-height: 1.38; }
-      #practiceView.is-official-reading .article p { margin: 3px 0; padding-left: 4px; text-indent: 1em; }
-      #practiceView.is-official-reading .article-row { grid-template-columns: 44px minmax(0,1fr); gap: 5px; margin: 4px 0; }
-      #practiceView.is-official-reading .paragraph-visual { width: 44px; max-height: 58px; padding: 2px; }
-      #practiceView.is-official-reading aside > .card { padding: 7px 8px; margin-bottom: 5px; border-radius: 9px; }
-      #practiceView.is-official-reading .step-title { gap: 5px; margin-bottom: 3px; font-size: 12px; line-height: 1.25; }
-      #practiceView.is-official-reading .badge { width: 20px; height: 20px; flex-basis: 20px; font-size: 10px; }
-      #practiceView.is-official-reading .stem, #practiceView.is-official-reading .step-question { margin-bottom: 3px; font-size: 12px; line-height: 1.3; }
-      #practiceView.is-official-reading .hint, #practiceView.is-official-reading .analysis { font-size: 10.5px; line-height: 1.32; }
-      #practiceView.is-official-reading .action, #practiceView.is-official-reading aside button { min-height: 34px; padding: 5px 8px; margin-top: 4px; font-size: 11px; }
-      #practiceView.is-official-reading .option-list, #practiceView.is-official-reading .sentence-compare { gap: 4px; }
-      #practiceView.is-official-reading .compare-row { margin: 3px 0; padding: 5px 6px; font-size: 10px; line-height: 1.3; }
-      #practiceView.is-official-reading .compare-answer, #practiceView.is-official-reading .feedback { padding: 5px 6px; margin-top: 4px; font-size: 10px; line-height: 1.32; }
-    }
-    @media (max-width: 390px) {
-      #practiceView.is-official-reading > main { height: 37%; max-height: 37%; }
-      #practiceView.is-official-reading > aside { height: 63%; max-height: 63%; }
     }
 
     /* 新疆学生无限进步：统一淡紫色视觉与云登录入口 */
@@ -648,6 +620,12 @@
     .login-card h1 { margin: 0 0 8px; font-size: clamp(26px, 6vw, 38px); line-height: 1.2; }
     .login-copy { margin: 0 0 24px; color: var(--muted); line-height: 1.7; }
     .login-form label { display: block; margin-bottom: 8px; font-weight: 700; }
+    .login-mode-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 18px; padding: 4px; border: 1px solid var(--line); border-radius: 8px; background: #f7f3ff; }
+    .login-mode-tab { min-height: 44px; border: 1px solid transparent; border-radius: 6px; color: var(--muted); background: transparent; font: inherit; font-weight: 800; cursor: pointer; }
+    .login-mode-tab.active { border-color: #d8caeb; color: #5b3d86; background: #fff; box-shadow: 0 4px 12px rgba(83,58,112,.08); }
+    .login-mode-tab:focus-visible { outline: 3px solid #7c3aed; outline-offset: 2px; }
+    .login-field[hidden] { display: none; }
+    .login-help { margin: 7px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
     .login-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
     .login-row input { width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 7px; padding: 12px 14px; background: #fff; color: var(--ink); font: inherit; font-size: 16px; text-transform: none; }
     .login-row button { border: 1px solid var(--brand); border-radius: 7px; padding: 0 20px; background: var(--brand); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
@@ -669,6 +647,16 @@
       .login-card { padding: 24px 18px; }
       .login-row { grid-template-columns: 1fr; }
       .login-row button { width: 100%; }
+      .translation-view { padding: 14px 10px; }
+      .translation-summary, .translation-head { align-items: stretch; flex-direction: column; }
+      .translation-summary .action { width: 100%; }
+      .translation-panel { padding: 12px; }
+      .translation-actions { justify-content: stretch; }
+      .translation-actions .action { flex: 1 1 100%; width: 100%; }
+      .translation-paragraph { padding: 13px; }
+      .translation-english { font-size: 17px; line-height: 1.85; }
+      .word-card-layer { align-items: end; padding: 0; }
+      .word-card { width: 100%; max-height: 78vh; border-radius: 14px 14px 0 0; padding: 22px 18px calc(22px + env(safe-area-inset-bottom)); }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
@@ -706,7 +694,7 @@
   </style>
   <link rel="stylesheet" href="../../assets/theme-purple.css?v=20260716-ui3">
   <link rel="stylesheet" href="../../assets/workbook-modules.css?v=20260716-1">
-<link rel="stylesheet" href="reading-mobile.css?v=20261201">
+<link rel="stylesheet" href="reading-mobile.css?v=20261201-home-login-fix">
 </head>
 <body class="module-reading-comprehension auth-locked">
   <a class="skip-link" href="#homeView">跳到主要内容</a>
@@ -717,13 +705,11 @@
         <div><strong>新疆学生无限进步</strong><span>中考英语专项训练</span></div>
       </div>
       <h1 id="loginTitle">阅读理解训练系统</h1>
-      <p class="login-copy">输入登录码后进入阅读理解题库。首次使用会将登录码绑定到本专项。</p>
+      <p class="login-copy">使用登录码，或使用老师已经授权的手机号进入阅读理解题库。</p>
+      <div class="login-mode-tabs" role="tablist" aria-label="选择登录方式"><button type="button" class="login-mode-tab active" data-login-mode="code" role="tab" aria-selected="true">登录码登录</button><button type="button" class="login-mode-tab" data-login-mode="phone" role="tab" aria-selected="false">手机号登录</button></div>
       <form class="login-form" id="readingLoginForm">
-        <label for="readingLoginCode">登录码</label>
-        <div class="login-row">
-          <input id="readingLoginCode" name="code" type="text" maxlength="12" autocomplete="one-time-code" placeholder="请输入登录码" required>
-          <button id="readingLoginButton" type="submit">进入题库</button>
-        </div>
+        <div class="login-field" data-login-field="code"><label for="readingLoginCode">登录码</label><div class="login-row"><input id="readingLoginCode" name="code" type="text" maxlength="12" autocomplete="one-time-code" placeholder="请输入登录码"><button id="readingLoginButton" type="submit">进入题库</button></div></div>
+        <div class="login-field" data-login-field="phone" hidden><label for="readingLoginPhone">已授权手机号</label><div class="login-row"><input id="readingLoginPhone" name="phone" type="tel" inputmode="numeric" maxlength="11" autocomplete="tel" placeholder="请输入11位手机号"><button type="submit">进入题库</button></div><p class="login-help">手机号需先由老师使用授权码开通当前板块。</p></div>
         <p class="login-error" id="readingLoginError" role="alert" aria-live="polite"></p>
       </form>
       <a class="login-home" href="../../index.html">返回首页，训练其他题型</a>
@@ -731,7 +717,7 @@
   </section>
   <header class="workbook-site-header">
     <a class="workbook-brand" href="../../index.html"><span class="workbook-brand-mark">新</span><strong class="student-system-brand">新疆学生无限进步</strong></a>
-    <nav class="workbook-main-nav"><a href="../../index.html">首页</a><span class="active">专项训练</span><button type="button" onclick="showHome()">题库主页</button></nav>
+    <nav class="workbook-main-nav"><a href="../../index.html">首页</a><span class="active">专项训练</span><button type="button" onclick="showPassageHome()">本篇主页</button></nav>
   </header>
   <header class="reading-module-header">
     <div>
@@ -757,6 +743,7 @@
           <h2 id="passageTitle"></h2>
           <div class="meta" id="passageMeta"></div>
         </div>
+        <button class="action reading-print-btn" type="button" onclick="printReadingPaper()">PDF打印</button>
       </div>
       <article class="article" id="article"></article>
     </main>
@@ -798,13 +785,46 @@
       </section>
     </aside>
   </div>
+  <section class="translation-view hidden" id="translationView" aria-labelledby="translationPageTitle">
+    <div class="translation-shell">
+      <div class="translation-summary" id="translationSummary"></div>
+      <div class="translation-panel">
+        <div class="translation-head">
+          <div><h2 id="translationPageTitle">本篇译文</h2><div class="meta" id="translationMeta"></div></div>
+          <div class="translation-actions">
+            <button class="action secondary" id="toggleAllTranslations" type="button">收起全部译文</button>
+            <button class="action secondary" type="button" onclick="returnToPassageReview()">返回答题复盘</button>
+            <button class="action" type="button" onclick="openNextPassage()">下一篇</button>
+          </div>
+        </div>
+        <div class="translation-tip"><span class="translation-tip-mark" aria-hidden="true">译</span><span>点击英文单词，查看词汇在本句中的意思</span></div>
+        <div id="translationArticle"></div>
+      </div>
+    </div>
+  </section>
+  <div class="word-card-layer" id="wordCardLayer" role="dialog" aria-modal="true" aria-labelledby="wordCardTitle" onclick="handleWordCardBackdrop(event)">
+    <section class="word-card">
+      <button class="word-card-close" id="wordCardClose" type="button" aria-label="关闭词汇卡片" onclick="closeWordCard()">×</button>
+      <p class="word-card-label" id="wordCardLabel">词汇学习卡片</p>
+      <div class="word-card-title-row">
+        <h3><a class="word-card-title-link" id="wordCardTitle" href="https://dict.youdao.com/" target="_blank" rel="noopener noreferrer" title="前往有道词典查看完整释义"></a></h3>
+        <button class="word-card-speaker" id="wordCardSpeak" type="button" onclick="playWordPronunciation()" aria-label="播放单词发音" title="播放发音">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.05A4.5 4.5 0 0 0 16.5 12zm-2.5-8.75v2.06a7 7 0 0 1 0 13.38v2.06a9 9 0 0 0 0-17.5z"/></svg>
+        </button>
+      </div>
+      <div class="word-card-phonetic" id="wordCardPhonetic"></div>
+      <div class="word-card-meaning" id="wordCardMeaning"></div>
+      <p class="word-card-context"><strong>所在原句</strong><span id="wordCardContext"></span></p>
+    </section>
+  </div>
   <footer class="site-footer">@新疆学生无限进步</footer>
 
-  <script src="../../assets/student-profile.js?v=20260828-1"></script>
-    <script src="data/urumqi08-midterm-202611.js?v=20261126-analysis2"></script>
-  <script src="data/urumqi38-midterm-20261124.js?v=20261126-38fix"></script>
-  <script src="data/urumqi-joint1-202611.js?v=20261201-reading-c"></script>
-  <script>
+  <script src="../../assets/student-profile.js?v=20261020-1"></script>
+  <script src="data/urumqi38-midterm-20261124.js?v=20261126-main"></script>
+<script src="data/urumqi08-midterm-202611.js?v=20261126-reading-review"></script>
+<script src="data/urumqi126-cihu-midterm-20261026.js?v=20261126-main"></script>
+<script src="data/urumqi-joint1-202611.js?v=20261201-home-login-fix"></script>
+<script>
     function q(number, stem, options, answer, keywords, evidence, keywordTip, compare, explanation) {
       return { number, stem, options, answer, keywords, evidence, keywordTip, compare, explanation };
     }
@@ -880,7 +900,18 @@
         questions: [
           q(50, "What does the underlined word “uneasy” in Paragraph 1 probably mean?", ["A. calm", "B. nervous", "C. relaxed", "D. afraid"], "B", ["uneasy", "Paragraph 1", "mean"], "Many teens feel uneasy when they don't have their phones nearby.", "mean 是词义猜测题，要回到词所在句和上下文判断情绪。", ["A/C：calm、relaxed 与不安相反。", "B：nervous 最接近 uneasy。", "D：afraid 程度过重。"], "没有手机在身边 feel uneasy，即 nervous。"),
           q(51, "What can we do to use the phone less according to the text?", ["A. Charge the phone in the bedroom at night.", "B. Keep all the notices on to know what's happening.", "C. Bring the phone to the dinner table to share interesting things.", "D. Pick a special time each day and focus on other things when it's over."], "D", ["What", "use the phone less"], "A good way to use your phone less is to pick a special time each day.", "use the phone less 原词复现，答案句通常就在其后。", ["A：原文说 charge it in the kitchen overnight。", "B：原文说 turn off notices except important ones。", "C：原文说 dinner table 不允许手机。", "D：与 pick a special time each day 一致。"], "D 与原文建议一致。"),
-          q(52, "Which of the following best shows the structure of the text?", ["A. 1 / 2-4 / 5 / 6", "B. 1-2 / 3-5 / 6", "C. 1 / 2 / 3 / 4 / 5 / 6", "D. 1 / 2-5 / 6"], "A", ["structure", "text"], "That's why the methods are mentioned above.", "structure 是结构题，要看每段功能：提出问题、给方法、说明效果、总结号召。", ["A：P1 提问题，P2-P4 三个方法，P5 解释效果，P6 总结。", "B/C/D：把第 5 段误判为方法段。"], "第 5 段说 methods above，说明方法在前面。"),
+          Object.assign(q(52, "Which of the following best shows the structure of the text?", ["A. 1 / 2-4 / 5 / 6", "B. 1-2 / 3-5 / 6", "C. 1 / 2 / 3 / 4 / 5 / 6", "D. 1 / 2-5 / 6"], "A", ["best structure", "Paragraph 1", "Paragraphs 2-4", "Paragraph 5", "Paragraph 6"], "We all love our phones, but using them too much can cause problems. / Here's how to control without giving up your phone. / A good way to use your phone less is to pick a special time each day. / Next, fight those noisy dings and buzzes. / Create places where phones aren't allowed. / Scientists found that about 1/3 of phone time is just habit, not something we truly enjoy. / That's why the methods are mentioned above. / By making such small changes, you can save over 2 hours daily! / Remember what an old Greek teacher once said, “Real freedom comes from controlling yourself.” / Start small: Try one tip this week.", "结构题要区分“方法”和“方法的依据、效果”：第1段提出手机使用问题；第2-4段并列给出三种方法；第5段用研究数据说明习惯成因和改变后的效果；第6段总结并号召行动。", ["A：P1提出问题，P2-4并列给方法，P5说明依据与效果，P6总结号召，四层结构完全吻合。", "B：把第2段第一个方法错并入开头，又把第5段的依据与效果错并入方法组。", "C：把功能相同、并列提出方法的第2-4段全部割裂。", "D：把说明依据与效果的第5段误判成第四个方法段。"], "P1指出过度使用手机的问题并引出控制方法；P2、P3、P4分别提出限定时间、关闭通知、设置无手机区域三种并列方法；P5用研究数据解释手机使用习惯，并说明这些改变能节省时间；P6用名言和行动建议总结全文。因此结构是“1—2/3/4—5—6”，选择 A。"), {
+            image: "assets/mock-2026-shisanzhong-d-q52.png",
+            structureClues: ["using them too much can cause problems", "how to control", "A good way", "Next", "Create places", "Scientists found", "methods are mentioned above", "By making such small changes", "Remember", "Start small"],
+            structureTip: "先区分段落功能：P1提出问题；P2-4并列给出三种控制手机的方法；P5说明习惯成因与改变后的效果；P6总结并号召行动。",
+            structureOutline: [
+              "P1｜problems / Here's how → 提出问题并引出方法",
+              "P2-P4｜A good way / Next / Create places → 三种并列方法",
+              "P5｜Scientists found / methods above / save over 2 hours → 说明依据与效果",
+              "P6｜Remember / Start small → 总结号召"
+            ],
+            structureConclusion: "P1 总起 → P2、P3、P4 并列给方法 → P5 说明依据与效果 → P6 总结，因此选 A。"
+          }),
           q(53, "What's the writer's main purpose of writing this text?", ["A. To tell people to throw away their phones.", "B. To introduce the latest uses of mobile phones.", "C. To complain about the negative effects of mobile phones.", "D. To encourage people to control phone use and gain more free time."], "D", ["main purpose", "writing this text"], "Start small: Try one tip this week. Your phone will remain there while you take control of it.", "main purpose 看全文态度和结尾号召。", ["A：文章说 without giving up your phone，不是扔掉手机。", "B/C：不是介绍新用途或单纯抱怨。", "D：控制使用并获得更多自由时间，符合全文。"], "作者目的是鼓励控制手机使用。")
         ]
       }
@@ -932,14 +963,17 @@
         ]
       }];
 
-    const state = { view: "home", catalogLetter: "", passage: 0, question: 0, chosenWords: [], chosenAnswer: "", attemptSubmitted: false, located: false, compared: false, keywordsConfirmed: false, answers: {} };
+    const state = { view: "home", catalogLetter: "", passage: 0, question: 0, chosenWords: [], chosenAnswer: "", attemptSubmitted: false, located: false, compared: false, keywordsConfirmed: false, answers: {}, translationCollapsed: {} };
     const SYSTEM_TYPE = "reading-comprehension";
     const LOGIN_STORAGE_KEY = "reading_comprehension_access_code_20260716";
+    const LOGIN_MODE_KEY = "reading_comprehension_login_mode_20261011";
+    const PHONE_STORAGE_KEY = "reading_comprehension_phone_20261011";
     const SUPABASE_CONFIG = {
       url: "https://gbjmylxohacppnybfssh.supabase.co",
       anonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imdiam15bHhvaGFjcHBueWJmc3NoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI3MDA1NzgsImV4cCI6MjA5ODI3NjU3OH0.mz5srsxdbZa4__oqKjlcysWuDo00w7UQaV8n2VNP4eE"
     };
     let activeAccessCode = "";
+    let activeLoginMode = "code";
     const detailCompareLabels = ["原词复现", "同义替换", "无依据", "偷换对象", "数字/时间错误", "范围错误", "反向表达"];
     const globalCompareLabels = ["全文覆盖", "只涵盖细节", "范围过大", "范围过窄", "偏离主题", "吸引力较弱", "最佳标题"];
     const structureCompareLabels = ["结构吻合", "层次错分", "方法段误判", "总结段误判", "无依据", "最佳结构"];
@@ -955,24 +989,36 @@
         renderStats();
         return;
       }
-      renderQuestion();
+      if (state.view === "translation") {
+        renderTranslationView();
+        renderStats();
+        return;
+      }
       renderArticle();
+      renderQuestion();
       renderStats();
     }
 
     function renderView() {
       $("homeView").classList.toggle("hidden", state.view !== "home");
       $("practiceView").classList.toggle("hidden", state.view !== "practice");
+      $("translationView").classList.toggle("hidden", state.view !== "translation");
       $("questionTabs").classList.toggle("hidden", state.view !== "practice");
     }
 
     function renderTabs() {
-      $("passageTabs").innerHTML = `<button class="tab ${state.view === "home" ? "active" : ""}" onclick="showHome()">首页</button>`;
+      const p = currentPassage();
+      const translationTab = hasPassageTranslation(p)
+        ? (isPassageComplete(p)
+          ? `<button class="tab ${state.view === "translation" ? "active" : ""}" onclick="showTranslationView()">本篇译文</button>`
+          : `<button class="tab translation-locked" type="button" disabled title="完成本篇全部题目后解锁译文">本篇译文（完成后解锁）</button>`)
+        : "";
+      $("passageTabs").innerHTML = `<button class="tab ${state.view === "home" ? "active" : ""}" onclick="showPassageHome()">本篇主页</button>`;
       $("questionTabs").innerHTML = currentPassage().questions.map((q, i) => {
         const saved = state.answers[answerKey(q)];
         const cls = saved ? (saved.correct ? "done" : "wrong") : "";
         return `<button class="qtab ${i === state.question ? "active" : ""} ${cls}" onclick="selectQuestion(${i})">${q.number}题</button>`;
-      }).join("");
+      }).join("") + translationTab;
     }
 
     function renderCatalog() {
@@ -1003,11 +1049,15 @@
             <h3>${current ? current[1] : state.catalogLetter + "篇练习"}</h3>
             <button class="catalog-back" onclick="closeCatalogLetter()">返回篇目选择</button>
           </div>
-          ${list.length ? list.map(p => {
+          ${list.length ? list.map((p, displayIndex) => {
             const index = passages.indexOf(p);
             const official = isRealExam(p);
             const badge = official ? `<span class="official-exam-badge">${passageYear(p)} 新疆中考真题</span>` : "";
-            return `<button class="catalog-item${official ? " official-exam-card" : ""}" onclick="selectPassage(${index})">${badge}${p.updateLabel === "202611月更新" ? `<span class="official-exam-badge">${escapeHtml(p.updateLabel)}</span>` : ""}<strong>${escapeHtml(cleanSourceText(p.title))}</strong><span>${escapeHtml(cleanSourceText(p.meta))} · ${p.questions.length} 题</span></button>`;
+            const latest = p.updateLabel || p.importBatch === window.LATEST_IMPORT_BATCH;
+            const serial = String(displayIndex + 1).padStart(2, "0");
+            const completed = isPassageComplete(p);
+            const translationStatus = completed && hasPassageTranslation(p) ? " · 已完成，可看译文" : (completed ? " · 已完成" : "");
+            return `<button class="catalog-item${official ? " official-exam-card" : ""}" onclick="selectPassage(${index})">${badge}${latest ? `<em class="latest-update-badge">${p.updateLabel || (window.LATEST_IMPORT_BATCH + " 更新")}</em>` : ''}<strong>${serial}. ${escapeHtml(cleanSourceText(p.title))}</strong><span>${escapeHtml(cleanSourceText(p.meta))} · ${p.questions.length} 题${translationStatus}</span></button>`;
           }).join("") : `<div class="meta">暂未载入</div>`}
         </section>
       `;
@@ -1065,8 +1115,7 @@
         const bOfficial = isRealExam(b);
         if (aOfficial !== bOfficial) return aOfficial ? -1 : 1;
         if (aOfficial && passageYear(a) !== passageYear(b)) return passageYear(b) - passageYear(a);
-        const recent = Number(b.updateLabel === "202611月更新") - Number(a.updateLabel === "202611月更新");
-        return recent || passages.indexOf(a) - passages.indexOf(b);
+        return passages.indexOf(a) - passages.indexOf(b);
       });
     }
 
@@ -1078,7 +1127,7 @@
       const target = state.located && !isGlobalQuestion(q) ? locatedEvidenceTarget(q) : null;
       const visual = p.visual ? `<img class="source-visual" src="${escapeHtml(p.visual)}" alt="原卷图表">` : "";
       const chart = p.chart ? renderChart(p.chart, q) : "";
-      const paragraphs = p.chart ? "" : p.paragraphs.map((text, index) => {
+      const paragraphs = p.paragraphs.map((text, index) => {
         let html = escapeHtml(text);
         if (state.located && isGlobalQuestion(q)) {
           html = highlightGlobalClues(text, q);
@@ -1091,8 +1140,290 @@
         }
         return `<p>${html}</p>`;
       }).join("");
-      $("article").innerHTML = visual + chart + paragraphs;
+      $("article").innerHTML = visual + paragraphs + chart;
     }
+
+    function passageAnswerKey(p, q) {
+      return `${p.id}-${q.number}`;
+    }
+
+    function isPassageComplete(p) {
+      return !!p && p.questions.length > 0 && p.questions.every(question => state.answers[passageAnswerKey(p, question)]);
+    }
+
+    function hasPassageTranslation(p) {
+      return !!p && Array.isArray(p.translations) && p.translations.length === p.paragraphs.length;
+    }
+
+    function passageResult(p) {
+      const records = p.questions.map(question => state.answers[passageAnswerKey(p, question)]).filter(Boolean);
+      return { done: records.length, right: records.filter(record => record.correct).length, total: p.questions.length };
+    }
+
+    function showTranslationView() {
+      const p = currentPassage();
+      if (!isPassageComplete(p) || !hasPassageTranslation(p)) return;
+      state.view = "translation";
+      closeWordCard();
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function returnToPassageReview() {
+      state.view = "practice";
+      state.question = Math.max(0, currentPassage().questions.length - 1);
+      closeWordCard();
+      renderAll();
+    }
+
+    function openNextPassage() {
+      if (state.passage < passages.length - 1) {
+        state.passage += 1;
+        state.question = 0;
+        state.view = "practice";
+      } else {
+        state.view = "home";
+        state.catalogLetter = "";
+      }
+      closeWordCard();
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function translationCollapseKey(p, index) {
+      return `${p.id}-${index}`;
+    }
+
+    function renderTranslationView() {
+      const p = currentPassage();
+      if (!isPassageComplete(p) || !hasPassageTranslation(p)) {
+        state.view = "practice";
+        renderAll();
+        return;
+      }
+      const result = passageResult(p);
+      $("translationSummary").innerHTML = `
+        <div class="translation-summary-main">
+          <span class="translation-check" aria-hidden="true">✓</span>
+          <div><strong>${escapeHtml(passageLetter(p) || "本")}篇训练完成</strong><span class="translation-score">答对 <b>${result.right} / ${result.total}</b></span></div>
+        </div>
+        <button class="action secondary" type="button" onclick="returnToPassageReview()">回看错题</button>
+      `;
+      $("translationPageTitle").textContent = cleanSourceText(p.title);
+      $("translationMeta").textContent = `${cleanSourceText(p.meta)} · 逐段对照翻译 · 完成全部题目后解锁`;
+      const allCollapsed = p.paragraphs.every((_, index) => state.translationCollapsed[translationCollapseKey(p, index)]);
+      $("toggleAllTranslations").textContent = allCollapsed ? "展开全部译文" : "收起全部译文";
+      $("toggleAllTranslations").onclick = () => {
+        p.paragraphs.forEach((_, index) => { state.translationCollapsed[translationCollapseKey(p, index)] = !allCollapsed; });
+        renderTranslationView();
+      };
+      $("translationArticle").innerHTML = p.paragraphs.map((text, index) => renderTranslationParagraph(p, text, index)).join("");
+    }
+
+    function renderTranslationParagraph(p, text, index) {
+      const collapsed = !!state.translationCollapsed[translationCollapseKey(p, index)];
+      const expressions = p.translationExpressions && p.translationExpressions[index] || [];
+      return `<section class="translation-paragraph">
+        <div class="translation-paragraph-bar">
+          <span class="paragraph-number">第 ${index + 1} 段</span>
+          <button class="translation-toggle" type="button" aria-expanded="${!collapsed}" onclick="toggleTranslationParagraph(${index})">${collapsed ? "展开本段" : "收起本段"}</button>
+        </div>
+        <p class="translation-english">${tokenizeTranslationText(text, index)}</p>
+        ${collapsed ? "" : `<p class="translation-chinese">${escapeHtml(p.translations[index])}</p>${renderTranslationExpressions(expressions)}`}
+      </section>`;
+    }
+
+    function renderTranslationExpressions(expressions) {
+      if (!expressions.length) return "";
+      return `<div class="translation-expressions"><span class="expression-label">重点表达</span>${expressions.map(item => `<span class="expression-chip">${escapeHtml(item)}</span>`).join("")}</div>`;
+    }
+
+    function toggleTranslationParagraph(index) {
+      const key = translationCollapseKey(currentPassage(), index);
+      state.translationCollapsed[key] = !state.translationCollapsed[key];
+      renderTranslationView();
+    }
+
+    function tokenizeTranslationText(text, paragraphIndex) {
+      const source = String(text || "");
+      const wordPattern = /[A-Za-z]+(?:[’'][A-Za-z]+)?/g;
+      let html = "";
+      let cursor = 0;
+      let match;
+      while ((match = wordPattern.exec(source))) {
+        html += escapeHtml(source.slice(cursor, match.index));
+        const word = match[0];
+        html += `<span class="translation-word" tabindex="0" data-word="${escapeHtml(word.toLowerCase())}" data-paragraph="${paragraphIndex}" onclick="openWordCard(event, this)" onkeydown="handleWordCardKey(event, this)">${escapeHtml(word)}</span>`;
+        cursor = wordPattern.lastIndex;
+      }
+      return html + escapeHtml(source.slice(cursor));
+    }
+
+    let readingVocabularyIndex = null;
+    let lastWordCardTrigger = null;
+    let currentWordCardTerm = "";
+    let currentPronunciationAudio = null;
+
+    function buildReadingVocabularyIndex() {
+      if (readingVocabularyIndex) return readingVocabularyIndex;
+      readingVocabularyIndex = new Map();
+      const sources = [
+        typeof NEW_CURRICULUM_WORDS === "undefined" ? [] : NEW_CURRICULUM_WORDS,
+        typeof MID_WORDS === "undefined" ? [] : MID_WORDS,
+        typeof CULTURE_WORDS === "undefined" ? [] : CULTURE_WORDS,
+        typeof DOC_WORDS === "undefined" ? [] : DOC_WORDS
+      ];
+      sources.flat().forEach(entry => {
+        readingVocabularyIndex.set(String(entry.w || "").toLowerCase(), entry);
+        (entry.aliases || []).forEach(alias => readingVocabularyIndex.set(String(alias).toLowerCase(), entry));
+      });
+      return readingVocabularyIndex;
+    }
+
+    function vocabularyCandidates(word) {
+      const clean = String(word || "").toLowerCase().replace(/[^a-z'-]/g, "");
+      const candidates = [clean];
+      if (clean.endsWith("iness")) candidates.push(clean.slice(0, -5) + "y");
+      if (clean.endsWith("ness")) candidates.push(clean.slice(0, -4));
+      if (clean.endsWith("ies")) candidates.push(clean.slice(0, -3) + "y");
+      if (clean.endsWith("ily")) candidates.push(clean.slice(0, -3) + "y");
+      if (clean.endsWith("ly")) candidates.push(clean.slice(0, -2));
+      if (clean.endsWith("ing")) candidates.push(clean.slice(0, -3), clean.slice(0, -3) + "e");
+      if (clean.endsWith("ed")) candidates.push(clean.slice(0, -2), clean.slice(0, -1));
+      if (clean.endsWith("es")) candidates.push(clean.slice(0, -2), clean.slice(0, -1));
+      if (clean.endsWith("s")) candidates.push(clean.slice(0, -1));
+      const irregular = { began: "begin", made: "make", did: "do", were: "be", was: "be", took: "take", kept: "keep", shown: "show", built: "build", felt: "feel" };
+      if (irregular[clean]) candidates.push(irregular[clean]);
+      return [...new Set(candidates.filter(Boolean))];
+    }
+
+    function sentenceForWord(text, word) {
+      const sentences = String(text).match(/[^.!?]+[.!?]?/g) || [text];
+      return (sentences.find(sentence => new RegExp(`\\b${escapeReg(word)}\\b`, "i").test(sentence)) || text).trim();
+    }
+
+    function passageVocabularyEntry(p, text, word) {
+      const vocabulary = p.translationVocabulary || {};
+      const phrases = Object.keys(vocabulary).filter(key => key.includes(" ")).sort((a, b) => b.length - a.length);
+      const phrase = phrases.find(key => new RegExp(`\\b${escapeReg(key)}\\b`, "i").test(text) && key.toLowerCase().split(/\s+/).includes(word.toLowerCase()));
+      if (phrase) return { title: phrase, ...vocabulary[phrase] };
+      for (const candidate of vocabularyCandidates(word)) {
+        if (vocabulary[candidate]) return { title: candidate, ...vocabulary[candidate] };
+      }
+      const index = buildReadingVocabularyIndex();
+      for (const candidate of vocabularyCandidates(word)) {
+        const entry = index.get(candidate);
+        if (entry) return { title: entry.w || candidate, phonetic: entry.phonetic || "", meaning: entry.meaning || "", pos: "", details: entry.details || [] };
+      }
+      return { title: word, phonetic: "", meaning: "本地词库暂未收录该词。点击上方词语，可前往有道词典查看完整释义。", pos: "", details: [], missing: true };
+    }
+
+    function openWordCard(event, element) {
+      if (event) event.preventDefault();
+      const p = currentPassage();
+      const paragraphIndex = Number(element.dataset.paragraph);
+      const word = element.dataset.word || element.textContent;
+      const paragraph = p.paragraphs[paragraphIndex] || "";
+      const entry = passageVocabularyEntry(p, paragraph, word);
+      lastWordCardTrigger = element;
+      $("wordCardLabel").textContent = entry.title.includes(" ") ? "短语学习卡片" : "词汇学习卡片";
+      const titleLink = $("wordCardTitle");
+      const lookupTerm = String(word || entry.title).trim();
+      titleLink.textContent = entry.title;
+      titleLink.href = `https://dict.youdao.com/result?word=${encodeURIComponent(lookupTerm)}&lang=en`;
+      titleLink.setAttribute("aria-label", `在有道词典查看 ${lookupTerm} 的完整释义`);
+      $("wordCardPhonetic").textContent = [entry.phonetic, entry.pos].filter(Boolean).join("  ");
+      $("wordCardMeaning").textContent = entry.contextMeaning || entry.meaning || "该词暂未收录释义。";
+      $("wordCardContext").textContent = sentenceForWord(paragraph, word);
+      currentWordCardTerm = entry.title;
+      resetPronunciationButton();
+      $("wordCardLayer").classList.add("show");
+      document.body.style.overflow = "hidden";
+      $("wordCardClose").focus();
+    }
+
+    function handleWordCardKey(event, element) {
+      if (event.key === "Enter" || event.key === " ") openWordCard(event, element);
+    }
+
+    function resetPronunciationButton() {
+      const button = $("wordCardSpeak");
+      if (!button) return;
+      button.disabled = false;
+      button.classList.remove("playing");
+      button.setAttribute("aria-label", "播放单词发音");
+      button.title = "播放发音";
+    }
+
+    function browserSpeakWord(term) {
+      if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+        $("wordCardSpeak").setAttribute("aria-label", "暂时无法播放发音");
+        setTimeout(resetPronunciationButton, 1600);
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(term);
+      utterance.lang = "en-US";
+      utterance.rate = .82;
+      utterance.onend = resetPronunciationButton;
+      utterance.onerror = () => {
+        $("wordCardSpeak").setAttribute("aria-label", "暂时无法播放发音");
+        setTimeout(resetPronunciationButton, 1600);
+      };
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function playWordPronunciation() {
+      const term = currentWordCardTerm.trim();
+      if (!term) return;
+      if (currentPronunciationAudio) {
+        currentPronunciationAudio.pause();
+        currentPronunciationAudio = null;
+      }
+      const button = $("wordCardSpeak");
+      button.disabled = true;
+      button.classList.add("playing");
+      button.setAttribute("aria-label", "正在播放发音");
+      const audioUrl = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(term)}&type=2`;
+      const audio = new Audio(audioUrl);
+      currentPronunciationAudio = audio;
+      let usedFallback = false;
+      const fallback = () => {
+        if (usedFallback) return;
+        usedFallback = true;
+        currentPronunciationAudio = null;
+        button.disabled = false;
+        button.classList.add("playing");
+        button.setAttribute("aria-label", "浏览器正在播放发音");
+        browserSpeakWord(term);
+      };
+      audio.onended = () => { currentPronunciationAudio = null; resetPronunciationButton(); };
+      audio.onerror = fallback;
+      const playResult = audio.play();
+      if (playResult && typeof playResult.catch === "function") playResult.catch(fallback);
+    }
+
+    function closeWordCard() {
+      const layer = $("wordCardLayer");
+      if (!layer) return;
+      if (currentPronunciationAudio) {
+        currentPronunciationAudio.pause();
+        currentPronunciationAudio = null;
+      }
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      layer.classList.remove("show");
+      document.body.style.overflow = "";
+      if (lastWordCardTrigger && document.contains(lastWordCardTrigger)) lastWordCardTrigger.focus();
+      lastWordCardTrigger = null;
+    }
+
+    function handleWordCardBackdrop(event) {
+      if (event.target === $("wordCardLayer")) closeWordCard();
+    }
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && $("wordCardLayer").classList.contains("show")) closeWordCard();
+    });
 
     function renderChart(chart, q) {
       const columns = chart.columns || [];
@@ -1109,6 +1440,42 @@
         ${note}
       </section>`;
     }
+
+    function printableImageUrl(path) {
+      try { return new URL(path, window.location.href).href; } catch (_) { return path || ""; }
+    }
+
+    function buildPrintableChart(chart) {
+      if (!chart) return "";
+      const columns = chart.columns || [];
+      const rows = chart.rows || [];
+      const head = columns.length ? `<thead><tr>${columns.map(col => `<th>${escapeHtml(col)}</th>`).join("")}</tr></thead>` : "";
+      const body = rows.map(row => {
+        const cells = Array.isArray(row) ? row : columns.map(col => row[col] || "");
+        return `<tr>${cells.map(cell => `<td>${escapeHtml(String(cell))}</td>`).join("")}</tr>`;
+      }).join("");
+      return `<table class="print-chart">${head}<tbody>${body}</tbody></table>`;
+    }
+
+    function printReadingPaper() {
+      const p = currentPassage();
+      if (!p) return;
+      const articleImage = p.visual ? `<img class="print-visual" src="${escapeHtml(printableImageUrl(p.visual))}" alt="原卷图表">` : "";
+      const paragraphs = (p.paragraphs || []).map(text => `<p>${escapeHtml(text)}</p>`).join("");
+      const questions = (p.questions || []).map(question => {
+        const questionImage = question.image ? `<img class="print-question-image" src="${escapeHtml(printableImageUrl(question.image))}" alt="题目配图">` : "";
+        const options = (question.options || []).map((option, index) => `<span>${String.fromCharCode(65 + index)}. ${escapeHtml(option.replace(/^[A-D]\.\s*/, ""))}</span>`).join("");
+        return `<section class="print-question"><strong>${question.number}. ${escapeHtml(question.stem)}</strong>${questionImage}<div class="print-options">${options}</div></section>`;
+      }).join("");
+      const popup = window.open("", "_blank", "width=920,height=760");
+      if (!popup) { alert("浏览器阻止了打印窗口，请允许弹出窗口后重试。"); return; }
+      popup.document.open();
+      popup.document.write(`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>${escapeHtml(cleanSourceText(p.title))} - 阅读理解</title><style>
+        @page{size:A4;margin:11mm 12mm}*{box-sizing:border-box}body{margin:0;color:#111;background:#fff;font-family:Arial,"Microsoft YaHei",sans-serif;font-size:12px;line-height:1.55}.paper{max-width:780px;margin:0 auto}.head{text-align:center;border-bottom:2px solid #111;padding-bottom:8px;margin-bottom:12px}.head h1{margin:0 0 3px;font-size:21px}.source{margin:0;color:#444;font-size:11px}.student{display:flex;justify-content:space-between;margin-top:10px}.instruction{margin:0 0 9px}.passage p{margin:0 0 7px;text-align:justify;text-indent:2em}.print-chart{width:100%;border-collapse:collapse;margin:9px 0 12px;font-size:10px}.print-chart th,.print-chart td{border:1px solid #555;padding:4px;text-align:left;vertical-align:top}.print-visual{display:block;max-width:100%;max-height:230px;margin:8px auto}.print-question{break-inside:avoid;margin:0 0 9px}.print-question>strong{display:block;margin-bottom:3px}.print-options{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;padding-left:12px}.print-question-image{display:block;max-width:520px;max-height:190px;margin:6px auto}@media print{body{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+      </style></head><body><main class="paper"><header class="head"><h1>${escapeHtml(cleanSourceText(p.title))}</h1><p class="source">来源：${escapeHtml(cleanSourceText(p.meta))}</p><div class="student"><span>姓名：____________</span><span>用时：____________</span><span>得分：____________</span></div></header><h2>阅读理解</h2><p class="instruction">阅读下面材料，根据要求选择正确答案。</p><section class="passage">${articleImage}${paragraphs}${buildPrintableChart(p.chart)}</section><section>${questions}</section></main><script>window.addEventListener('load',()=>window.print());<\/script></body></html>`);
+      popup.document.close();
+    }
+    window.printReadingPaper = printReadingPaper;
 
     function highlightChartText(text, q) {
       if (!state.located) return escapeHtml(text);
@@ -1258,6 +1625,7 @@
     }
 
     function locatedEvidenceText(q) {
+      if (isStructureQuestion(q)) return globalClueSentences(q).join(" / ") || q.evidence;
       const target = locatedEvidenceTarget(q);
       if (target) return currentPassage().paragraphs[target.paragraph].slice(target.span.start, target.span.end).trim();
       return q.evidence;
@@ -1318,7 +1686,13 @@
     }
 
     function renderStepCopy(q) {
-      if (isGlobalQuestion(q)) {
+      if (isStructureQuestion(q)) {
+        $("step2Title").textContent = "“定”——定位各段功能句";
+        $("step2Hint").textContent = "依次扫每段首句或总结句，判断各段是在总起引入、并列展开还是总结升华；点击后左侧会逐段高亮结构线索。";
+        $("locateBtn").textContent = "定位各段功能句";
+        $("step3Title").textContent = "“比”——比段落关系并作答";
+        $("step3Hint").textContent = q.stem;
+      } else if (isGlobalQuestion(q)) {
         $("step2Title").textContent = "“扫”——扫全文线索";
         $("step2Hint").textContent = "标题/主旨类题不要只找一句答案句。先扫首段、尾段、主体段和高频词，判断全文真正围绕什么展开。";
         $("locateBtn").textContent = "扫全文线索";
@@ -1472,13 +1846,20 @@
         return;
       }
       $("finalStem").textContent = `复盘：你选择 ${saved.chosen}，正确答案 ${q.answer}`;
+      const evidenceLabel = isStructureQuestion(q) ? "结构依据" : "关键依据";
+      const evidenceText = isStructureQuestion(q) ? (q.structureConclusion || globalStructureTip(q)) : locatedEvidenceText(q);
+      const reviewLegend = isStructureQuestion(q) ? "" : revLegendHtml();
       $("options").innerHTML = `
-        <div class="feedback show ${saved.correct ? "good" : "bad"}"><strong>${saved.correct ? "判断正确" : "这一次没有选对"}</strong><br>${escapeHtml(q.explanation)}<br>关键依据：${escapeHtml(locatedEvidenceText(q))}</div>
-        ${q.options.map((opt, index) => {
-          const key = optionKey(opt), info = optionCompareInfo(q, opt, index), correct = key === q.answer;
-          return `<div class="compare-row"><div>${escapeHtml(opt)}</div><div class="trap-label ${correct ? "good" : "bad"}">${escapeHtml(correct ? "匹配答案句" : info.label)}</div><div class="compare-feedback show">${highlightCompareTerms(info.feedback)}</div></div>`;
-        }).join("")}
+        <div class="feedback show ${saved.correct ? "good" : "bad"}"><strong>${saved.correct ? "判断正确" : "这一次没有选对"}</strong><br>${escapeHtml(q.explanation)}<br>${evidenceLabel}：${escapeHtml(evidenceText)}</div>
+        ${reviewLegend}
+        ${q.options.map((opt, index) => renderEnhancedReviewRow(q, opt, index)).join("")}
       `;
+      const lastQuestion = state.question === currentPassage().questions.length - 1;
+      if (lastQuestion && isPassageComplete(currentPassage())) {
+        $("nextBtn").textContent = hasPassageTranslation(currentPassage()) ? "完成本篇，查看译文" : "完成本篇，返回目录";
+      } else {
+        $("nextBtn").textContent = "下一题";
+      }
     }
 
     function renderACompareBox(q) {
@@ -1540,12 +1921,20 @@
 
     $("nextBtn").onclick = () => {
       const qs = currentPassage().questions;
-      if (state.question < qs.length - 1) state.question += 1;
-      else if (state.passage < passages.length - 1) { state.passage += 1; state.question = 0; }
+      if (state.question < qs.length - 1) {
+        state.question += 1;
+      } else if (isPassageComplete(currentPassage()) && hasPassageTranslation(currentPassage())) {
+        showTranslationView();
+        return;
+      } else {
+        state.view = "home";
+        state.catalogLetter = passageLetter(currentPassage());
+      }
       renderAll();
     };
 
     function selectPassage(index) {
+      state.located = false;
       state.view = "practice";
       state.passage = index;
       state.question = 0;
@@ -1553,13 +1942,21 @@
     }
 
     function selectQuestion(index) {
+      state.located = false;
       state.view = "practice";
       state.question = index;
       renderAll();
     }
 
-    function showHome() {
+    function showReadingHome() {
       state.view = "home";
+      state.catalogLetter = "";
+      renderAll();
+    }
+
+    function showPassageHome() {
+      state.view = "home";
+      state.catalogLetter = passageLetter(currentPassage());
       renderAll();
     }
 
@@ -1584,12 +1981,25 @@
       return `<strong>${escapeHtml(row.slice(0, idx + 1))}</strong>${highlightCompareTerms(row.slice(idx + 1))}`;
     }
 
+    function comparePrefixKeys(prefixStr) {
+      // 支持单字母 "B：" 与合并前缀 "A/C/D："，返回前缀覆盖的选项字母集合
+      const idx = prefixStr.indexOf("：") > -1 ? prefixStr.indexOf("：") : prefixStr.indexOf(":");
+      return idx > 0 ? prefixStr.slice(0, idx).split("/").map(s => s.trim()).filter(Boolean) : [];
+    }
     function optionCompareInfo(q, opt, index) {
       const key = optionKey(opt);
-      const row = q.compare.find(item => item.startsWith(key + "：")) || q.compare[index] || "";
+      // 先精确命中：单字母 key： 或合并前缀(如 "A/C/D：") 覆盖到本 key
+      let row = "";
+      if (q.compare && q.compare.length) {
+        row = q.compare.find(item => {
+          const keys = comparePrefixKeys(item);
+          return keys.includes(key);
+        }) || "";
+      }
+      if (!row) row = (q.compare || [])[index] || "";
       const text = row || opt;
       const label = isGlobalQuestion(q) ? inferGlobalCompareLabel(q, key, text) : inferCompareLabel(q, key, text);
-      const feedback = row ? row.replace(/^[A-DTF]：/, "") : (key === q.answer ? "这个选项与答案句匹配。" : "这个选项不能从答案句推出。");
+      const feedback = row ? row.replace(/^[A-DTFA-DT\/]+[：:]\s*/, "") : (key === q.answer ? "这个选项与答案句匹配。" : "这个选项不能从答案句推出。");
       return { label, feedback };
     }
 
@@ -1625,6 +2035,16 @@
     }
 
     function renderGlobalCluePanel(q) {
+      if (isStructureQuestion(q)) {
+        const outline = Array.isArray(q.structureOutline) && q.structureOutline.length
+          ? q.structureOutline
+          : globalClueSentences(q).map((sentence, index) => `P${index + 1}｜${sentence}`);
+        return `
+          <div><strong>各段功能：</strong></div>
+          ${outline.map(item => `<div>${escapeHtml(item)}</div>`).join("")}
+          <div><strong>结构结论：</strong>${escapeHtml(q.structureConclusion || globalStructureTip(q))}</div>
+        `;
+      }
       const terms = globalClueTerms(q).join(" / ") || "看核心线索句";
       const sentences = globalClueSentences(q);
       return `
@@ -1647,7 +2067,13 @@
 
     function globalClueSentences(q) {
       const stem = q.stem.toLowerCase();
-      if (stem.includes("structure")) return [q.evidence].filter(Boolean);
+      if (stem.includes("structure")) {
+        return String(q.evidence || "")
+          .split(/\s+\/\s+/)
+          .map(sentence => sentence.trim())
+          .filter(Boolean)
+          .filter(uniqueOnly);
+      }
       const p = currentPassage();
       const first = firstSentence(p.paragraphs[0] || "");
       const lastParagraph = p.paragraphs[p.paragraphs.length - 1] || "";
@@ -1684,8 +2110,10 @@
 
     function structureClueTerms(q) {
       const text = currentPassage().paragraphs.join(" ");
+      if (Array.isArray(q.structureClues) && q.structureClues.length) {
+        return [...new Set(q.structureClues.filter(term => term && text.includes(term)))];
+      }
       const candidates = [
-        q.evidence,
         "Here's how",
         "A good way",
         "Next",
@@ -1707,7 +2135,7 @@
 
     function globalStructureTip(q) {
       const stem = q.stem.toLowerCase();
-      if (stem.includes("structure")) return "先判断每段功能：提出问题、给出方法、说明效果、总结号召。";
+      if (stem.includes("structure")) return q.structureTip || "先判断每段功能及段落关系，再把总起、并列展开和总结与选项结构逐一对应。";
       if (stem.includes("purpose")) return "看全文态度和结尾号召，判断作者真正想让读者做什么。";
       if (stem.includes("title")) return "标题要覆盖全文，不能只抓历史、过程或某个局部细节。";
       return "看首段、尾段和高频词，提炼全文中心。";
@@ -1727,13 +2155,20 @@
     }
 
     function inferCompareLabel(q, key, text) {
+      const t = text;
       if (key === q.answer) {
-        return /同义|对应|=|替换|created|written|quickly|fast|nervous|uneasy|company|lonely/i.test(text) ? "同义替换" : "原词复现";
+        return /同义|对应|=|替换|created|written|quickly|fast|nervous|uneasy|company|lonely/i.test(t) ? "同义替换" : "原词复现";
       }
-      if (/偷换|混同|不对应|对象|朝代/.test(text)) return "偷换对象";
-      if (/数字|时间|地点|two|three|Yuan|Qing|April|March|Wuhan|Wuhu|方向错|speed|cost|pollution/.test(text)) return "数字/时间错误";
-      if (/相反|反向|opposite/.test(text)) return "反向表达";
-      if (/范围|过大|过小|all/.test(text)) return "范围错误";
+      // —— 干扰项：从最具体到兜底（返回仍落在标准7类标签，保证 UI/选择器不出现陌生标签）——
+      // 1) 反向 / 说反了（“与原文不符”是笼统的不一致词，不属严格“说反了”，不在此归反向）
+      if (/(相反|反向|反了|说反|背道而驰|其实不是|与原文相反|不是.*而是.*但|意思相反|opposite|与原意相反|正好相反)/i.test(t)) return "反向表达";
+      // 2) 偷换对象 / 混搭拼凑 / 张冠李戴 / 把A说成B / 材料拼凑
+      if (/(偷换|混同|张冠李戴|移花接木|移接|把.*看成|把.*当成|把.*说成|混搭|拼凑|串了|错位|不对应|对应错|风马牛)/i.test(t)) return "偷换对象";
+      // 3) 数字 / 时间 / 地点 / 朝代 细节错
+      if (/(数字|时间|地点|数量|朝代|年份|日期|价格|金额|不是最早|不是最高|写错|April|March|Wuhan|Wuhu|Yuan|Qing|cost|pollution|two\b|three\b|twice|speed)/i.test(t)) return "数字/时间错误";
+      // 4) 范围 / 以偏概全 / 范围错误
+      if (/(范围|过大|过小|过窄|只涵盖|只抓住|只提|只对应|局部|以偏概全|某个细节|细节当|不能概括)/i.test(t)) return "范围错误";
+      // 5) 反向的“语气绝对”类无标准标签，交由 trapBadge 靠绝对词捕捉，这里归兜底
       return "无依据";
     }
 
@@ -1773,6 +2208,208 @@
       return found;
     }
 
+    /* ============ 复盘增强 helpers：原文对照 + 红绿标词 + 六类陷阱 ============ */
+
+    const ABSOLUTE_WORDS = ["only","all","always","never","fully","entirely","every","whole","nobody","nothing","no one","completely"];
+    const REVERSAL_WORDS = ["not","never","no","can't","cannot","don't","doesn't","isn't","aren't","won't","without","opposite"];
+    // 英文虚词/极短功能词不参与上色，避免“are/is/good”等被误标
+    const COLOR_STOPWORDS = new Set(["are","is","am","was","were","be","been","being","do","does","did","have","has","had","will","would","can","could","may","might","shall","should","must","the","a","an","and","or","but","of","to","for","with","in","on","at","by","from","as","it","its","this","that","these","those","you","your","we","our","they","their","he","his","she","her","them","who","what","when","where","which","why","how","not","no","only","all","not","there","than","so","if","about","into","out","up","down"]);
+
+    // 把一个英文选项按“词元”切成数组 [{w, start, end}]（保留标点位置，只对>=3字母的词判类）
+    function wordTokens(text) {
+      const out = [];
+      const re = /[A-Za-z]+(?:'[A-Za-z]+)?/g;
+      let m;
+      while ((m = re.exec(text)) !== null) {
+        if (m[0].length >= 3) out.push({ w: m[0], start: m.index, end: re.lastIndex });
+      }
+      return out;
+    }
+
+    // 收集答案词 → 用于“原词复现”判定
+    function evidenceWordSet(text) {
+      const s = new Set();
+      wordTokens(text).forEach(t => s.add(t.w.toLowerCase()));
+      return s;
+    }
+
+    // 在纯文本上按词元注入 class（支持 green/red）。对每段分别转义，安全处理引号/撇号等字符。
+    function colorizeWords(text, opts) {
+      const tokens = wordTokens(text);
+      const evWords = opts.evidenceWords || new Set();
+      const kwSyn = opts.kwSyn || new Set();
+      const red = new Set((opts.red || []).map(w => w.toLowerCase()));
+      // 为每个 token 定类（红优先；虚词只拦绿色，不拦红色陷阱词）
+      const clsMap = tokens.map(t => {
+        const lw = t.w.toLowerCase();
+        const isRed = red.has(lw);
+        if (isRed) return "w-red";
+        if (COLOR_STOPWORDS.has(lw)) return null;
+        if (evWords.has(lw) || kwSyn.has(lw)) return "w-green";
+        return null;
+      });
+      // 逐段拼接：文本边界区段按原文转义，命中的词包 span
+      let html = "";
+      let cursor = 0;
+      tokens.forEach((t, i) => {
+        const cls = clsMap[i];
+        if (t.start > cursor) html += escapeHtml(text.slice(cursor, t.start));
+        const frag = escapeHtml(text.slice(t.start, t.end));
+        html += cls ? `<span class="${cls}">${frag}</span>` : frag;
+        cursor = t.end;
+      });
+      if (cursor < text.length) html += escapeHtml(text.slice(cursor));
+      return html;
+    }
+
+    // 依据 q / 选项 / 答案/信息，得到该选项的红词表：绝对化词必红；反向/否定词仅在判为“反向表达”时才红
+    function optionRedWords(opt, isCorrect, info) {
+      const reds = [];
+      if (isCorrect) return reds;
+      const isReversal = /反向表达|相反|反向|opposite|反了|背道而驰/i.test(`${info.label} ${info.feedback}`);
+      wordTokens(opt).forEach(t => {
+        const lw = t.w.toLowerCase();
+        if (ABSOLUTE_WORDS.includes(lw)) reds.push(t.w);
+        else if (isReversal && REVERSAL_WORDS.includes(lw)) reds.push(t.w);
+      });
+      return reds;
+    }
+
+    // 把 infer 标签/反馈 映射到“六类陷阱”徽章文案。
+    // 修复(2026-09-07)：此前把 label=“无依据”(兜底)一律渲染成“无中生有”，
+    // 导致 245 个干扰项里 80% 都显示成“无中生有”。现在改为：
+    // ① inferCompareLabel 已先补中文信号词，能分到具体类就不落兜底；
+    // ② 这里的“无中生有”只认 feedback 里真正的“原文根本没有”类强词，
+    //    其余无法细分的中性解释一律显示“待判别/依据不足”，不冤枉。
+    function trapBadge(q, opt, info) {
+      const isCorrect = optionKey(opt) === q.answer;
+      if (isCorrect) return { cls: "good", text: "✓ 与原文一致" };
+      if (isStructureQuestion(q)) return { cls: "bad", text: "陷阱·结构层次错分" };
+      // 判断主源 = 数据里真实的解释 feedback（已去选项前缀）；label 是 infer 推断的粗分类标签，
+      // 其中“无依据”只是兜底（表示未细分），绝不能当作“无中生有”的罪名。因此：
+      //   - 具体类型靠 feedback 文本关键词命中；
+      //   - label 仅当它是高置信类型(反向/偷换/数字/范围/层次)时并入帮助传导，
+      //     兜底“无依据/原词复现/同义替换/…”不参与具体罪名。
+      const feed = (info.feedback || "").toLowerCase();
+      const L = info.label || "";
+      const abs = ABSOLUTE_WORDS.find(w => wordTokens(opt).some(t => t.w.toLowerCase() === w));
+      const lab = {
+        reversal: /反向表达/.test(L),
+        swap: /偷换对象/.test(L),
+        num: /数字\/时间错误/.test(L),
+        scope: /范围错误/.test(L),
+        layer: /层次错分|总结段误判/.test(L)
+      };
+      // —— 顺序：最具体 → 次具体 → 中性兜底 ——
+      // 1) 反向/说反了（label 明确 或 feedback 含“与原文相反/相反/说反/其实不是”，
+      //    以及“原文说A…，B却 can't/不能”这类 选项与原意相反的对照句型。
+      //    注意：“与原文不符”是笼统的不一致词，不算严格“相反”，不在此触发，避免误贴)
+      if (lab.reversal ||
+          /(相反|反向|反了|说反|背道而驰|其实不是|其实是.*但|与原文相反|与原意相反|意思相反|opposite|cannot|说反了|恰恰相反)/i.test(feed) ||
+          /(原文|文中)说?.{0,24}(can't|cannot|不能|没法|做不到|不是.*而是)/i.test(feed)) {
+        return { cls: "bad", text: "陷阱·相反" };
+      }
+      // 2) 偷换对象 / 混搭拼凑 / 张冠李戴 / 名称错（把A说成B、张冠李戴到别处）
+      if (lab.swap ||
+          /(偷换|混同|混搭|拼凑|张冠李戴|移花接木|移接|把.*看成|把.*当成|把.*说成|对应错|串了|不对应|错位|风马牛|名称错误|名字错|张冠李戴到|名称不符|叫错|移接到别处|对应的是其他|对应其他)/i.test(feed)) {
+        return { cls: "bad", text: "陷阱·偷换/拼凑" };
+      }
+      // 3) 太绝对：选项含绝对词 或 中文写明“过于绝对/绝对化/说得太满”
+      if (abs || /(过于绝对|太绝对|绝对化|说得太满|绝对词|太绝对了|语气绝对)/i.test(feed)) {
+        return { cls: "bad", text: "陷阱·太绝对" };
+      }
+      // 4) 数字/时间/地点/朝代 细节错（含“不是最早/不是最高/写错”等中文，与具体数字）
+      if (lab.num ||
+          /(数字|时间|数量|朝代|年份|日期|地点|价格|金额|不是最早|不是最高|写错|两处|wrong.*(number|time)|twice|fewer|more than)/i.test(feed) ||
+          /(April|March|Wuhan|Wuhu|Yuan|Qing|two\b|three\b|cost|pollution|speed)/i.test(feed)) {
+        return { cls: "bad", text: "陷阱·偷换条件(数字/时间)" };
+      }
+      // 5) 以偏概全 / 范围过窄（局部当整体、只抓某细节）
+      if (lab.scope ||
+          /(只涵盖|只抓住|只对应|过窄|以偏概全|某个|局部|只提|只涉及|只说了|仅.*段|细节当|范围过窄|范围错误|不能概括|片面|不能代表全文|覆盖不全面)/i.test(feed)) {
+        return { cls: "bad", text: "陷阱·以偏概全" };
+      }
+      // 6) 范围过大（过度扩大/绝对化 all/every）
+      if (/(范围过大|范围太大|说得过大|扩大|all\b|every|整个世界|全部|所有|放之四海)/i.test(feed)) {
+        return { cls: "bad", text: "陷阱·范围过大" };
+      }
+      // 7) 偏离主题 / 主旨题走题 / 出处·文体不符
+      if (/(偏离|走题|离题|不是主题|没抓住主旨|偏离主题|文体不符|体裁不符|体裁不对|文体不对|类型不符)/i.test(feed)) {
+        return { cls: "bad", text: "陷阱·偏离主题" };
+      }
+      // 8) 真正的“无中生有”：feedback 明说“原文没有/没提/不能推出/毫无依据/纯脑补”等强词。
+      //     （只跑 feedback，不拼 label——label 的兜底“无依据”不参与，避免重蹈过度归因）
+      if (/(原文没有|原文并未|原文根本没|没提到|没提|未提|未涉及|未出现|凭空|不能推出|无法推出|没有依据|无从|子虚乌有|文章中并没有|原文中并没有|依据不足|缺乏依据|原文没有提到|文中没有|并不存在|找不到依据|无依据|语境无依据|脑补|忽略了|漏看|没看到原文)/i.test(feed)) {
+        return { cls: "bad", text: "陷阱·无中生有" };
+      }
+      // 8b) 结构题干扰项：层次/结构划分错（仅在题干确为 structure 时启用，避免误伤细节题）
+      if (lab.layer || (isStructureQuestion(q) && /(层次|结构|划分|分层|框架|层析)/i.test(feed) && !/(吻合|正确|一致|最佳|最准)/i.test(feed))) {
+        return { cls: "bad", text: "陷阱·结构层次错分" };
+      }
+      // —— 中性兜底：能说明是干扰项，但无法细分具体陷阱，不硬扣罪名 ——
+      return { cls: "bad", text: "待判别·依据不足" };
+    }
+
+    function hasAbsolute(opt) {
+      return wordTokens(opt).some(t => ABSOLUTE_WORDS.includes(t.w.toLowerCase()));
+    }
+
+    // 选项的红/绿词高亮（英文选项区用）：正确答案的“对上”词标绿；错误项只标红陷阱词
+    function decorateOption(opt, q, isCorrect, evText, info) {
+      const kwSyn = new Set();
+      synonymTerms([...q.keywords, opt], q).forEach(w => kwSyn.add(String(w).toLowerCase()));
+      q.keywords.forEach(k => kwSyn.add(String(k).toLowerCase()));
+      const evSet = isCorrect ? evidenceWordSet(evText) : new Set();
+      const red = optionRedWords(opt, isCorrect, info);
+      return colorizeWords(opt, { evidenceWords: evSet, kwSyn, red });
+    }
+
+    // 原文证据句高亮（绿色 = 与“答案选项”对上；保留 yellow keyword 的语义作区分）
+    function decorateEvidence(evText, q, ansOpt) {
+      const ansSet = evidenceWordSet(ansOpt || "");
+      const kwSyn = new Set();
+      if (ansOpt) synonymTerms([...q.keywords, ansOpt], q).forEach(w => kwSyn.add(String(w).toLowerCase()));
+      q.keywords.forEach(k => kwSyn.add(String(k).toLowerCase()));
+      return colorizeWords(evText, { evidenceWords: ansSet, kwSyn, red: [] });
+    }
+
+    function evidenceTextFor(q) {
+      return locatedEvidenceText(q) || q.evidence || "";
+    }
+
+    function revLegendHtml() {
+      return `<div class="rev-legend">图例：<b class="red">红字</b>＝错误关键词（绝对化/反向），<b class="green">绿字</b>＝与原文对上的原词/同义词。每一选项都贴上“原文依据”便于直接对照。</div>`;
+    }
+
+    /* ================= 复盘增强渲染（替换原逐选项行） ================= */
+    function renderEnhancedReviewRow(q, opt, index) {
+      const key = optionKey(opt);
+      const info = optionCompareInfo(q, opt, index);
+      const correct = key === q.answer;
+      const badge = trapBadge(q, opt, info);
+      if (isStructureQuestion(q)) {
+        return `
+          <div class="compare-row rev-optwrap">
+            <div>${escapeHtml(opt)}<span class="rev-trapchip ${badge.cls}">${escapeHtml(badge.text)}</span></div>
+            <div class="compare-feedback show">${highlightCompareTerms(info.feedback)}</div>
+          </div>
+        `;
+      }
+      const evText = evidenceTextFor(q);
+      const optHtml = decorateOption(opt, q, correct, evText, info);
+      const evHtml = decorateEvidence(evText, q, correct ? opt : null);
+      const absNote = (!correct && hasAbsolute(opt)) ? `<span class="rev-absnote">⚠ 含绝对化词，几乎一定是错误选项——原文很少把话说“满”。</span>` : "";
+      return `
+        <div class="compare-row rev-optwrap">
+          <div>${optHtml}<span class="rev-trapchip ${badge.cls}">${escapeHtml(badge.text)}</span></div>
+          <div class="rev-evidence"><span class="cap">↳ 原文依据（对照）</span>${evHtml}</div>
+          <div class="compare-feedback show">${highlightCompareTerms(info.feedback)}</div>
+          ${absNote}
+        </div>
+      `;
+    }
+    /* ============================================================ */
+
     function escapeHtml(s) {
       return String(s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
     }
@@ -1808,11 +2445,15 @@
       return account;
     }
 
-    async function loadReadingProgress(code) {
-      const rows = await callSupabaseRpc("get_learning_progress", {
-        input_code: code,
-        input_system_type: SYSTEM_TYPE
-      });
+    async function verifyReadingPhone(phone) {
+      const result = await callSupabaseRpc("verify_phone_access", { input_phone: phone, input_system_type: SYSTEM_TYPE });
+      const account = Array.isArray(result) ? result[0] : null;
+      if (!account || !account.access_code_id) throw new Error("该手机号尚未开通阅读理解，请联系老师授权。");
+      return account;
+    }
+
+    async function loadReadingProgress(mode, credential) {
+      const rows = await callSupabaseRpc(mode === "phone" ? "get_phone_learning_progress" : "get_learning_progress", mode === "phone" ? { input_phone: credential, input_system_type: SYSTEM_TYPE } : { input_code: credential, input_system_type: SYSTEM_TYPE });
       (Array.isArray(rows) ? rows : []).forEach(row => {
         if (row && row.lesson_id && row.progress && row.progress.answer) {
           state.answers[row.lesson_id] = row.progress.answer;
@@ -1824,8 +2465,8 @@
     async function saveReadingProgress(lessonId, answer) {
       if (!activeAccessCode) return;
       try {
-        await callSupabaseRpc("save_learning_progress", {
-          input_code: activeAccessCode,
+        await callSupabaseRpc(activeLoginMode === "phone" ? "save_phone_learning_progress" : "save_learning_progress", {
+          ...(activeLoginMode === "phone" ? { input_phone: activeAccessCode } : { input_code: activeAccessCode }),
           input_system_type: SYSTEM_TYPE,
           input_lesson_id: lessonId,
           input_progress: { answer },
@@ -1843,77 +2484,86 @@
       renderAll();
     }
 
-    async function completeReadingLogin(code) {
-      const account = await verifyReadingCode(code);
+    async function completeReadingLogin(mode, credential) {
+      const account = mode === "phone" ? await verifyReadingPhone(credential) : await verifyReadingCode(credential);
       const name = await window.StudentProfile.ensure({
-        code,
+        code: `${mode}:${credential}`,
         account,
-        bindName: studentName => callSupabaseRpc("bind_student_name", {
-          input_code: code,
-          input_system_type: SYSTEM_TYPE,
-          input_student_name: studentName
-        })
+        bindName: studentName => callSupabaseRpc(mode === "phone" ? "bind_phone_student_name" : "bind_student_name", mode === "phone" ? { input_phone: credential, input_system_type: SYSTEM_TYPE, input_student_name: studentName } : { input_code: credential, input_system_type: SYSTEM_TYPE, input_student_name: studentName })
       });
       window.StudentProfile.applyBrand(name, SYSTEM_TYPE);
-      activeAccessCode = code;
-      localStorage.setItem(LOGIN_STORAGE_KEY, code);
-      await loadReadingProgress(code);
+      activeAccessCode = credential;
+      activeLoginMode = mode;
+      localStorage.setItem(LOGIN_MODE_KEY, mode);
+      if (mode === "phone") { localStorage.setItem(PHONE_STORAGE_KEY, credential); localStorage.removeItem(LOGIN_STORAGE_KEY); }
+      else { localStorage.setItem(LOGIN_STORAGE_KEY, credential); localStorage.removeItem(PHONE_STORAGE_KEY); }
+      await loadReadingProgress(mode, credential);
       unlockReadingApp();
     }
 
     async function initReadingLogin() {
       const form = $("readingLoginForm");
-      const input = $("readingLoginCode");
+      const codeInput = $("readingLoginCode");
+      const phoneInput = $("readingLoginPhone");
       const button = $("readingLoginButton");
       const errorBox = $("readingLoginError");
+      const tabs = document.querySelectorAll("[data-login-mode]");
+      let mode = "code";
+      function setMode(next, persist = true) { mode = next === "phone" ? "phone" : "code"; if (persist) localStorage.setItem(LOGIN_MODE_KEY, mode); tabs.forEach(tab => { const active = tab.dataset.loginMode === mode; tab.classList.toggle("active", active); tab.setAttribute("aria-selected", String(active)); tab.tabIndex = active ? 0 : -1; }); document.querySelectorAll("[data-login-field]").forEach(field => field.hidden = field.dataset.loginField !== mode); errorBox.textContent = ""; setTimeout(() => (mode === "phone" ? phoneInput : codeInput).focus(), 0); }
+      tabs.forEach(tab => tab.addEventListener("click", () => setMode(tab.dataset.loginMode)));
+      codeInput.addEventListener("input", () => { codeInput.value = String(codeInput.value || "").replace(/[^A-Za-z0-9]/g, "").slice(0, 12); errorBox.textContent = ""; });
+      phoneInput.addEventListener("input", () => { phoneInput.value = String(phoneInput.value || "").replace(/\D/g, "").slice(0, 11); errorBox.textContent = ""; });
 
       form.addEventListener("submit", async event => {
         event.preventDefault();
-        const code = String(input.value || "").replace(/[^A-Za-z0-9]/g, "").slice(0, 12);
-        if (!code) { errorBox.textContent = "请输入登录码。"; return; }
-        button.disabled = true;
+        const input = mode === "phone" ? phoneInput : codeInput;
+        const credential = mode === "phone" ? String(input.value || "").replace(/\D/g, "").slice(0, 11) : String(input.value || "").replace(/[^A-Za-z0-9]/g, "").slice(0, 12);
+        if (mode === "phone" && !/^1\d{10}$/.test(credential)) { errorBox.textContent = "请输入正确的11位手机号。"; return; }
+        if (!credential) { errorBox.textContent = mode === "phone" ? "请输入手机号。" : "请输入登录码。"; return; }
+        form.querySelectorAll('button[type="submit"]').forEach(item => item.disabled = true);
         button.textContent = "正在验证...";
         errorBox.textContent = "";
         try {
-          await completeReadingLogin(code);
+          await completeReadingLogin(mode, credential);
         } catch (error) {
-          localStorage.removeItem(LOGIN_STORAGE_KEY);
-          errorBox.textContent = "登录码不正确，或不可用于当前专项。";
+          errorBox.textContent = error.message || "登录失败，请检查后重试。";
         } finally {
-          button.disabled = false;
+          form.querySelectorAll('button[type="submit"]').forEach(item => item.disabled = false);
           button.textContent = "进入题库";
         }
       });
 
-      const savedCode = localStorage.getItem(LOGIN_STORAGE_KEY);
-      if (!savedCode) { input.focus(); return; }
-      input.value = savedCode;
+      const savedMode = localStorage.getItem(LOGIN_MODE_KEY) === "phone" ? "phone" : "code";
+      const saved = savedMode === "phone" ? localStorage.getItem(PHONE_STORAGE_KEY) : localStorage.getItem(LOGIN_STORAGE_KEY);
+      if (!saved) { setMode(savedMode, false); return; }
+      setMode(savedMode, false);
+      (savedMode === "phone" ? phoneInput : codeInput).value = saved;
       button.disabled = true;
       button.textContent = "正在恢复进度...";
       try {
-        await completeReadingLogin(savedCode);
+        await completeReadingLogin(savedMode, saved);
       } catch (error) {
-        localStorage.removeItem(LOGIN_STORAGE_KEY);
-        errorBox.textContent = "原登录状态已失效，请重新输入登录码。";
-        input.focus();
+        localStorage.removeItem(savedMode === "phone" ? PHONE_STORAGE_KEY : LOGIN_STORAGE_KEY);
+        errorBox.textContent = "原登录状态已失效，请重新登录。";
+        (savedMode === "phone" ? phoneInput : codeInput).focus();
       } finally {
         button.disabled = false;
         button.textContent = "进入题库";
       }
     }
 
-    passages.push(...window.joint1Reading, ...window.urumqi08Passages, ...window.urumqi38Reading);
+    passages.push(...window.urumqi38Reading, ...window.urumqi08Passages, ...window.urumqi126Passages, ...window.joint1Reading);
     renderAll();
     document.addEventListener("DOMContentLoaded", initReadingLogin);
   </script>
-  <script src="data/imported-passages.js"></script>
-<script src="reading-mobile.js?v=20261201"></script>
+  <script>window.LATEST_IMPORT_BATCH = "20261019";</script>
+  <script src="data/imported-passages.js?v=20261015-structure-2"></script>
+  <script src="data/imported-midterm-20261019.js?v=20261019-1"></script>
+  <script src="../vocabulary/low_words.js?v=20260919-reading-card-1"></script>
+  <script src="../vocabulary/mid_words.js?v=20260919-reading-card-1"></script>
+  <script src="../vocabulary/extra_words.js?v=20260919-reading-card-1"></script>
+  <script src="../vocabulary/doc_words.js?v=20260919-reading-card-1"></script>
+  <script src="data/passage-translations.js?v=20260920-youdao-1"></script>
+<script src="reading-mobile.js?v=20261201-home-login-fix"></script>
 </body>
 </html>
-
-
-
-
-
-
-
