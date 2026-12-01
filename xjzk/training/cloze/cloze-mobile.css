@@ -1,0 +1,70 @@
+/* Mobile workbench: keep the source and reasoning in independent scroll areas. */
+.cloze-question-nav { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+.cloze-question-nav span { font-size: 12px; color: var(--muted); }
+.cloze-question-nav button { padding: 7px 9px; font-size: 12px; }
+.cloze-result-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+@media (max-width: 760px) {
+  body.module-cloze .collocation-review-list,
+  body.module-cloze .collocation-review-list.compact { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  body.module-cloze .collocation-review-card,
+  body.module-cloze .collocation-review-list.compact .collocation-review-card { min-height: 0; margin: 0; padding: 0; }
+  body.module-cloze .collocation-card-inner { display: grid; min-height: 76px; height: auto; margin: 0; }
+  body.module-cloze .collocation-card-face { position: relative; inset: auto; grid-area: 1 / 1; display: grid; align-content: center; min-width: 0; min-height: 76px; gap: 4px; padding: 10px; margin: 0; border-radius: 9px; overflow-wrap: anywhere; box-shadow: 0 3px 9px #5530800c; }
+  body.module-cloze .collocation-card-face strong { font-size: 13px; line-height: 1.4; }
+  body.module-cloze .collocation-card-face span,
+  body.module-cloze .collocation-card-face small { font-size: 11px; line-height: 1.35; margin: 0; }
+  body.module-cloze .collocation-review { gap: 8px; margin-bottom: 12px; padding: 10px; }
+  body.module-cloze .collocation-review-heading { flex-direction: row; align-items: center; gap: 6px; }
+  body.module-cloze .collocation-review-heading span { font-size: 13px; }
+  body.module-cloze .collocation-review-heading strong { font-size: 12px; padding: 4px 7px; }
+  body.cloze-training-active .cloze-site-header { display: none !important; }
+  body.module-cloze.cloze-training-active .study-mode .topbar { flex-direction: row; background: #fff !important; }
+  body.module-cloze.cloze-training-active #topTitle { font-size: 13px !important; line-height: 1.3; display: block; }
+  body.module-cloze.cloze-training-active .study-mode .top-actions { width: auto; flex: 0 0 108px; gap: 2px; }
+  body.module-cloze.cloze-training-active .study-mode .progress-box { min-width: 0; }
+  body.module-cloze.cloze-training-active #training::before { display: none; }
+  body.module-cloze.cloze-training-active #training { background: #f7f4fd !important; }
+  body.module-cloze.cloze-training-active #training > .panel-heading { display: flex; align-items: center; justify-content: space-between; height: 28px; border: 0; }
+  body.module-cloze.cloze-training-active #training > .panel-heading h3 { font-size: 12px; margin: 0; }
+  body.module-cloze.cloze-training-active #training > .panel-heading { flex-direction: row !important; justify-content: flex-end; }
+  body.module-cloze.cloze-training-active #training > .panel-heading > div { display: none; }
+  body.module-cloze.cloze-training-active #training > .panel-heading::before,
+  body.module-cloze.cloze-training-active #training > .panel-heading::after { display: none; }
+  body.module-cloze.cloze-training-active .question-title { padding-bottom: 5px; }
+  body.module-cloze .passage, body.module-cloze .filled-passage { font-size: 14px; line-height: 1.6; padding: 10px; }
+  body.module-cloze .mini-section { padding-top: 7px; margin-top: 6px; }
+  body.module-cloze .mini-section h4 { font-size: 13px; line-height: 1.35; margin: 0 0 5px; }
+  body.module-cloze .feedback, body.module-cloze .tool-guide p { font-size: 12px; line-height: 1.45; margin: 5px 0; }
+  body.module-cloze .feedback:empty { display: none; }
+  body.module-cloze .question-title { font-size: 12px; margin-bottom: 6px; gap: 6px; }
+  body.module-cloze .question-title span { overflow-wrap: anywhere; }
+  body.module-cloze .option-preview, body.module-cloze .answer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+  body.module-cloze .chip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+  body.module-cloze .option-preview-pill, body.module-cloze .choice-button { min-width: 0; min-height: 32px; padding: 6px; font-size: 12px; line-height: 1.3; overflow-wrap: anywhere; }
+  body.module-cloze .clue-list { gap: 5px; }
+  body.module-cloze .clue-pill { padding: 6px 8px; font-size: 12px; line-height: 1.4; }
+  body.module-cloze .clue-pill small { line-height: 1.4; }
+  body.module-cloze .collocation-box { padding: 7px; }
+  body.module-cloze .collocation-box p, body.module-cloze .sentence-check { font-size: 13px; line-height: 1.5; margin: 5px 0; }
+  body.module-cloze .blank-btn { min-height: 26px; padding: 2px 5px; margin: 0 2px; font-size: 13px; line-height: 1.4; }
+  body.module-cloze.cloze-training-active { overflow: hidden; }
+  body.cloze-training-active .study-mode .topbar { position: fixed; inset: 0 0 auto; height: 62px; z-index: 25; display: flex; align-items: center; gap: 6px; padding: 5px 9px; margin: 0; background: #fff; border-bottom: 1px solid var(--line); }
+  body.cloze-training-active .topbar > div:first-child { flex: 1; min-width: 0; }
+  body.cloze-training-active .topbar h2 { font-size: 13px; line-height: 1.3; margin: 0; }
+  body.cloze-training-active #topEnglishTitle, body.cloze-training-active .topbar .eyebrow { display: none; }
+  body.cloze-training-active .top-actions { display: flex; flex-direction: column; gap: 2px; min-width: 100px; }
+  body.cloze-training-active #backHomeBtn { font-size: 11px; min-height: 26px; padding: 3px 6px; }
+  body.cloze-training-active .progress-box { width: 100%; min-width: 0; font-size: 10px; }
+  body.cloze-training-active .progress-track { height: 3px; }
+  body.cloze-training-active #gate, body.cloze-training-active #result, body.cloze-training-active #verify { display: none !important; }
+  body.cloze-training-active #training { position: fixed; inset: 62px 0 0; height: calc(100vh - 62px); height: calc(100dvh - 62px); z-index: 20; display: flex; flex-direction: column; gap: 5px; margin: 0; padding: 6px 7px max(6px, env(safe-area-inset-bottom)); border: 0; border-radius: 0; background: #f7f4fd; box-shadow: none; }
+  body.cloze-training-active #training > .panel-heading { flex: 0 0 auto; margin: 0; padding: 0; min-height: 26px; }
+  body.cloze-training-active #training > .panel-heading .eyebrow, body.cloze-training-active #training .step-subtitle { display: none; }
+  body.cloze-training-active #training > .panel-heading h3 { font-size: 12px; margin: 0; }
+  body.cloze-training-active #resetBtn { min-height: 26px; padding: 3px 8px; font-size: 11px; }
+  body.cloze-training-active .training-layout { display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 6px; align-items: stretch; }
+  body.cloze-training-active #passage { flex: 0 0 34%; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scroll-behavior: auto; border-radius: 10px; }
+  body.cloze-training-active .question-panel { position: relative; top: auto; flex: 1; min-height: 0; width: 100%; max-width: none; padding: 8px 9px 0; overflow-y: auto; overscroll-behavior: contain; border-radius: 12px 12px 0 0; box-shadow: 0 -3px 14px #55308016; }
+  body.cloze-training-active .cloze-question-nav { position: sticky; bottom: 0; z-index: 2; padding: 6px 0; background: #fff; }
+  body.cloze-training-active .empty-state { font-size: 13px; line-height: 1.5; }
+}

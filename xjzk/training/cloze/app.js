@@ -4103,6 +4103,7 @@ function maybeApplyLocalPreview() {
 }
 
 function enterHome() {
+  document.body.classList.remove("cloze-training-active");
   els.appShell.classList.add("home-mode");
   els.appShell.classList.remove("study-mode");
   showHomeEntry(false);
@@ -4111,6 +4112,7 @@ function enterHome() {
 }
 
 function enterStudy() {
+  document.body.classList.remove("cloze-training-active");
   els.appShell.classList.remove("home-mode");
   els.appShell.classList.add("study-mode");
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -4992,6 +4994,17 @@ function selectQuestion(id) {
   renderToolStep(question);
   renderAnswerStep(question);
   renderSentenceCheck(question);
+  updateClozeQuestionNav();
+  if (window.matchMedia("(max-width: 760px)").matches) {
+    document.querySelector(".question-panel").scrollTop = 0;
+    requestAnimationFrame(() => {
+      const blank = els.passage.querySelector(".blank-btn.active");
+      if (blank) {
+        const delta = blank.getBoundingClientRect().top - els.passage.getBoundingClientRect().top;
+        if (delta < 8 || delta > els.passage.clientHeight - 40) els.passage.scrollTop += delta - els.passage.clientHeight / 2;
+      }
+    });
+  }
 }
 
 function renderOptionPreview(question) {
@@ -5428,7 +5441,8 @@ function chooseAnswer(question, option, button) {
   renderSentenceCheck(question);
   toggleAnswerVisibility(question);
   updateProgress();
-  if (allAnswered()) showResult();
+  if (allAnswered() && !window.matchMedia("(max-width: 760px)").matches) showResult();
+  updateClozeQuestionNav();
 }
 
 function buildAnswerFeedback(question, option) {
@@ -6264,6 +6278,8 @@ function renderHighFrequencyReview() {
 }
 
 function showVerify() {
+  if (!allAnswered()) return;
+  document.body.classList.remove("cloze-training-active");
   unlockPanel("verify");
   els.verify.classList.remove("hidden");
   renderCollocationReview();
@@ -6273,6 +6289,8 @@ function showVerify() {
 }
 
 function showResult() {
+  if (!allAnswered()) return;
+  document.body.classList.remove("cloze-training-active");
   unlockPanel("result");
   els.result.classList.remove("hidden");
   setStepEnabled("result", true);
@@ -6333,6 +6351,23 @@ function renderSentenceWithAnswers(container, sentenceItem) {
 }
 
 function bindStaticEvents() {
+  document.querySelector('#clozeReviewNext')?.addEventListener('click', () => {
+    showVerify();
+    document.querySelector('[data-jump=verify]').click();
+  });
+  document.querySelector('#clozeBackTraining')?.addEventListener('click', () => {
+    document.querySelector('[data-jump=training]').click();
+  });
+  document.querySelector('[data-cloze-prev]')?.addEventListener('click', () => {
+    const index = lesson.questions.findIndex(question => question.id === state.selectedId);
+    if (index > 0) selectQuestion(lesson.questions[index - 1].id);
+  });
+  document.querySelector('[data-cloze-next]')?.addEventListener('click', () => {
+    if (allAnswered()) { showResult(); return; }
+    const index = lesson.questions.findIndex(question => question.id === state.selectedId);
+    const next = lesson.questions.slice(index + 1).find(question => !state.answers[question.id]) || lesson.questions.find(question => !state.answers[question.id]);
+    if (next) selectQuestion(next.id);
+  });
   document.querySelector(".home-return-link")?.addEventListener("click", (event) => {
     if (!confirm("是否要退出完形填空，训练其他专题")) {
       event.preventDefault();
@@ -6342,6 +6377,9 @@ function bindStaticEvents() {
   document.querySelectorAll(".step-item").forEach((button) => {
     button.addEventListener("click", () => {
       if (button.disabled) return;
+      if (["verify", "result"].includes(button.dataset.jump) && !allAnswered()) return;
+      document.body.classList.toggle("cloze-training-active", button.dataset.jump === "training");
+      if (button.dataset.jump === "training") updateClozeQuestionNav();
       document.querySelectorAll(".step-item").forEach((item) => item.classList.remove("active"));
       button.classList.add("active");
       document.querySelector(`#${button.dataset.jump}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -7990,6 +8028,22 @@ function updateProgress() {
   const total = lesson.questions.length;
   els.progressText.textContent = `${answered} / ${total} 已完成`;
   els.progressBar.style.width = `${Math.round((answered / total) * 100)}%`;
+  const complete = allAnswered();
+  els.verify.classList.toggle("hidden", !complete);
+  setStepEnabled("verify", complete);
+  document.querySelectorAll("[data-jump=verify], [data-jump=result]").forEach(button => button.classList.toggle("hidden", !complete));
+  updateClozeQuestionNav();
+}
+
+function updateClozeQuestionNav() {
+  const nav = document.querySelector('#clozeQuestionNav');
+  if (!nav) return;
+  const index = lesson.questions.findIndex(question => question.id === state.selectedId);
+  const complete = allAnswered();
+  nav.querySelector('[data-cloze-prev]').disabled = index <= 0;
+  nav.querySelector('[data-cloze-next]').textContent = complete ? '查看错题解析' : index < 0 ? '开始逐空训练' : '下一空 →';
+  nav.querySelector('[data-cloze-next]').disabled = !complete && index === lesson.questions.length - 1 && lesson.questions.every(question => question.id === state.selectedId || state.answers[question.id]);
+  nav.querySelector('[data-cloze-status]').textContent = complete ? '整篇已完成' : Object.keys(state.answers).length + ' / ' + lesson.questions.length + ' 已完成';
 }
 
 function unlockPanel(id) {

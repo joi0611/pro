@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="../../assets/theme-purple.css?v=20260716-ui3" />
     <link rel="stylesheet" href="cloze-workbook-ui.css?v=20260921-sentence-translate-2" />
     <link rel="stylesheet" href="cloze-knowledge.css?v=20261118-kp-1" />
+    <link rel="stylesheet" href="cloze-mobile.css?v=20261201-2" />
   </head>
   <body class="module-cloze">
     <a class="skip-link" href="#appShell">跳到主要内容</a>
@@ -87,8 +88,8 @@
         <nav class="step-list" aria-label="训练流程">
           <button class="step-item active" data-jump="gate">1. 首尾定调</button>
           <button class="step-item" data-jump="training">2. 逐空训练</button>
-          <button class="step-item" data-jump="result" disabled>3. 错题解析</button>
-          <button class="step-item" data-jump="verify">4. 复盘提升</button>
+          <button class="step-item hidden" data-jump="result" disabled>3. 错题解析</button>
+          <button class="step-item hidden" data-jump="verify" disabled>4. 复盘提升</button>
         </nav>
       </aside>
 
@@ -223,7 +224,7 @@
             <h2><span id="topTitle" class="top-title-main">颜色们的争吵</span> <span id="topEnglishTitle">The Colors Argued</span></h2>
           </div>
           <div class="top-actions">
-            <button id="backHomeBtn" class="ghost-button">← 返回完形填空首页</button>
+            <button id="backHomeBtn" class="ghost-button">← 返回目录</button>
             <div class="progress-box">
             <span id="progressText">待解锁</span>
             <div class="progress-track">
@@ -307,6 +308,11 @@
                   <p id="sentenceCheck" class="sentence-check"></p>
                 </section>
               </div>
+              <div id="clozeQuestionNav" class="cloze-question-nav">
+                <button type="button" class="ghost-button" data-cloze-prev disabled>← 上一空</button>
+                <span data-cloze-status aria-live="polite"></span>
+                <button type="button" class="primary-button" data-cloze-next>开始逐空训练</button>
+              </div>
             </aside>
           </div>
         </section>
@@ -324,10 +330,14 @@
           </div>
           <div id="scoreBox" class="score-box"></div>
           <div id="mistakeTable" class="mistake-table"></div>
+          <div class="cloze-result-actions">
+            <button type="button" class="primary-button" id="clozeReviewNext">下一步：固定搭配与精读</button>
+            <button type="button" class="ghost-button" id="clozeBackTraining">返回逐空训练</button>
+          </div>
           <button id="resultHomeBtn" class="primary-button return-home-button">返回主页继续选题</button>
         </section>
 
-        <section id="verify" class="panel study-panel">
+        <section id="verify" class="panel study-panel hidden">
           <div class="panel-heading">
             <p class="eyebrow">复盘提升区</p>
           </div>
@@ -402,6 +412,6 @@
 <script src="urumqi126-cihu-midterm-20261026.js?v=20261126-context-review"></script>
 <script src="urumqi-joint1-202611.js?v=20261126-context-review"></script>
 <script src="dual-route-review-20261126.js?v=20261126-official-review"></script>
-  <script src="app.js?v=20261126-official-review"></script>
+  <script src="app.js?v=20261201-mobile-1"></script>
   </body>
 </html>
