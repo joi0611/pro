@@ -8,6 +8,7 @@
     { id: 'gzcloze', name: '广州完形填空', group: 'three', url: '/gzcloze/' },
     { id: 'shcloze', name: '上海完形填空', group: 'three', url: '/shcloze/' },
     { id: 'seven_choice', name: '全国中考7选5', group: 'three', url: '/7-5task/' },
+    { id: 'national_junior_grammar', name: '全国中考语法填空', group: 'three', url: '/zkgrammar/' },
     { id: 'national_grammar', name: '高考语法填空', group: 'legacy' }
   ];
   const groups = ['national', 'three', 'legacy'];
