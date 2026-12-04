@@ -1,5 +1,6 @@
 const NATIONAL_ORIGIN = 'https://national-origin.yunmianas.cn';
 const ADMIN_ENTRIES = {
+  '/zkgrammar/admin.html': 'national_junior_grammar',
   '/national-admin': 'national_cloze',
   '/national-admin/': 'national_cloze',
   '/eazycloze/admin.html': 'national_cloze',
@@ -27,7 +28,7 @@ export function middleware(context) {
 }
 
 export const config = {
-  matcher: ['/admin', '/admin.html', '/national-admin', '/national-admin/',
+  matcher: ['/zkgrammar/admin.html', '/admin', '/admin.html', '/national-admin', '/national-admin/',
     '/7-5task/admin.html', '/7-5task/admin-supabase.html', '/gzcloze/admin.html', '/shcloze/admin.html',
     '/three-api/:path*', '/eazycloze', '/eazycloze/:path*', '/national-api/:path*']
 };
