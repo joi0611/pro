@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <title>短文填空训练系统 | @无限进步</title>
+    <link rel="stylesheet" href="./styles.css?v=20261203-grammar-audit" />
+    <link rel="stylesheet" href="./assets/theme-purple.css?v=20260716-ui3" />
+    <link rel="stylesheet" href="./assets/workbook-modules.css?v=20260716-1" />
+    <link rel="stylesheet" href="./mobile.css?v=20261204-mobile-compact" />
+    <link rel="stylesheet" href="./access.css?v=20261204-phone-1" />
+    <script src="./access.js?v=20261204-phone-1"></script>
+  </head>
+  <body class="module-grammar access-locked">
+    <section id="phoneLogin" class="phone-login" aria-labelledby="phoneLoginTitle">
+      <div class="phone-login-card">
+        <div class="phone-login-brand">∞ @无限进步</div>
+        <h1 id="phoneLoginTitle">全国中考语法填空</h1>
+        <p class="phone-login-description">先判断，再填空。登录后开始思路链训练。</p>
+        <form id="phoneLoginForm">
+          <label for="loginPhone">手机号登录</label>
+          <input id="loginPhone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="11" pattern="1[3-9][0-9]{9}" placeholder="请输入已开通的11位手机号" required aria-describedby="phoneLoginMessage phoneLoginNote" />
+          <p id="phoneLoginMessage" role="status" aria-live="polite"></p>
+          <button id="phoneLoginSubmit" type="submit" disabled>登录并开始训练</button>
+        </form>
+        <p id="phoneLoginNote" class="phone-login-note">由老师提前开通手机号，无需短信验证码。<br>尚未开通，请联系老师。</p>
+      </div>
+    </section>
+    <a class="skip-link" href="#mainContent">跳到主要内容</a>
+    <header class="workbook-site-header">
+      <a class="workbook-brand" href="./index.html"><span class="workbook-brand-mark">∞</span><strong class="student-system-brand">@无限进步</strong></a>
+      <nav class="workbook-main-nav"><a href="./index.html">首页</a><span class="active">专项训练</span><button type="button" onclick="document.querySelector('[data-view=review]')?.click()">学习记录</button></nav>
+    </header>
+    <div class="app-shell" id="mainContent">
+      <aside class="sidebar">
+        <div class="brand"><div class="brand-mark logo-mark" aria-hidden="true">∞</div><div><strong>短文填空训练系统</strong><span>@无限进步</span></div></div>
+        <nav class="nav" aria-label="主功能导航">
+          <button class="nav-item" data-view="transform">词性转换</button>
+          <button class="nav-item active" data-view="exam">真题训练</button>
+          <button class="nav-item" data-view="review">错题复盘</button>
+        </nav>
+      </aside>
+      <main class="workspace">
+        <div class="account-controls"><span id="accountPhone"></span><span id="accountMessage" role="status"></span><button id="logoutAccount" type="button">退出登录</button></div>
+        <header class="topbar empty-topbar" aria-hidden="true"></header>
+        <section class="view" id="view-map" aria-labelledby="mapTitle">
+          <div class="section-head"><div><h2 id="mapTitle">核心考点闯关区</h2><p>点击导图节点查看考察点、线索和易错点；真题测试中的每一步都能对应回这里。</p></div><button class="ghost-btn" id="resetDrill">重置本题</button></div>
+          <div class="map-layout"><div class="mind-map" id="mindMap" aria-label="给词填空考点一览表"></div><article class="drill-panel"><div class="level-title"><span id="activeBadge">动词语态</span><h3 id="drillTitle">动词语态排雷</h3></div><div class="sentence-box" id="sentenceBox"></div><div class="hint-strip" id="hintStrip">点击左侧考点，右侧显示讲解。</div><div class="options-grid" id="optionsGrid"></div><div class="explain-box" id="explainBox">这里保留讲解，不做题。</div></article></div>
+        </section>
+        <section class="view" id="view-transform" aria-labelledby="transformTitle">
+          <div class="section-head"><div><h2 id="transformTitle">词性转换训练</h2><p>先判断括号中提示词的词性与变化方向，再拼写最终答案。</p></div></div>
+          <article class="transform-card" id="transformTrainer"></article>
+        </section>
+        <section class="view active" id="view-exam" aria-labelledby="examTitle"><div class="section-head"><div><h2 id="examTitle">真题练习篇目</h2><p>先选择篇目，再进入分步做题。点击原文空格，右侧显示判断链和选项。</p></div><button class="primary-btn grammar-print-btn" type="button" onclick="printGrammarPaper()">PDF打印</button></div><article class="exam-card"><div id="examList"></div><div class="exam-feedback" id="examFeedback"></div></article></section>
+        <section class="view" id="view-review" aria-labelledby="reviewTitle"><div class="section-head"><div><h2 id="reviewTitle">错题复盘</h2><p>这里只保留做错的题目。</p></div></div><div class="review-grid single"><article class="mistake-book"><h3>错题本</h3><div id="mistakeList"></div></article></div></section>
+      </main>
+    </div>
+    <footer class="site-footer">@无限进步</footer>
+    <script src="./articles.js?v=20261203-path-recheck"></script>
+    <script src="./word-transform-tasks.js?v=20261203-path-recheck"></script>
+    <script src="./app.js?v=20261204-phone-1"></script>
+    <script src="./grammar-word-data.js"></script>
+    <script src="./grammar-reading.js?v=20261203-collection-import"></script>
+  </body>
+</html>
