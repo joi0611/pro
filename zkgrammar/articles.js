@@ -443,7 +443,7 @@ window.examArticleBank = {
         ],
         "hasPrompt": false,
         "clue": "amazing / kung fu is",
-        "explain": "shown 后接宾语从句，空处 how 修饰形容词 amazing，表达“功夫有多么令人惊叹”。how 在这里是连接副词，不是关系代词。",
+        "explain": "how 修饰形容词 amazing，在 shown the world 后引导感叹式宾语从句，表示“功夫多么令人惊叹”。本题按连接副词分析，选“副词”，填写 how。",
         "noPromptType": "副词",
         "noPromptTypeOptions": [
           "冠词",
@@ -452,7 +452,7 @@ window.examArticleBank = {
           "代词",
           "副词"
         ],
-        "point": "连接副词 how 引导宾语从句",
+        "point": "连接副词 how 引导感叹式宾语从句",
         "options": [
           "what",
           "how",
@@ -13665,26 +13665,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。我被邀请到一家餐馆吃一顿丰盛的晚餐。根据“Once, I …to a big dinner at a restaurant.” 和提示词可知，此处表达“我被邀请”，应该用被动语态，且根据“Once”可知，应该用一般过去时的被动语态，主语是 I，be 动词用 was。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Once",
-                "type": "predicate"
-              },
-              {
-                "text": "to a big dinner",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Once",
-                "type": "predicate"
-              },
-              {
-                "text": "to a big dinner",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Once",
@@ -13831,26 +13813,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。我和三个朋友在家里举行了一个聚会。根据“Last month, I…a party with three friends in my home.”和提示词可知，此处表达“举行了一个聚会”，根据“Last month”可知，应该用一般过去时， have 的过去式是 had。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Last month",
-                "type": "predicate"
-              },
-              {
-                "text": "a party with three",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Last month",
-                "type": "predicate"
-              },
-              {
-                "text": "a party with three",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Last month",
@@ -14290,18 +14254,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。杰森叔叔告诉我他们救了一家人的宠物，扑灭了大火。根据“Uncle Jason told me they saved a family’s pet and put out the fire.”可知，此处描述的是过去发生的事情，应用一般过去时，动词用过去式 returned。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "When they",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "When they",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "When they",
@@ -14400,26 +14354,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。一对老夫妇在他们家里发现了一条蛇，杰森叔叔被派去帮忙。根据“Last night, an old couple found a snake in their house and Uncle Jason...to offer help.”可知，此处描述的是过去发生的事情，应用一般过去时，且主语 Uncle Jason 与动词 send 之间是被动关系，应用一般过去时的被动语态，主语是第三人称单数，be 动词用 was。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "house and Uncle Jason",
-                "type": "predicate"
-              },
-              {
-                "text": "to offer help",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "house and Uncle Jason",
-                "type": "predicate"
-              },
-              {
-                "text": "to offer help",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "house and Uncle Jason",
@@ -14620,34 +14556,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。承载着沂蒙地区质朴而勤劳的精神内涵。根据“in the 1940s”可知，此处是一般过去时。分析句子可知，主语 the song 与谓语 create 之间是被动关系，故此处是一般过去时的被动语态 was/were done。主语是第三人称单数，be 动词用 was。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "in the 1940s",
-                "type": "predicate"
-              },
-              {
-                "text": "reporters that the song",
-                "type": "predicate"
-              },
-              {
-                "text": "in the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "in the 1940s",
-                "type": "predicate"
-              },
-              {
-                "text": "reporters that the song",
-                "type": "predicate"
-              },
-              {
-                "text": "in the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "in the 1940s",
@@ -15048,34 +14958,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。它已经举办了众多精彩的演出。根据“so far”可知，此处是现在完成时，其结构是 have/has done。主语是 it，助动词用 has。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "so far",
-                "type": "predicate"
-              },
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "plenty of wonderful performances",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "so far",
-                "type": "predicate"
-              },
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "plenty of wonderful performances",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "so far",
@@ -15316,26 +15200,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。《长城保护条例》开始生效。根据“In 2006”可知句子用一般过去时，动词用过去式。 ",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "In 2006",
-                "type": "predicate"
-              },
-              {
-                "text": "into effect",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "In 2006",
-                "type": "predicate"
-              },
-              {
-                "text": "into effect",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "In 2006",
@@ -15799,26 +15665,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。我去年从大学毕业了，现在在一家公司上班。根据“last year”可知，时态是一般过去时， 动词用过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "last year",
-                "type": "predicate"
-              },
-              {
-                "text": "from college last year",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "last year",
-                "type": "predicate"
-              },
-              {
-                "text": "from college last year",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "last year",
@@ -16021,34 +15869,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。但我们很多人喜欢滑雪和单板滑雪（请看我拍的照片）。本句时态用一般现在时，主语是“everyone”，动词用三单，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "everyone",
-                "type": "predicate"
-              },
-              {
-                "text": "don’t know if everyone",
-                "type": "predicate"
-              },
-              {
-                "text": "winter sports in Norway",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "everyone",
-                "type": "predicate"
-              },
-              {
-                "text": "don’t know if everyone",
-                "type": "predicate"
-              },
-              {
-                "text": "winter sports in Norway",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "everyone",
@@ -16207,26 +16029,8 @@ window.examArticleBank = {
             "predicate": ""
           },
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Looking forward to",
-                "type": "nonPredicate"
-              },
-              {
-                "text": "you soon",
-                "type": "nonPredicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Looking forward to",
-                "type": "nonPredicate"
-              },
-              {
-                "text": "you soon",
-                "type": "nonPredicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Looking forward to",
@@ -16339,26 +16143,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。根据“It…a long history”可知，主语是第三人称单数，时态为一般现在时，动词用三单形式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "a long history and",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "a long history and",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "It",
@@ -16623,34 +16409,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。根据“during the Song dynasty”可知，时态为一般过去时，动词用过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "during the Song dynasty",
-                "type": "predicate"
-              },
-              {
-                "text": "And landscape painting",
-                "type": "predicate"
-              },
-              {
-                "text": "its height during the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "during the Song dynasty",
-                "type": "predicate"
-              },
-              {
-                "text": "And landscape painting",
-                "type": "predicate"
-              },
-              {
-                "text": "its height during the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "during the Song dynasty",
@@ -16744,26 +16504,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。通常被称为“细线”画。根据“One…gongbi”可知，主语是单数，时态为一般现在时。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "One",
-                "type": "predicate"
-              },
-              {
-                "text": "gongbi often referred to",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "One",
-                "type": "predicate"
-              },
-              {
-                "text": "gongbi often referred to",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "One",
@@ -16842,26 +16584,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。根据“it…to draw”可知，此处是被动语态，时态为一般现在时， 主语是三单。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Very often it",
-                "type": "predicate"
-              },
-              {
-                "text": "to draw people or",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Very often it",
-                "type": "predicate"
-              },
-              {
-                "text": "to draw people or",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Very often it",
@@ -17033,26 +16757,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。它们具有永恒的价值。本句时态是一般现在时，主语是复数，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "and they",
-                "type": "predicate"
-              },
-              {
-                "text": "of lasting value",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "and they",
-                "type": "predicate"
-              },
-              {
-                "text": "of lasting value",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "and they",
@@ -17188,26 +16894,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。本句主语是动作的承受者，时态是过去时，主语是复数，所以用一般过去时的被动语态。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "These books",
-                "type": "predicate"
-              },
-              {
-                "text": "before the Qin Dynasty",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "These books",
-                "type": "predicate"
-              },
-              {
-                "text": "before the Qin Dynasty",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "These books",
@@ -17586,26 +17274,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。根据“Many waterways”和“water for crop fields” 可知，此处描述过去的事实，动词用一般过去时 provided。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Many waterways",
-                "type": "predicate"
-              },
-              {
-                "text": "water for crop fields",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Many waterways",
-                "type": "predicate"
-              },
-              {
-                "text": "water for crop fields",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Many waterways",
@@ -17968,34 +17638,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。根据“includes eight paintings”可知， 主语 It 为单数，动词用第三人称单数 shows。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "includes eight paintings",
-                "type": "predicate"
-              },
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "early human activities on",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "includes eight paintings",
-                "type": "predicate"
-              },
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "early human activities on",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "includes eight paintings",
@@ -18313,26 +17957,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。他们就会相处得更好。learn“学习”，句子是一般现在时，主语是 everyone，动词用三单形式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "If everyone",
-                "type": "predicate"
-              },
-              {
-                "text": "tolerance",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "If everyone",
-                "type": "predicate"
-              },
-              {
-                "text": "tolerance",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "If everyone",
@@ -18673,26 +18299,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。人们需要地图来寻找方向。 根据时间状语 In the past 可知，时态是一般过去时，谓语动词需用过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "people",
-                "type": "predicate"
-              },
-              {
-                "text": "maps to find directions",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "people",
-                "type": "predicate"
-              },
-              {
-                "text": "maps to find directions",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "people",
@@ -18775,26 +18383,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。地图是手工绘制的。主语 maps 与动词 draw 之间是被动关系，地图被手工绘制，且描述过去事实，用一般过去时的被动语态，draw 用其过去分词。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "maps were",
-                "type": "predicate"
-              },
-              {
-                "text": "by hand",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "maps were",
-                "type": "predicate"
-              },
-              {
-                "text": "by hand",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "maps were",
@@ -19181,26 +18771,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。但其目的保持不变。 主语 purpose 是单数，且描述客观事实，用一般现在时，故谓语动词用其三单形式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "but their purpose",
-                "type": "predicate"
-              },
-              {
-                "text": "the same",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "but their purpose",
-                "type": "predicate"
-              },
-              {
-                "text": "the same",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "but their purpose",
@@ -19537,34 +19109,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。还培养了许多工人。根据“Since then”可知，时态是现在完成时， 主语是单数，has invented 符合句意，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Since then",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "many new stitches",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Since then",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "many new stitches",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Since then",
@@ -19741,26 +19287,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为情态动词 + be + done。根据“Many bronzes can only”可知，主语与 see 是被动关系， 情态动词后接动词原形，be seen 符合句意，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Many bronzes can only",
-                "type": "predicate"
-              },
-              {
-                "text": "in museums",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Many bronzes can only",
-                "type": "predicate"
-              },
-              {
-                "text": "in museums",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Many bronzes can only",
@@ -20123,34 +19651,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。许多人去夜校进修。根据“In the 1980s”可知，句子用一般过去时，谓语动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "In the 1980s",
-                "type": "predicate"
-              },
-              {
-                "text": "many people",
-                "type": "predicate"
-              },
-              {
-                "text": "to night schools for",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "In the 1980s",
-                "type": "predicate"
-              },
-              {
-                "text": "many people",
-                "type": "predicate"
-              },
-              {
-                "text": "to night schools for",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "In the 1980s",
@@ -20936,26 +20438,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为过去进行时。蒋和他的同学乘出租车前往考场，突然他的同学摔倒了，有心脏病发作的迹象。根据“At about 8:10 a.m.”可知，此处描述的是过去某一时刻正在做的事情，要用过去进行时： was/were doing，主语是 Jiang，be 动词要用 was。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Jiang",
-                "type": "predicate"
-              },
-              {
-                "text": "to the testing place",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Jiang",
-                "type": "predicate"
-              },
-              {
-                "text": "to the testing place",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Jiang",
@@ -21391,26 +20875,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。学校为蒋组织了一次补考。本句时态为一般过去时，主语 a make-up exam 是动作的承受者，要用一般过去时的被动语态。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "a make-up exam",
-                "type": "predicate"
-              },
-              {
-                "text": "for Jiang",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "a make-up exam",
-                "type": "predicate"
-              },
-              {
-                "text": "for Jiang",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "a make-up exam",
@@ -21891,34 +21357,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。我国在河流的环境保护方面做出了很大的努力。根据“So far”可知，此处应使用现在完成时，主语是“our country”，助动词用 has。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "So far",
-                "type": "predicate"
-              },
-              {
-                "text": "our country",
-                "type": "predicate"
-              },
-              {
-                "text": "great efforts in the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "So far",
-                "type": "predicate"
-              },
-              {
-                "text": "our country",
-                "type": "predicate"
-              },
-              {
-                "text": "great efforts in the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "So far",
@@ -22173,26 +21613,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为情态动词 + be + done。有些食物可以以自然形态食用，比如巧克力蛋糕和水果。主语 some foods 和动词 eat 之间是被动关系，故此处用含有情态动词的被动语态 can be done。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "some foods can",
-                "type": "predicate"
-              },
-              {
-                "text": "in their natural forms",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "some foods can",
-                "type": "predicate"
-              },
-              {
-                "text": "in their natural forms",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "some foods can",
@@ -22758,26 +22180,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。根据“were…(divide) into”可知，此处是被动语态结构， 表示“被分成”，动词用过去分词 divided。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "The students were",
-                "type": "predicate"
-              },
-              {
-                "text": "into small groups to",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "The students were",
-                "type": "predicate"
-              },
-              {
-                "text": "into small groups to",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "The students were",
@@ -23371,34 +22775,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。他已经派送了超过 72 万个包裹，且没有出现任何错误。根据“In the past seven years”可知句子用现在完成时，主语是 he，助动词用 has，send 的过去分词是 sent。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "In the past seven years",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "over",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "In the past seven years",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "over",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "In the past seven years",
@@ -23738,26 +23116,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。这个罐子被称为“好事罐”。根据“the jug”和“Good Things Jug”可知，此处是被动语态，表示“被称作”，用一般现在时的被动语态“is called”。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the jug",
-                "type": "predicate"
-              },
-              {
-                "text": "Good Things Jug",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the jug",
-                "type": "predicate"
-              },
-              {
-                "text": "Good Things Jug",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the jug",
@@ -23970,34 +23330,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。根据“a few things”可知，谓语动词用复数形式 are。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "a few things",
-                "type": "predicate"
-              },
-              {
-                "text": "Here",
-                "type": "predicate"
-              },
-              {
-                "text": "a few things from",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "a few things",
-                "type": "predicate"
-              },
-              {
-                "text": "Here",
-                "type": "predicate"
-              },
-              {
-                "text": "a few things from",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "a few things",
@@ -24112,34 +23446,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。我们教我的宠物猫用脚拍手。根据“went camping”可知，时态是一般过去时，teach 的过去式是 taught。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "went camping",
-                "type": "predicate"
-              },
-              {
-                "text": "There we",
-                "type": "predicate"
-              },
-              {
-                "text": "my pet cat how",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "went camping",
-                "type": "predicate"
-              },
-              {
-                "text": "There we",
-                "type": "predicate"
-              },
-              {
-                "text": "my pet cat how",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "went camping",
@@ -24431,34 +23739,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。根据“future life”可知，此处用一般将来时“will make”。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "future life",
-                "type": "predicate"
-              },
-              {
-                "text": "I am sure it",
-                "type": "predicate"
-              },
-              {
-                "text": "a big difference in",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "future life",
-                "type": "predicate"
-              },
-              {
-                "text": "I am sure it",
-                "type": "predicate"
-              },
-              {
-                "text": "a big difference in",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "future life",
@@ -24610,7 +23892,7 @@ window.examArticleBank = {
           "acceptable"
         ],
         "answerSlots": 1,
-        "explain": "句意：起初，这些计划不易被接受。根据“were not easily”可知此处可以用被动语态，accept 的过去分词为 accepted。另外这里也可以用形容词 acceptable“可接受的”作表语。故填 accept/acceptable。",
+        "explain": "句意：起初，这些计划不易被接受。根据“were not easily”可知此处可以用被动语态，accept 的过去分词为 accepted。另外这里也可以用形容词 acceptable“可接受的”作表语。故填 accepted/acceptable。",
         "clue": "were not easily / plans were not easily / because people didn’t believe",
         "pos": "动词",
         "posOptions": [
@@ -24644,34 +23926,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。这些计划不易被接受。根据“were not easily”可知此处可以用被动语态，accept 的过去分词为 accepted。另外这里也可以用形容词 acceptable“可接受的”作表语。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "were not easily",
-                "type": "predicate"
-              },
-              {
-                "text": "plans were not easily",
-                "type": "predicate"
-              },
-              {
-                "text": "because people didn’t believe",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "were not easily",
-                "type": "predicate"
-              },
-              {
-                "text": "plans were not easily",
-                "type": "predicate"
-              },
-              {
-                "text": "because people didn’t believe",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "were not easily",
@@ -24805,26 +24061,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为情态动词 + 动词原形。根据“would”可知后面需用动词原形。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "would",
-                "type": "predicate"
-              },
-              {
-                "text": "the north gate would",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "would",
-                "type": "predicate"
-              },
-              {
-                "text": "the north gate would",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "would",
@@ -25016,26 +24254,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。根据上下文时态可知，此处是一般过去时，需用 follow 的过去式 followed。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Then people",
-                "type": "predicate"
-              },
-              {
-                "text": "him without question",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Then people",
-                "type": "predicate"
-              },
-              {
-                "text": "him without question",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Then people",
@@ -25113,26 +24333,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。根据上下文时态可知，此处是一般过去时，需用 become 的过去式 became。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Qin",
-                "type": "predicate"
-              },
-              {
-                "text": "the strongest of all",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Qin",
-                "type": "predicate"
-              },
-              {
-                "text": "the strongest of all",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Qin",
@@ -25361,18 +24563,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。铃响了。时态是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the bell",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the bell",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the bell",
@@ -25500,18 +24692,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。”林明喊道。时态是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Lin Ming",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Lin Ming",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Lin Ming",
@@ -25798,26 +24980,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。根据“in the future.”可知，本句是一般将来时(will do)。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "He hopes that he",
-                "type": "predicate"
-              },
-              {
-                "text": "people from Hong Kong",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "He hopes that he",
-                "type": "predicate"
-              },
-              {
-                "text": "people from Hong Kong",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "He hopes that he",
@@ -25931,34 +25095,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。本句陈述事实，用一般现在时；主语“the astronauts”是复数，be 动词用 are。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the astronauts",
-                "type": "predicate"
-              },
-              {
-                "text": "thinks that the astronauts",
-                "type": "predicate"
-              },
-              {
-                "text": "true heroes",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the astronauts",
-                "type": "predicate"
-              },
-              {
-                "text": "thinks that the astronauts",
-                "type": "predicate"
-              },
-              {
-                "text": "true heroes",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the astronauts",
@@ -26110,8 +25248,8 @@ window.examArticleBank = {
         ],
         "answerSlots": 1,
         "explain": "句意：它标志着冬天的结束和春天的开始。时态是一般现在时，主语是 It，动词用三单，故填 marks。",
-        "clue": "It / the end of the",
-        "pos": "名词",
+        "clue": "It / the end of the winter season",
+        "pos": "动词",
         "posOptions": [
           "名词",
           "动词",
@@ -26119,17 +25257,67 @@ window.examArticleBank = {
           "数词",
           "代词"
         ],
-        "focus": "可数名词变复数",
-        "point": "可数名词变复数",
+        "focus": "谓语动词",
+        "point": "一般现在时",
         "focusOptions": [
-          "可数名词变复数",
-          "名词原形",
-          "名词所有格",
-          "名词变形容词"
+          "谓语动词",
+          "非谓语动词",
+          "动词变名词",
+          "动词变形容词"
         ],
         "options": [
           "marks"
-        ]
+        ],
+        "verbFlow": {
+          "hasChangedVerb": "没有",
+          "route": "谓语",
+          "predicateKind": "时态",
+          "acceptedPredicateKinds": [
+            "时态",
+            "主谓一致"
+          ],
+          "structure": "一般现在时",
+          "acceptedStructures": [
+            "一般现在时"
+          ],
+          "skeleton": {
+            "subject": "It",
+            "predicate": ""
+          },
+          "timeCue": "陈述春节的常规意义，用一般现在时；主语 It 为第三人称单数，mark 加 -s。",
+          "highlights": {
+            "changedVerb": [
+              {
+                "text": "It",
+                "type": "subject"
+              }
+            ],
+            "route": [
+              {
+                "text": "It",
+                "type": "subject"
+              }
+            ],
+            "focus": [
+              {
+                "text": "It",
+                "type": "tenseClue"
+              }
+            ],
+            "structure": [
+              {
+                "text": "It",
+                "type": "tenseClue"
+              }
+            ],
+            "answer": [
+              {
+                "text": "It",
+                "type": "tenseClue"
+              }
+            ]
+          }
+        }
       },
       {
         "no": 2,
@@ -26365,26 +25553,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。本句主语是动作的承受者，时态是一般现在时，所以用一般现在时的被动语态 be done，主语是复数，be 动词用 are，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Red peonies",
-                "type": "predicate"
-              },
-              {
-                "text": "to people to show",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Red peonies",
-                "type": "predicate"
-              },
-              {
-                "text": "to people to show",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Red peonies",
@@ -26636,26 +25806,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。根据“who started the Han Dynasty and made Xi’an his capital. ”可知描述过去的事，用一般过去时，give 过去式为 gave。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "it the name Chang’",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "it the name Chang’",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "He",
@@ -27028,26 +26180,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。形容词短语 be known as 表示“被称为”。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "It is best",
-                "type": "predicate"
-              },
-              {
-                "text": "as a center for",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "It is best",
-                "type": "predicate"
-              },
-              {
-                "text": "as a center for",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "It is best",
@@ -27238,34 +26372,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。他开始在法国销售传统的山西刀削面。根据“In 2022”可知，是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "In 2022",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "selling traditional Shanxi sliced",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "In 2022",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "selling traditional Shanxi sliced",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "In 2022",
@@ -27360,34 +26468,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。根据“Sliced noodles are also...Daoxioomian in Chinese.”可知，此处是 be called“被称为”，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Sliced noodles",
-                "type": "predicate"
-              },
-              {
-                "text": "Sliced noodles are also",
-                "type": "predicate"
-              },
-              {
-                "text": "Daoxioomian in Chinese",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Sliced noodles",
-                "type": "predicate"
-              },
-              {
-                "text": "Sliced noodles are also",
-                "type": "predicate"
-              },
-              {
-                "text": "Daoxioomian in Chinese",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Sliced noodles",
@@ -27839,26 +26921,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。此处是固定短语 be seen as“被视为”，句子是一般现在时，主语是 it，be 动词用 is。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "as",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "as",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "It",
@@ -27997,26 +27061,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。句子是一般现在时，主语是 each，谓语动词用三单形式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Each dish",
-                "type": "predicate"
-              },
-              {
-                "text": "its own style",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Each dish",
-                "type": "predicate"
-              },
-              {
-                "text": "its own style",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Each dish",
@@ -28277,26 +27323,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。tell“讲述”，动词。本句是一般现在时，主语是第三人称单数，谓语动词用其单三形式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "This text",
-                "type": "predicate"
-              },
-              {
-                "text": "how some common food",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "This text",
-                "type": "predicate"
-              },
-              {
-                "text": "how some common food",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "This text",
@@ -28411,26 +27439,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。并很快传遍了整个欧洲。take“携带”，动词。此处指土豆被带到欧洲，是被动语态，动词用其过去分词形式。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "They were",
-                "type": "predicate"
-              },
-              {
-                "text": "to Europe in the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "They were",
-                "type": "predicate"
-              },
-              {
-                "text": "to Europe in the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "They were",
@@ -28508,26 +27518,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。但由于价格高昂，它仍然是富人的饮品。become“成为”，动词。本句描述过去的事，应为一般过去时，谓语动词用其过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Tea drinking soon",
-                "type": "predicate"
-              },
-              {
-                "text": "fashionable there but because",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Tea drinking soon",
-                "type": "predicate"
-              },
-              {
-                "text": "fashionable there but because",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Tea drinking soon",
@@ -29033,34 +28025,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。多年前制作的《木兰》帮助中国传统文化被世界学习。本句主语是动作的承受者，结合 “years ago”可知，用一般过去时的被动语态，主语是“Mulan”，be 动词用 was。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "years ago",
-                "type": "predicate"
-              },
-              {
-                "text": "Mulan",
-                "type": "predicate"
-              },
-              {
-                "text": "which",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "years ago",
-                "type": "predicate"
-              },
-              {
-                "text": "Mulan",
-                "type": "predicate"
-              },
-              {
-                "text": "which",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "years ago",
@@ -29154,26 +28120,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。本句时态是一般现在时，主语是“Traditional Chinese culture”，动词用三单。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Traditional Chinese culture",
-                "type": "predicate"
-              },
-              {
-                "text": "special experiences for the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Traditional Chinese culture",
-                "type": "predicate"
-              },
-              {
-                "text": "special experiences for the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Traditional Chinese culture",
@@ -29309,26 +28257,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。中国航天局将 3 名航天员和近 100 个实验柜送往天宫空间站。 send“发送”，动词。根据“At 8: 59 p. m. on April 25, 2024”可知，时态是一般过去时，谓语动词用其过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "it",
-                "type": "predicate"
-              },
-              {
-                "text": "three astronauts and nearly",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "it",
-                "type": "predicate"
-              },
-              {
-                "text": "three astronauts and nearly",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "it",
@@ -29410,26 +28340,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。本句陈述事实，是一般现在时，主语是复数，be 动词用 are。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "The three astronauts",
-                "type": "predicate"
-              },
-              {
-                "text": "Ye Guangfu",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "The three astronauts",
-                "type": "predicate"
-              },
-              {
-                "text": "Ye Guangfu",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "The three astronauts",
@@ -29826,34 +28738,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。张和她的团队在过去几年里制作了许多中国传统武术视频。根据“in the past few years”可知，强调动作的持续，所以用现在完成时，主语是复数名词，所以助动词用 have，后跟过去分词 made。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "in the past few years",
-                "type": "predicate"
-              },
-              {
-                "text": "Zhang and her team",
-                "type": "predicate"
-              },
-              {
-                "text": "many",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "in the past few years",
-                "type": "predicate"
-              },
-              {
-                "text": "Zhang and her team",
-                "type": "predicate"
-              },
-              {
-                "text": "many",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "in the past few years",
@@ -30144,26 +29030,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。不可数名词 love 作主语，时态是一般现在时，所以谓语动词用三单形式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "love for martial arts",
-                "type": "predicate"
-              },
-              {
-                "text": "from her family",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "love for martial arts",
-                "type": "predicate"
-              },
-              {
-                "text": "from her family",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "love for martial arts",
@@ -30376,34 +29244,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在进行时。她现在还在向外国人推广武术。根据“now”可知，时态是现在进行时，主语是第三人称单数，所以 be 动词用 is，后跟 work 的现在分词。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "now",
-                "type": "predicate"
-              },
-              {
-                "text": "Zhang",
-                "type": "predicate"
-              },
-              {
-                "text": "to promote the martial",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "now",
-                "type": "predicate"
-              },
-              {
-                "text": "Zhang",
-                "type": "predicate"
-              },
-              {
-                "text": "to promote the martial",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "now",
@@ -30620,34 +29462,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。该节日被列为国家级非物质文化遗产。根据“In 2008”可知，此处是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "In 2008",
-                "type": "predicate"
-              },
-              {
-                "text": "the festival",
-                "type": "predicate"
-              },
-              {
-                "text": "a national-level intangible cultural",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "In 2008",
-                "type": "predicate"
-              },
-              {
-                "text": "the festival",
-                "type": "predicate"
-              },
-              {
-                "text": "a national-level intangible cultural",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "In 2008",
@@ -30737,26 +29553,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。自贡元宵节已经传到了中国许多地方和世界上 80 多个国家。根据 So far 可知， 此处用现在完成时 have/has done 的结构，主语是单数形式，助动词用 has，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the Zigong lantern festival",
-                "type": "predicate"
-              },
-              {
-                "text": "many places in China",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the Zigong lantern festival",
-                "type": "predicate"
-              },
-              {
-                "text": "many places in China",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the Zigong lantern festival",
@@ -31324,26 +30122,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。think“认为”，动词。时态是一般过去时，谓语动词用其过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Lu Ban",
-                "type": "predicate"
-              },
-              {
-                "text": "it was easy",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Lu Ban",
-                "type": "predicate"
-              },
-              {
-                "text": "it was easy",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Lu Ban",
@@ -31614,18 +30394,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。invent“发明”，动词。此处指雨伞被发明，应为被动语态。时态是一般过去时，应为一般过去时的被动语态。主语是单数，be 动词用 was。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "So the umbrella",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "So the umbrella",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "So the umbrella",
@@ -31831,18 +30601,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。如果火车上有安静车厢，你会发现一个“安静”的标志。此处是 if 引导的条件状语从句，动作未发生，满足“主将从现”原则，主句用一般将来时。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "you",
@@ -32437,34 +31197,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。这位老妇人已经出版了六本书，总长度超过 60 万字。根据“So far,”可知，本句是现在完成时(have/has done)，主语是单数，助动词用 has；publish 的过去分词为 published。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "So far,",
-                "type": "predicate"
-              },
-              {
-                "text": "the elderly woman",
-                "type": "predicate"
-              },
-              {
-                "text": "six books",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "So far,",
-                "type": "predicate"
-              },
-              {
-                "text": "the elderly woman",
-                "type": "predicate"
-              },
-              {
-                "text": "six books",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "So far,",
@@ -32775,34 +31509,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。admire“尊敬”，动词。根据“since ancient times”可知，时态是现在完成时，主语是人称复数，助动词用 have。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "since ancient times",
-                "type": "predicate"
-              },
-              {
-                "text": "So they",
-                "type": "predicate"
-              },
-              {
-                "text": "the dragon since ancient",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "since ancient times",
-                "type": "predicate"
-              },
-              {
-                "text": "So they",
-                "type": "predicate"
-              },
-              {
-                "text": "the dragon since ancient",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "since ancient times",
@@ -33078,34 +31786,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。中国人在汉代开始了舞龙运动。start“开始”，动词。由“by”可知， 此处是被动语态。结合“during the Han Dynasty”可知，时态是一般过去时，故此处是一般过去时的被动语态，主语是第三人称单数，be 动词用 was。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "by",
-                "type": "predicate"
-              },
-              {
-                "text": "during the Han Dynasty",
-                "type": "predicate"
-              },
-              {
-                "text": "Dragon Dance",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "by",
-                "type": "predicate"
-              },
-              {
-                "text": "during the Han Dynasty",
-                "type": "predicate"
-              },
-              {
-                "text": "Dragon Dance",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "by",
@@ -33227,34 +31909,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为情态动词 + 动词原形。因为它需要大量的人力、大量的资金和特殊的技能。 run“使运转”，动词。根据常识可知，几个人无法舞动一条巨长的龙。结合“needs”可知，时态是一般现在时，故用情态动词 can’t 表“不能”，动词 run 用原形。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "needs",
-                "type": "predicate"
-              },
-              {
-                "text": "But a small group",
-                "type": "predicate"
-              },
-              {
-                "text": "a very long dragon",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "needs",
-                "type": "predicate"
-              },
-              {
-                "text": "But a small group",
-                "type": "predicate"
-              },
-              {
-                "text": "a very long dragon",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "needs",
@@ -33589,26 +32245,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。但在他上学后，他们就不能经常见面了。本句时态是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "other often after he",
-                "type": "predicate"
-              },
-              {
-                "text": "school",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "other often after he",
-                "type": "predicate"
-              },
-              {
-                "text": "school",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "other often after he",
@@ -34030,26 +32668,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。本句主语是动作的承受者，时态是一般过去时，所以用一般过去时的被动语态，主语是复数，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "The mountains",
-                "type": "predicate"
-              },
-              {
-                "text": "with white snow",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "The mountains",
-                "type": "predicate"
-              },
-              {
-                "text": "with white snow",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "The mountains",
@@ -34287,18 +32907,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。我听到熊妈妈的一声大吼。本句时态是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "a loud roar",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "a loud roar",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "a loud roar",
@@ -34514,34 +33124,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为过去进行时。根据“Back home”可知回到家的时候，妈妈正在看新闻，用过去进行时，主语是 Mum，be 动词用 was。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Back home",
-                "type": "predicate"
-              },
-              {
-                "text": "Mum",
-                "type": "predicate"
-              },
-              {
-                "text": "the news",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Back home",
-                "type": "predicate"
-              },
-              {
-                "text": "Mum",
-                "type": "predicate"
-              },
-              {
-                "text": "the news",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Back home",
@@ -34631,26 +33215,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。此处表示过去的动作对现在的影响，用现在完成时，主语是 you，助动词用 have，变疑问句时，把助动词 have 放主语之前，动词用过去分词 heard。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Grace",
-                "type": "predicate"
-              },
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Grace",
-                "type": "predicate"
-              },
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Grace",
@@ -34728,18 +33294,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为情态动词 + 动词原形。根据“I have to talk to Mark first.”可知要先找 Mark 谈谈，所以什么都不能说， mustn’t“不能，禁止”，情态动词后加动词原形。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "anything",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "anything",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "anything",
@@ -34805,26 +33361,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在进行时。根据“The police...for you”可知此处强调警察正在寻找，直接引语中用现在进行时，此处主语 the police 指代复数，be 动词用 are。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "The police",
-                "type": "predicate"
-              },
-              {
-                "text": "for you",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "The police",
-                "type": "predicate"
-              },
-              {
-                "text": "for you",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "The police",
@@ -35005,34 +33543,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。爸爸告诉我，我们都要搬到伦敦，因为梅尔来自伦敦。根据“That night”可知句子用过去时，动词用过去式 told“告诉”。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "That night",
-                "type": "predicate"
-              },
-              {
-                "text": "Father",
-                "type": "predicate"
-              },
-              {
-                "text": "me that we would",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "That night",
-                "type": "predicate"
-              },
-              {
-                "text": "Father",
-                "type": "predicate"
-              },
-              {
-                "text": "me that we would",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "That night",
@@ -35126,26 +33638,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。此处描述客观事实，用一般现在时，主语是复数，be 动词用 are。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "grandpa and my friends",
-                "type": "predicate"
-              },
-              {
-                "text": "in Manchester",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "grandpa and my friends",
-                "type": "predicate"
-              },
-              {
-                "text": "in Manchester",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "grandpa and my friends",
@@ -35223,26 +33717,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。根据“What...you...”可知此处询问他打算怎么办，直接引语中用一般将来时 be going to do，主语是 you，be 动词用 are，变疑问句时把 be 动词 are 放主语之前。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "What",
-                "type": "predicate"
-              },
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "What",
-                "type": "predicate"
-              },
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "What",
@@ -35445,8 +33921,8 @@ window.examArticleBank = {
         ],
         "answerSlots": 1,
         "explain": "句意：周四，来自法国五所中学的学生在来自中国的教授和学生的指导下体验了书法和篆刻。 experience“体验，经验”，名词/动词。事情发生在过去，时态是一般过去时，谓语动词用其过去式。故填 experienced。",
-        "clue": "five French middle schools / calligraphy",
-        "pos": "名词",
+        "clue": "On Thursday / students / calligraphy",
+        "pos": "动词",
         "posOptions": [
           "名词",
           "动词",
@@ -35454,27 +33930,66 @@ window.examArticleBank = {
           "数词",
           "代词"
         ],
-        "focus": "名词变形容词",
-        "point": "名词变形容词",
+        "focus": "谓语动词",
+        "point": "一般过去时",
         "focusOptions": [
-          "名词变形容词",
-          "名词原形",
-          "可数名词变复数",
-          "名词所有格",
+          "谓语动词",
+          "非谓语动词",
+          "动词变名词",
           "动词变形容词"
         ],
-        "acceptedPos": [
-          "名词",
-          "动词"
-        ],
-        "focusByPos": {
-          "名词": "名词变形容词",
-          "动词": "动词变形容词"
-        },
-        "posNote": "提示词有多种常用词性，本题最终需要形容词。按所选出发词性继续分析，答案仍按汇编填写。",
         "options": [
           "experienced"
-        ]
+        ],
+        "verbFlow": {
+          "hasChangedVerb": "没有",
+          "route": "谓语",
+          "predicateKind": "时态",
+          "acceptedPredicateKinds": [
+            "时态"
+          ],
+          "structure": "一般过去时",
+          "acceptedStructures": [
+            "一般过去时"
+          ],
+          "skeleton": {
+            "subject": "students",
+            "predicate": ""
+          },
+          "timeCue": "On Thursday 指文中已发生的文化体验活动，students 为主语，experience 作谓语，用过去式 experienced。",
+          "highlights": {
+            "changedVerb": [
+              {
+                "text": "students",
+                "type": "subject"
+              }
+            ],
+            "route": [
+              {
+                "text": "students",
+                "type": "subject"
+              }
+            ],
+            "focus": [
+              {
+                "text": "On Thursday",
+                "type": "tenseClue"
+              }
+            ],
+            "structure": [
+              {
+                "text": "On Thursday",
+                "type": "tenseClue"
+              }
+            ],
+            "answer": [
+              {
+                "text": "On Thursday",
+                "type": "tenseClue"
+              }
+            ]
+          }
+        }
       },
       {
         "no": 3,
@@ -36091,18 +34606,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。make“制作”，动词。it 指宇航服，与动词之间存在被动关系，且制作宇航服这件事发生在过去，应为一般过去时。主语 it 指第三人称单数，故用 be 动词 was，make 用其过去分词。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "don’t know when it",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "don’t know when it",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "don’t know when it",
@@ -36168,26 +34673,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。我妹妹告诉我她饿了。tell“告诉”，动词。此处是含 when 引导的时间状语从句的复合句，从句动作发生时，主句动作正在进行，指妹妹说她饿了的时候，我们正在 ……。主句是过去进行时，从句应为一般过去时，谓语动词用其过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "spaceship when my sister",
-                "type": "predicate"
-              },
-              {
-                "text": "me she was hungry",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "spaceship when my sister",
-                "type": "predicate"
-              },
-              {
-                "text": "me she was hungry",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "spaceship when my sister",
@@ -36265,26 +34752,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为过去进行时。他们在烤饼干，所以我们吃了一些。eat“吃”，动词。此处是含 while 引导的时间状语从句的复合句，从句是过去进行时，结构是 was/were doing，主语是复数，be 动词用 were。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "While we",
-                "type": "predicate"
-              },
-              {
-                "text": "a pizza",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "While we",
-                "type": "predicate"
-              },
-              {
-                "text": "a pizza",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "While we",
@@ -36441,34 +34910,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。从那时起，他就对中国的传统文化产生了浓厚的兴趣。根据 “since then”可知，句子应用现在完成时，主语为 he，助动词用 has。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "since then",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "a deep interest in",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "since then",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "a deep interest in",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "since then",
@@ -36589,26 +35032,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。我开始接触龙舟比赛。根据“in the spring of 2023”可知，句子应用一般过去时， 主语 I 与动词 introduce 存在被动关系，句子应用一般过去时的被动语态，be 动词应用 was。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "in the spring of 2023",
-                "type": "predicate"
-              },
-              {
-                "text": "to the dragon boat",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "in the spring of 2023",
-                "type": "predicate"
-              },
-              {
-                "text": "to the dragon boat",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "in the spring of 2023",
@@ -37010,18 +35435,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。主要是因为它们是在工厂里制作的，通常在买的时候已经放了好几个月了。空格前 they 指代“月饼”，与动词 buy 之间是被动关系，此句是一般现在时，应填一般现在时被动语态，根据 they 可知，助动词用 are，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "by the time they",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "by the time they",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "by the time they",
@@ -37056,7 +35471,7 @@ window.examArticleBank = {
           "yourself"
         ],
         "answerSlots": 1,
-        "explain": "句意：无论你是自己吃还是作为礼物送给朋友，它们都很神奇。当宾语与主语为同一人称时，宾语用反身代词，此处是“无论你自己吃”，故填 yourself。",
+        "explain": "you 对应的反身代词 yourself 在这里强调“你自己”，与 giving them to your friends 形成对照。eating 的宾语已经是 them，yourself 不是 eating 的宾语，也不能用“宾语与主语相同”来解释。按汇编填写 yourself。",
         "clue": "whether you’re eating them / or giving them to",
         "pos": "代词",
         "posOptions": [
@@ -37356,7 +35771,7 @@ window.examArticleBank = {
           "instruction"
         ],
         "answerSlots": 1,
-        "explain": "句意：认真按照烹饪说明去做很重要。instruction“说明”，可数名词，此空应填其复数形式，故填 instructions。",
+        "explain": "按汇编答案表填写 instruction，本路径选择“名词原形”。注意：同一汇编的逐题解析另写 instructions（名词复数），答案表与解析存在冲突，不能据此判定复数表达不合语法。",
         "clue": "to follow the cooking / carefully",
         "pos": "名词",
         "posOptions": [
@@ -37376,7 +35791,8 @@ window.examArticleBank = {
         ],
         "options": [
           "instruction"
-        ]
+        ],
+        "sourceConflict": "答案表 instruction；详细解析 instructions。按用户要求保留答案表，不把这道题作为单复数唯一规则的依据。"
       },
       {
         "no": 9,
@@ -37783,26 +36199,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。《蒙娜丽莎》被带到华盛顿和纽约参加艺术展。根据“In 1962, the Mona Lisa was...to Washington and New York for artwork shows.”可知，《蒙娜丽莎》被带到华盛顿和纽约参加艺术展， 此处与 was 构成被动语态，用动词过去分词 taken，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the Mona Lisa was",
-                "type": "predicate"
-              },
-              {
-                "text": "to Washington and New",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the Mona Lisa was",
-                "type": "predicate"
-              },
-              {
-                "text": "to Washington and New",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the Mona Lisa was",
@@ -37880,26 +36278,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。博物馆想为这幅画投保。本句时态是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the museum",
-                "type": "predicate"
-              },
-              {
-                "text": "to insure",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the museum",
-                "type": "predicate"
-              },
-              {
-                "text": "to insure",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the museum",
@@ -38208,34 +36588,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。当然，我最美好的回忆之一是我在阿根廷看到了一种叫做南露脊鲸的鲸鱼。根据“got” 可知，本句是一般过去时，one 作主语，谓语动词用单数 was。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "got",
-                "type": "predicate"
-              },
-              {
-                "text": "of my best memories",
-                "type": "predicate"
-              },
-              {
-                "text": "when I got to",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "got",
-                "type": "predicate"
-              },
-              {
-                "text": "of my best memories",
-                "type": "predicate"
-              },
-              {
-                "text": "when I got to",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "got",
@@ -38576,34 +36930,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。野生亚洲象的数量超过了 300 头。本句主语中心词是“the number of”，强调整体数量，时态是一般过去时，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the number of",
-                "type": "predicate"
-              },
-              {
-                "text": "of wild Asian elephants",
-                "type": "predicate"
-              },
-              {
-                "text": "more than",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the number of",
-                "type": "predicate"
-              },
-              {
-                "text": "of wild Asian elephants",
-                "type": "predicate"
-              },
-              {
-                "text": "more than",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the number of",
@@ -38819,26 +37147,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在进行时。当地政府正在考虑一些聪明的方法来与这些可爱但淘气的动物相处。根据“So the local government is...of some smart ways to get along with the cute but naughty animals.”可知，动作正在发生，时态是现在进行时，动词用现在分词形式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the local government is",
-                "type": "predicate"
-              },
-              {
-                "text": "of some smart ways",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the local government is",
-                "type": "predicate"
-              },
-              {
-                "text": "of some smart ways",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the local government is",
@@ -38973,26 +37283,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为否定祈使句：don’t + 动词原形。不要穿颜色鲜艳的衣服。助动词 don’t 后用动词原形，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "don’t",
-                "type": "predicate"
-              },
-              {
-                "text": "bright-colored clothes",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "don’t",
-                "type": "predicate"
-              },
-              {
-                "text": "bright-colored clothes",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "don’t",
@@ -39267,18 +37559,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。所以我决定自己买一个。本句时态是一般过去时，所以动词用过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "they were right",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "they were right",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "they were right",
@@ -39401,34 +37683,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为情态动词 + 动词原形。但他不能带着他的狗。情态动词“can’t”后用动词原形，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "can’t",
-                "type": "predicate"
-              },
-              {
-                "text": "but he can’t",
-                "type": "predicate"
-              },
-              {
-                "text": "his dog with him",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "can’t",
-                "type": "predicate"
-              },
-              {
-                "text": "but he can’t",
-                "type": "predicate"
-              },
-              {
-                "text": "his dog with him",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "can’t",
@@ -39610,26 +37866,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。我学会了你必须小心对待你拥有的东西，因为它们需要付出很多努力。根据“This experience teaches me what it means to work hard and I...that you must be careful with the things you have”可知，本句可用现在完成时强调动作已经发生，或用一般现在时强调现在，主语是 I， 助动词是 have，动词用原形。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "work hard and I",
-                "type": "predicate"
-              },
-              {
-                "text": "that you must be",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "work hard and I",
-                "type": "predicate"
-              },
-              {
-                "text": "that you must be",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "work hard and I",
@@ -39777,34 +38015,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在进行时。根据“Wait a minute”可知，正在做树屋，所以说等一会，用现在进行时表示正在进行的动作，主语 we 是复数形式，助动词用 are，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Wait a minute",
-                "type": "predicate"
-              },
-              {
-                "text": "We",
-                "type": "predicate"
-              },
-              {
-                "text": "a treehouse",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Wait a minute",
-                "type": "predicate"
-              },
-              {
-                "text": "We",
-                "type": "predicate"
-              },
-              {
-                "text": "a treehouse",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Wait a minute",
@@ -39997,18 +38209,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。该句是“since+一般过去时”的从句，主句用现在完成时结构“have/has done”，主语 I 是第一人称，助动词用 have，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "it ever since I",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "it ever since I",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "it ever since I",
@@ -40078,34 +38280,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。根据前一句的“helps”可知，此句用一般现在时，主语 It 是第三人称单数形式，动词用三单，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "helps",
-                "type": "predicate"
-              },
-              {
-                "text": "It also",
-                "type": "predicate"
-              },
-              {
-                "text": "us shade",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "helps",
-                "type": "predicate"
-              },
-              {
-                "text": "It also",
-                "type": "predicate"
-              },
-              {
-                "text": "us shade",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "helps",
@@ -40195,34 +38371,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。我们都会跳进一大堆五颜六色的树叶中。根据“were”以及“began”可知，此句是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "were",
-                "type": "predicate"
-              },
-              {
-                "text": "began",
-                "type": "predicate"
-              },
-              {
-                "text": "We",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "were",
-                "type": "predicate"
-              },
-              {
-                "text": "began",
-                "type": "predicate"
-              },
-              {
-                "text": "We",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "were",
@@ -40312,26 +38462,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为情态动词 + 动词原形。根据前文的描述可知，家里的每一位成员都发表了这棵大树给自己留下的美好的回忆，所以这里是说必须要把这棵树保留下来，must“必须”，后接动词原形，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "We",
-                "type": "predicate"
-              },
-              {
-                "text": "our tree",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "We",
-                "type": "predicate"
-              },
-              {
-                "text": "our tree",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "We",
@@ -40409,34 +38541,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。以后我们会帮助清理树叶！根据“in the future”可知，此处用一般将来时 will do 的结构，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "in the future",
-                "type": "predicate"
-              },
-              {
-                "text": "promise him that we",
-                "type": "predicate"
-              },
-              {
-                "text": "clean the leaves in",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "in the future",
-                "type": "predicate"
-              },
-              {
-                "text": "promise him that we",
-                "type": "predicate"
-              },
-              {
-                "text": "clean the leaves in",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "in the future",
@@ -40526,34 +38632,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为过去进行时。他正在打扫院子。根据“At that time”可知，此处用过去进行时“was/were doing”的结构， 主语 he 是第三人称单数形式，助动词用 was，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "At that time",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "the yard",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "At that time",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "the yard",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "At that time",
@@ -40735,26 +38815,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。主语“The tree”与动词 save 之间是被动关系，结合后一句“came”可知， 此处用一般过去时被动语态“was/were done”，主语是单数形式，助动词用 was，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "The tree",
-                "type": "predicate"
-              },
-              {
-                "text": "came",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "The tree",
-                "type": "predicate"
-              },
-              {
-                "text": "came",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "The tree",
@@ -40898,26 +38960,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。《第 15 号前奏曲》，更为人所知的是它的昵称，《“雨滴”前奏曲》。know“知道”，动词，此处指它的昵称被人们所知道，应为被动语态，结构是 be done，know 用其过去分词。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "is better",
-                "type": "predicate"
-              },
-              {
-                "text": "by its nickname",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "is better",
-                "type": "predicate"
-              },
-              {
-                "text": "by its nickname",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "is better",
@@ -40995,26 +39039,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为过去进行时。他写了《第十五号前奏曲》。wait“等待”，动词。此处是含 while 引导的时间状语从句的复合句，主句动作发生时，从句动作正在进行，且事情发生在过去，故从句应为过去进行时，主语是第三人称单数，应用 be 动词 was。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "While he",
-                "type": "predicate"
-              },
-              {
-                "text": "for Sand",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "While he",
-                "type": "predicate"
-              },
-              {
-                "text": "for Sand",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "While he",
@@ -41061,8 +39087,8 @@ window.examArticleBank = {
           "her"
         ],
         "answerSlots": 1,
-        "explain": "句意：Sand 回来后，肖邦为她演奏了乐曲。she“她”，代词主格。played 是动词，其后应接代词宾格 her 作宾语。故填 her。",
-        "clue": "Chopin played / the music",
+        "explain": "Chopin played her the music 相当于 Chopin played the music to her。her 是人称代词 she 的宾格，作 played 的间接宾语；the music 是直接宾语。这里不是 her 修饰后面的名词。",
+        "clue": "played / the music",
         "pos": "代词",
         "posOptions": [
           "名词",
@@ -41071,12 +39097,12 @@ window.examArticleBank = {
           "数词",
           "代词"
         ],
-        "focus": "形容词性物主代词",
-        "point": "形容词性物主代词",
+        "focus": "人称代词宾格",
+        "point": "人称代词宾格：双宾语结构",
         "focusOptions": [
-          "形容词性物主代词",
           "人称代词主格",
           "人称代词宾格",
+          "形容词性物主代词",
           "反身代词"
         ],
         "options": [
@@ -41664,26 +39690,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。他跳进汨罗江。jump“跳”，动词。事情发生在过去，应为一般过去时，谓语动词用其过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "into Miluo River after",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "into Miluo River after",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "He",
@@ -42028,34 +40036,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。如瑞典、加拿大和美国。hold“举办”，动词。根据“every year”可知，本句是一般现在时，主语是复数，谓语动词用其原形。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "every year",
-                "type": "predicate"
-              },
-              {
-                "text": "Many western countries",
-                "type": "predicate"
-              },
-              {
-                "text": "dragon boat races every",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "every year",
-                "type": "predicate"
-              },
-              {
-                "text": "Many western countries",
-                "type": "predicate"
-              },
-              {
-                "text": "dragon boat races every",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "every year",
@@ -42343,34 +40325,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。根据“since 1984”可知用现在完成时，区域“Deng”后接助动词 has，be 的过去分词形式 been。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "since 1984",
-                "type": "predicate"
-              },
-              {
-                "text": "Deng",
-                "type": "predicate"
-              },
-              {
-                "text": "a member of the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "since 1984",
-                "type": "predicate"
-              },
-              {
-                "text": "Deng",
-                "type": "predicate"
-              },
-              {
-                "text": "a member of the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "since 1984",
@@ -42555,34 +40511,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。最终他得到了去太空旅行的机会。主语“he”与动词 give 之间是动宾关系，结合“spent”可知用一般过去时的被动语态，其结构为 was/were done，主语 he 后用 be 动词 was，give 的过去分词 given。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "spent",
-                "type": "predicate"
-              },
-              {
-                "text": "and waiting and he",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "spent",
-                "type": "predicate"
-              },
-              {
-                "text": "and waiting and he",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "he",
@@ -42672,34 +40602,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。从不抱怨。根据“complained”可知用一般过去时，take 的过去式 took。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "complained",
-                "type": "predicate"
-              },
-              {
-                "text": "She",
-                "type": "predicate"
-              },
-              {
-                "text": "care of the whole",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "complained",
-                "type": "predicate"
-              },
-              {
-                "text": "She",
-                "type": "predicate"
-              },
-              {
-                "text": "care of the whole",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "complained",
@@ -43008,34 +40912,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。他戴着一顶灰色的帽子和穿着一条蓝色的裤子。根据“Every day”可知，此句是一般现在时，主语 he 是第三人称单数形式，动词用三单，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Every day",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "a grey hat and",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Every day",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "a grey hat and",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Every day",
@@ -43279,26 +41157,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。根据 by everyone 可知，此处用被动语态，陈述事实用一般现在时，故此处应用一般现在时被动语态，主语 he 是第三人称单数形式，助动词用 is，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "by everyone in our",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "by everyone in our",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "He",
@@ -43464,26 +41324,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。主语“All the letters”与 keep 之间是动宾关系，陈述过去事实，用一般过去时的被动语态，主语是复数，be 动词用 were，keep 的过去分词 kept。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "All the letters",
-                "type": "predicate"
-              },
-              {
-                "text": "by Sarah",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "All the letters",
-                "type": "predicate"
-              },
-              {
-                "text": "by Sarah",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "All the letters",
@@ -44025,26 +41867,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。你叔叔什么都告诉我们了。根据 So far 可知，此处用现在完成时，主语是单数形式，助动词用 has，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "So far your uncle",
-                "type": "predicate"
-              },
-              {
-                "text": "us everything",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "So far your uncle",
-                "type": "predicate"
-              },
-              {
-                "text": "us everything",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "So far your uncle",
@@ -44427,26 +42251,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。主语与动词 put 之间是被动关系，and 连接并列主语看作复数形式，描述过去发生的事情，助动词用 were，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Mario and Pagani",
-                "type": "predicate"
-              },
-              {
-                "text": "into prison soon",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Mario and Pagani",
-                "type": "predicate"
-              },
-              {
-                "text": "into prison soon",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Mario and Pagani",
@@ -44604,26 +42410,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。drop“掉”，动词。分析句子可知，月亮已经掉到井里了，所以他会发现月亮在井里，过去的动作对现在产生了影响，应为现在完成时，主语 moon 是第三人称单数，故用助动词 has。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "The beautiful moon",
-                "type": "predicate"
-              },
-              {
-                "text": "into the well",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "The beautiful moon",
-                "type": "predicate"
-              },
-              {
-                "text": "into the well",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "The beautiful moon",
@@ -44804,34 +42592,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。他仰面摔倒了。break“打破，断裂”，动词。根据“fell”可知，此处是一般过去时，谓语动词用其过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "fell",
-                "type": "predicate"
-              },
-              {
-                "text": "rope on the bucket",
-                "type": "predicate"
-              },
-              {
-                "text": "and he fell on",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "fell",
-                "type": "predicate"
-              },
-              {
-                "text": "rope on the bucket",
-                "type": "predicate"
-              },
-              {
-                "text": "and he fell on",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "fell",
@@ -45771,34 +43533,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。美国举办了一个关于兔子的展览。主语 an exhibition 与动词 hold 之间是被动关系，结合“In January, 2023”可知，此处用一般过去时被动语态，主语是单数形式，助动词用 was，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "In January, 2023",
-                "type": "predicate"
-              },
-              {
-                "text": "about rabbits",
-                "type": "predicate"
-              },
-              {
-                "text": "in the US",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "In January, 2023",
-                "type": "predicate"
-              },
-              {
-                "text": "about rabbits",
-                "type": "predicate"
-              },
-              {
-                "text": "in the US",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "In January, 2023",
@@ -45974,26 +43710,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。汉字“茶”是鲁豫最后决定的。It is said that“据说”，固定句式，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "that the Chinese character",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "that the Chinese character",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "It",
@@ -46294,26 +44012,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。此句是一般现在时，主语是不可数名词，动词用三单，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Chinese tea culture",
-                "type": "predicate"
-              },
-              {
-                "text": "the Chinese way of",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Chinese tea culture",
-                "type": "predicate"
-              },
-              {
-                "text": "the Chinese way of",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Chinese tea culture",
@@ -46493,34 +44193,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。新规定将很快生效。根据“soon”可知，此处使用一般将来时，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "soon",
-                "type": "predicate"
-              },
-              {
-                "text": "the new rule",
-                "type": "predicate"
-              },
-              {
-                "text": "into force soon",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "soon",
-                "type": "predicate"
-              },
-              {
-                "text": "the new rule",
-                "type": "predicate"
-              },
-              {
-                "text": "into force soon",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "soon",
@@ -46851,26 +44525,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。本句主语是动作的承受者，时态是一般现在时，所以用一般现在时的被动语态。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "University students",
-                "type": "predicate"
-              },
-              {
-                "text": "to do more exercise",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "University students",
-                "type": "predicate"
-              },
-              {
-                "text": "to do more exercise",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "University students",
@@ -47285,26 +44941,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。时态是现在完成时，动词用过去分词形式， ",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Washed Ashore has",
-                "type": "predicate"
-              },
-              {
-                "text": "more than seventy of",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Washed Ashore has",
-                "type": "predicate"
-              },
-              {
-                "text": "more than seventy of",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Washed Ashore has",
@@ -47418,26 +45056,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。吃了它，就会生病甚至死亡。本句时态是一般现在时，主语是不可数名词，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "They think the plastic",
-                "type": "predicate"
-              },
-              {
-                "text": "food",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "They think the plastic",
-                "type": "predicate"
-              },
-              {
-                "text": "food",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "They think the plastic",
@@ -47938,26 +45558,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。我意识到有一颗学生的心帮助我学到了很多东西，这比我以往任何一次旅行都更让我满意。satisfy“使满意”，动词，根据前后句可知，本句是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "which",
-                "type": "predicate"
-              },
-              {
-                "text": "me more than any",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "which",
-                "type": "predicate"
-              },
-              {
-                "text": "me more than any",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "which",
@@ -48341,34 +45943,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。如果房子里还有酒，那么新的一年就会倒霉。根据“bad luck in the new year”可知， 此处为一般将来时 will+动词。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "bad luck in the new year",
-                "type": "predicate"
-              },
-              {
-                "text": "there",
-                "type": "predicate"
-              },
-              {
-                "text": "bad luck in the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "bad luck in the new year",
-                "type": "predicate"
-              },
-              {
-                "text": "there",
-                "type": "predicate"
-              },
-              {
-                "text": "bad luck in the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "bad luck in the new year",
@@ -48574,34 +46150,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。他的家人就鼓励他画画。根据“by his family”可知，此处用被动语态结构， 主语 he 是第三人称单数形式，助动词用 was，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "by his family",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "by his family to",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "by his family",
-                "type": "predicate"
-              },
-              {
-                "text": "he",
-                "type": "predicate"
-              },
-              {
-                "text": "by his family to",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "by his family",
@@ -48851,26 +46401,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。整段用的都是一般过去时，所以此句也用一般过去时， 动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "to work with a",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "to work with a",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "He",
@@ -49097,26 +46629,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为过去进行时。突然听到远处传来狗的叫声。根据“when we heard the cry of dogs far away.”可知，此处是 when 引导的时间状语从句，从句是一般过去时，主句表示过去正在进行的动作，用过去进行时，主语是复数，be 动词用 were，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the other young horses",
-                "type": "predicate"
-              },
-              {
-                "text": "at the lower end",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the other young horses",
-                "type": "predicate"
-              },
-              {
-                "text": "at the lower end",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the other young horses",
@@ -49251,26 +46765,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。我们就能看到狩猎了。if 引导的条件状语从句，主句用一般将来时，因为主语是第一人称 we，我们可以使用“shall+动词原形”，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "we",
-                "type": "predicate"
-              },
-              {
-                "text": "the hunt",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "we",
-                "type": "predicate"
-              },
-              {
-                "text": "the hunt",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "we",
@@ -49380,34 +46876,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。根据“already”可知，句子时态是现在完成时，主语是 they， 助动词用 have，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "already",
-                "type": "predicate"
-              },
-              {
-                "text": "They",
-                "type": "predicate"
-              },
-              {
-                "text": "the smell of the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "already",
-                "type": "predicate"
-              },
-              {
-                "text": "They",
-                "type": "predicate"
-              },
-              {
-                "text": "the smell of the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "already",
@@ -49523,26 +46993,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。主语 She 代指兔子，和动词之间是被动关系，结合前句可知，应用一般过去时的被动语态，主语是单数，be 动词用 was，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "She",
-                "type": "predicate"
-              },
-              {
-                "text": "up by one of",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "She",
-                "type": "predicate"
-              },
-              {
-                "text": "up by one of",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "She",
@@ -49712,26 +47164,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在进行时。根据语境可知，此处可以是爷爷在问作者正在做的事情，用现在进行时；另一方面，也可以是作者拍完了照，爷爷问作者刚才为什么拍照，用一般过去时。主语是 you，现在进行时 be 动词用 are；一般过去时里助动词用 did，后加动词原形，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "And why",
-                "type": "predicate"
-              },
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "And why",
-                "type": "predicate"
-              },
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "And why",
@@ -49831,26 +47265,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。并把照片分享到社交媒体上。根据 “All my friends always take photos of food in restaurants when they go out to eat,”可知此处的时态可以是一般现在时，表示经常性的动作。另一方面，可以说是先拍照，然后再分享，可以用一般将来时。主语和动词 share 之间是被动关系，应用一般现在时的被动语态：am/is/are done，或一般将来时的被动语态：will be done。主语是复数，be 动词用 are。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "and the photos",
-                "type": "predicate"
-              },
-              {
-                "text": "on social media",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "and the photos",
-                "type": "predicate"
-              },
-              {
-                "text": "on social media",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "and the photos",
@@ -50054,26 +47470,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。当我到达餐厅时，我知道我想吃什么。根据“I know what I want to eat.”可知本句是一般现在时，主语是 I，动词用原形，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "when I",
-                "type": "predicate"
-              },
-              {
-                "text": "at the restaurant",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "when I",
-                "type": "predicate"
-              },
-              {
-                "text": "at the restaurant",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "when I",
@@ -50151,34 +47549,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。我爷爷选了蘑菇汤作为他的开胃菜，因为他喜欢汤。根据“Yesterday”可知句子是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Yesterday",
-                "type": "predicate"
-              },
-              {
-                "text": "my Granddad",
-                "type": "predicate"
-              },
-              {
-                "text": "mushroom",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Yesterday",
-                "type": "predicate"
-              },
-              {
-                "text": "my Granddad",
-                "type": "predicate"
-              },
-              {
-                "text": "mushroom",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Yesterday",
@@ -50268,26 +47640,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。根据“Now! Look at the menu for the main course (主菜).”可说明开胃菜已经吃完了，所以可以看主菜了，应用现在完成时，主语是 we，助动词用 have，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "We",
-                "type": "predicate"
-              },
-              {
-                "text": "our starters",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "We",
-                "type": "predicate"
-              },
-              {
-                "text": "our starters",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "We",
@@ -50365,26 +47719,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为情态动词 + 动词原形。decide 是动词，空前有情态动词，动词用原形，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "He couldn’t",
-                "type": "predicate"
-              },
-              {
-                "text": "between a fish dish",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "He couldn’t",
-                "type": "predicate"
-              },
-              {
-                "text": "between a fish dish",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "He couldn’t",
@@ -50462,18 +47798,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。根据“next time you eat out?”可知本句是一般将来时： will do。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "you",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "you",
@@ -50574,26 +47900,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。描述事实，用一般现在时，主语是 It，be 动词用 is。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "known as the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "known as the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "It",
@@ -50735,34 +48043,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。跟“in the 1960s”可知描述过去的事，用一般过去时。start 过去式为 started。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "in the 1960s",
-                "type": "predicate"
-              },
-              {
-                "text": "first highway to Motuo",
-                "type": "predicate"
-              },
-              {
-                "text": "in the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "in the 1960s",
-                "type": "predicate"
-              },
-              {
-                "text": "first highway to Motuo",
-                "type": "predicate"
-              },
-              {
-                "text": "in the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "in the 1960s",
@@ -51096,26 +48378,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。展示了中国对偏远地区人民的关心。根据“They are ways to connect Motuo to the outside world and show how China ”可知此句时态是一般现在时，主语是 China，谓语动词用三单。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "and show how China",
-                "type": "predicate"
-              },
-              {
-                "text": "about people in the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "and show how China",
-                "type": "predicate"
-              },
-              {
-                "text": "about people in the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "and show how China",
@@ -51265,18 +48529,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。根据“already”可知用现在完成时，其结构为 have/has done，主语 I 后用助动词 have，study 的过去分词形式 studied。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "already",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "already",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "already",
@@ -51342,26 +48596,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般将来时。所以我不会迷路。此处表示不会迷路，是对未来的推测，用一般将来时，其结构为 will do，won’t get lost“不会迷路”。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "so well that I",
-                "type": "predicate"
-              },
-              {
-                "text": "lost",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "so well that I",
-                "type": "predicate"
-              },
-              {
-                "text": "lost",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "so well that I",
@@ -51773,26 +49009,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。discuss“讨论”，本文时态为一般现在时，主语是 we，谓语动词用原形。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "So we",
-                "type": "predicate"
-              },
-              {
-                "text": "things about homeschooling that",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "So we",
-                "type": "predicate"
-              },
-              {
-                "text": "things about homeschooling that",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "So we",
@@ -52292,34 +49510,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。写信也会让写信人感到快乐。本句时态是一般现在时，主语是“letter writing”，动词用三单。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "letter writing",
-                "type": "predicate"
-              },
-              {
-                "text": "shows that letter writing",
-                "type": "predicate"
-              },
-              {
-                "text": "the writer happy",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "letter writing",
-                "type": "predicate"
-              },
-              {
-                "text": "shows that letter writing",
-                "type": "predicate"
-              },
-              {
-                "text": "the writer happy",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "letter writing",
@@ -52559,18 +49751,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为过去进行时。正要逃跑，这时一位老妇人出现在门口。eat“吃”，动词，根据语境可知，孩子把当时正在吃的东西扔掉，应用过去进行时，they 作主语，be 动词用 were，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "children dropped what they",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "children dropped what they",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "children dropped what they",
@@ -52662,26 +49844,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。并被告知他们可以想住多久就住多久，因为那个女人有另一个房间，里面有两张干净的床。give“给”，和主语 they 之间是被动关系，结合后句可知，应用一般过去时的被动语态。they 作主语，be 动词用 were。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "They",
-                "type": "predicate"
-              },
-              {
-                "text": "all kinds of delicious",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "They",
-                "type": "predicate"
-              },
-              {
-                "text": "all kinds of delicious",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "They",
@@ -52919,26 +50083,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。第二天早上，她走进孩子们睡觉的房间。根据前后语境可知，时态是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "she",
-                "type": "predicate"
-              },
-              {
-                "text": "into the room where",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "she",
-                "type": "predicate"
-              },
-              {
-                "text": "into the room where",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "she",
@@ -53107,34 +50253,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。城市里的一些人已经看到狐狸近在咫尺，但他们似乎从不害怕。根据“have already”可知，此处用 see 的过去分词 seen 构成现在完成时结构，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "have already",
-                "type": "predicate"
-              },
-              {
-                "text": "in cities have already",
-                "type": "predicate"
-              },
-              {
-                "text": "foxes close at hand",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "have already",
-                "type": "predicate"
-              },
-              {
-                "text": "in cities have already",
-                "type": "predicate"
-              },
-              {
-                "text": "foxes close at hand",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "have already",
@@ -53285,26 +50405,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。否则他们不会浪费能量跑掉。本句是 unless 引导的条件状语从句，主句用一般将来时，则从句用一般现在时，主语是 it，谓语动词用三单形式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "off unless it really",
-                "type": "predicate"
-              },
-              {
-                "text": "necessary",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "off unless it really",
-                "type": "predicate"
-              },
-              {
-                "text": "necessary",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "off unless it really",
@@ -53766,26 +50868,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。他主动提出带我参观学校。根据“when we were available.”可知句子用一般过去时，动词用过去式 offered“主动提出”。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "to show me around",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "to show me around",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "He",
@@ -54063,34 +51147,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。我在新学校已经两个月了。根据“for two months”可知句子用现在完成时， 主语是 I，助动词用 have。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "for two months",
-                "type": "predicate"
-              },
-              {
-                "text": "so quickly and I",
-                "type": "predicate"
-              },
-              {
-                "text": "in the new school",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "for two months",
-                "type": "predicate"
-              },
-              {
-                "text": "so quickly and I",
-                "type": "predicate"
-              },
-              {
-                "text": "in the new school",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "for two months",
@@ -54237,26 +51295,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为过去进行时。根据上一句“Once upon a time, there was a wise old man who had seven sons.”可知，这是在讲述故事，句子应用一般过去时，主语 his sons 为复数名词，因此应用 are 的过去式 were。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "But his sons",
-                "type": "predicate"
-              },
-              {
-                "text": "always fighting",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "But his sons",
-                "type": "predicate"
-              },
-              {
-                "text": "always fighting",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "But his sons",
@@ -54622,26 +51662,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。正如这些筷子一样，你们也是如此。如果你们团结一致，互相帮助，你们会做得很好，没有人可以伤害你们。但如果你们打架，你们会像这双筷子一样，又碎又弱。”结合语境，句子应用一般过去时，动词 go 的过去式为 went。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "The father",
-                "type": "predicate"
-              },
-              {
-                "text": "on",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "The father",
-                "type": "predicate"
-              },
-              {
-                "text": "on",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "The father",
@@ -55189,18 +52211,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。主语是动作 save 的承受者，所以用被动语态，全文是一般过去时，所以此处是一般过去时的被动语态，主语是 The prince ，be 动词用 was，save 的过去分词是 saved，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "The prince",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "The prince",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "The prince",
@@ -55292,26 +52304,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。多赚钱以摆脱贫困。根据 has 可知，时态是现在完成时， 动词用过去分词，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "The Weifang government has",
-                "type": "predicate"
-              },
-              {
-                "text": "local people to learn",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "The Weifang government has",
-                "type": "predicate"
-              },
-              {
-                "text": "local people to learn",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "The Weifang government has",
@@ -55393,26 +52387,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。此处是说明一个事实，主语是单数，be 动词用 is，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Nie Peng",
-                "type": "predicate"
-              },
-              {
-                "text": "a young villager in",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Nie Peng",
-                "type": "predicate"
-              },
-              {
-                "text": "a young villager in",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Nie Peng",
@@ -55579,34 +52555,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。聂开始学习制作泥虎。根据“in 2010”可知，时态是一般过去时，动词用过去式， ",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "in 2010",
-                "type": "predicate"
-              },
-              {
-                "text": "Nie",
-                "type": "predicate"
-              },
-              {
-                "text": "to learn to make",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "in 2010",
-                "type": "predicate"
-              },
-              {
-                "text": "Nie",
-                "type": "predicate"
-              },
-              {
-                "text": "to learn to make",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "in 2010",
@@ -55861,34 +52811,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。当时她的曾祖母给了她一些新鲜的羽衣甘蓝。根据“at age three”可知，是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "at age three",
-                "type": "predicate"
-              },
-              {
-                "text": "Kendall Rae",
-                "type": "predicate"
-              },
-              {
-                "text": "gardening at age three",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "at age three",
-                "type": "predicate"
-              },
-              {
-                "text": "Kendall Rae",
-                "type": "predicate"
-              },
-              {
-                "text": "gardening at age three",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "at age three",
@@ -56426,26 +53350,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。他看着我的照片说。根据“he looked...”可知句子用一般过去时，动词用过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "When he",
-                "type": "predicate"
-              },
-              {
-                "text": "to my desk",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "When he",
-                "type": "predicate"
-              },
-              {
-                "text": "to my desk",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "When he",
@@ -56591,26 +53497,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。他总是告诉我们不要担心回答错误。根据“Mr. Zhao is patient and he always...”可知句子用一般现在时，主语是 he，谓语动词用单三 tells“告诉”。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "patient and he always",
-                "type": "predicate"
-              },
-              {
-                "text": "us not to worry",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "patient and he always",
-                "type": "predicate"
-              },
-              {
-                "text": "us not to worry",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "patient and he always",
@@ -56775,26 +53663,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为情态动词 + 动词原形。根据“Most people believe that a man...out”可知大部分认为男人应该出去工作，应该：should，情态动词后加动词原形。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "believe that a man",
-                "type": "predicate"
-              },
-              {
-                "text": "out and work",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "believe that a man",
-                "type": "predicate"
-              },
-              {
-                "text": "out and work",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "believe that a man",
@@ -57072,34 +53942,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。我爸爸在我做的每件事上都帮助和支持我。help“帮助”，根据“Since then”可知句子用现在完成时，主语是 my dad，助动词用 has。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Since then",
-                "type": "predicate"
-              },
-              {
-                "text": "my dad",
-                "type": "predicate"
-              },
-              {
-                "text": "and supported me in",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Since then",
-                "type": "predicate"
-              },
-              {
-                "text": "my dad",
-                "type": "predicate"
-              },
-              {
-                "text": "and supported me in",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Since then",
@@ -57189,18 +54033,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。因为我知道他就在附近。根据“I knew...”可知句子用一般过去时，动词用过去式 felt“感觉”。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "so safe because I",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "so safe because I",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "so safe because I",
@@ -58146,26 +54980,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。它是由五种豆子制成的。be made from“由……制成”，句子用一般现在时，主语是 it， be 动词用 is。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "it",
-                "type": "predicate"
-              },
-              {
-                "text": "from five kinds of",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "it",
-                "type": "predicate"
-              },
-              {
-                "text": "from five kinds of",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "it",
@@ -58379,7 +55195,7 @@ window.examArticleBank = {
           "passes"
         ],
         "answerSlots": 1,
-        "explain": "句意：当夏天过去时，他们会再次称体重，看看自己在炎热的季节减掉了多少磅。pass“通过”，句子是 if 引导的条件状语从句，从句用一般现在时，主语是 the summer，谓语动词用单数。故填 passes。",
+        "explain": "when 引导时间状语从句，主句 they’ll weigh 表示将来，从句用一般现在时表示将来。主语 the summer 为第三人称单数，pass 变为 passes。这里不是 if 条件状语从句。",
         "clue": "When the summer",
         "pos": "动词",
         "posOptions": [
@@ -58414,18 +55230,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。他们会再次称体重，看看自己在炎热的季节减掉了多少磅。pass“通过”，句子是 if 引导的条件状语从句，从句用一般现在时，主语是 the summer，谓语动词用单数。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "When the summer",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "When the summer",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "When the summer",
@@ -58696,34 +55502,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。美国的一些州已经推出了一种新的方法来避免这种情况——交通学校。根据“So far”可知本句需用现在完成时(have/has done)，主语是复数，助动词用 have。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "So far",
-                "type": "predicate"
-              },
-              {
-                "text": "states in the USA",
-                "type": "predicate"
-              },
-              {
-                "text": "a new way to",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "So far",
-                "type": "predicate"
-              },
-              {
-                "text": "states in the USA",
-                "type": "predicate"
-              },
-              {
-                "text": "a new way to",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "So far",
@@ -58782,7 +55562,7 @@ window.examArticleBank = {
           "if"
         ],
         "answerSlots": 1,
-        "explain": "句意：违法者有一个选择：如果他们能在交通学校学习课程，他们可以在驾照上获得分数。分析句子可知，前句是后句是肯定条件，需用 if 表示“如果”。故填 if。",
+        "explain": "本系统按汇编答案表填写 if，类别仍选“连词”。但前文 have a choice 与避免扣分的上下文更支持 or（或者）连接两个选项；汇编的条件关系解释存在争议，不宜把本题归纳成 if 的固定用法。",
         "clue": "points on their license / they can do a",
         "noPromptType": "连词",
         "noPromptTypeOptions": [
@@ -58795,7 +55575,8 @@ window.examArticleBank = {
         "point": "连词",
         "options": [
           "if"
-        ]
+        ],
+        "sourceConflict": "汇编表与解析均为 if，但 have a choice 及上下文表示扣分或上交通课二选一，语义上应优先考虑 or。按用户要求暂保留 if。"
       },
       {
         "no": 9,
@@ -59054,26 +55835,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为情态动词 + be + done。see 是动词，根据“can be”可知是含有情态动词 can 的被动语态 can be done，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "can be",
-                "type": "predicate"
-              },
-              {
-                "text": "and plants can be",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "can be",
-                "type": "predicate"
-              },
-              {
-                "text": "and plants can be",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "can be",
@@ -59343,18 +56106,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。take 是动词，根据语境和后句可知，本句是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the photos during the",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the photos during the",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the photos during the",
@@ -59560,26 +56313,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。see“看见”，动词。根据前句可知句子是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Then I",
-                "type": "predicate"
-              },
-              {
-                "text": "an advertisement",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Then I",
-                "type": "predicate"
-              },
-              {
-                "text": "an advertisement",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Then I",
@@ -59985,26 +56720,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。此句是一般现在时，主语 He 是第三人称单数形式，动词用三单， ",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "in a shoe factory",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "He",
-                "type": "predicate"
-              },
-              {
-                "text": "in a shoe factory",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "He",
@@ -60298,26 +57015,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。此句是一般现在时，主语 changes 是复数形式，be 动词用 are，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Bin thinks the changes",
-                "type": "predicate"
-              },
-              {
-                "text": "great in his hometown",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Bin thinks the changes",
-                "type": "predicate"
-              },
-              {
-                "text": "great in his hometown",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Bin thinks the changes",
@@ -60474,34 +57173,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。她的家人从芝加哥搬到了北加州。根据“When Reshma Kosaraju was 12”可知，时态是一般过去时，动词用过去式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "When Reshma Kosaraju was 12",
-                "type": "predicate"
-              },
-              {
-                "text": "her family",
-                "type": "predicate"
-              },
-              {
-                "text": "from Chicago to Northern",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "When Reshma Kosaraju was 12",
-                "type": "predicate"
-              },
-              {
-                "text": "her family",
-                "type": "predicate"
-              },
-              {
-                "text": "from Chicago to Northern",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "When Reshma Kosaraju was 12",
@@ -61208,34 +57881,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。蒂娜被邀请和其他成员一起聚会。句子应用一般过去时。根据“Tina” 和“invite”可知此处应用其被动语态表示“她被邀请”，句子采用一般过去时的被动语态，其谓语结构为： was/were+过去分词，主语 Tina 为第三人称单数，be 动词应用 was，动词 invite 的过去分词为 invited。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Tina",
-                "type": "predicate"
-              },
-              {
-                "text": "invite",
-                "type": "predicate"
-              },
-              {
-                "text": "to have parties with",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Tina",
-                "type": "predicate"
-              },
-              {
-                "text": "invite",
-                "type": "predicate"
-              },
-              {
-                "text": "to have parties with",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Tina",
@@ -61628,20 +58275,10 @@ window.examArticleBank = {
           "skeleton": {
             "predicate": ""
           },
-          "timeCue": "本空分析为现在完成时。有 500 多家商店和餐馆。根据“with a history of more than 1,800 years,...over 500 stores and restaurants.”及语境可知，此处应用现在完成时，强调对现在的影响，主语是 Xinzhou ancient city，所以助动词用 has，have 的过去分词是 had，",
+          "timeCue": "按汇编采用现在完成时 has had，可联系上一段 In recent years 理解为持续至今的情况。with a history of more than 1,800 years 只是古城历史的插入说明，本身不能强制推出现在完成时；若单纯陈述现有店铺数量，一般现在时 has 也成立。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "over",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "over",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "over",
@@ -61676,7 +58313,7 @@ window.examArticleBank = {
           "My"
         ],
         "answerSlots": 1,
-        "explain": "句意：我的餐馆总是很忙。空处修饰动词 restaurant，应用 I 对应的形容词性物主代词 my，句首单词首字母要大写。故填 My。",
+        "explain": "句意：我的餐馆总是很忙。空处修饰名词 restaurant，应用 I 对应的形容词性物主代词 my，句首单词首字母要大写。故填 My。",
         "clue": "restaurant is always busy",
         "pos": "代词",
         "posOptions": [
@@ -61942,34 +58579,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为情态动词 + be + done。不仅可以更好地发展旅游业，而且当地的文化和历史也可以被更多的人所了解。主语“the local culture and history”和 know 之间是动宾关系，表示被了解，所以此处用被动语态(be done)，can 后跟动词原形，know 的过去分词是 known，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the local culture and history",
-                "type": "predicate"
-              },
-              {
-                "text": "and history can also",
-                "type": "predicate"
-              },
-              {
-                "text": "by more people",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the local culture and history",
-                "type": "predicate"
-              },
-              {
-                "text": "and history can also",
-                "type": "predicate"
-              },
-              {
-                "text": "by more people",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the local culture and history",
@@ -62089,34 +58700,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。根据“now”可知句子应用一般现在时，主语 School gardening 为第三人称单数，be 动词应用 is。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "now",
-                "type": "predicate"
-              },
-              {
-                "text": "School gardening",
-                "type": "predicate"
-              },
-              {
-                "text": "now very popular",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "now",
-                "type": "predicate"
-              },
-              {
-                "text": "School gardening",
-                "type": "predicate"
-              },
-              {
-                "text": "now very popular",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "now",
@@ -62467,26 +59052,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为情态动词 + be + done。有些学校没有足够的空间建花园，所以可以在社区花园或公园上课。根据“the lessons can be”可知主语 the lessons 与动词 give 存在逻辑上的被动关系，此处应用含有情态动词 can 的被动语态， 其谓语结构为：can be+过去分词，动词 give 的过去分词为 given。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "the lessons can be",
-                "type": "predicate"
-              },
-              {
-                "text": "in the community gardens",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "the lessons can be",
-                "type": "predicate"
-              },
-              {
-                "text": "in the community gardens",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "the lessons can be",
@@ -62714,26 +59281,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。2023 年 5 月 1 日，泰山上有超过 10 万人。空前有 was，此处动词应用过去分词形式， 构成一般过去时的被动结构，构成句型“It was reported that...”，表示“据报道……”，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "It was",
-                "type": "predicate"
-              },
-              {
-                "text": "that there were over",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "It was",
-                "type": "predicate"
-              },
-              {
-                "text": "that there were over",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "It was",
@@ -62843,26 +59392,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。他在泰山上除了很多人什么也看不见。描述过去的事情，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "A friend of mine",
-                "type": "predicate"
-              },
-              {
-                "text": "me he could see",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "A friend of mine",
-                "type": "predicate"
-              },
-              {
-                "text": "me he could see",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "A friend of mine",
@@ -63495,34 +60026,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。他对这个国家唯一了解的是它有着悠久的历史和丰富的文化。根据“In the past”可知句子用一般过去时，动词用过去式 knew“知道”。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "In the past",
-                "type": "predicate"
-              },
-              {
-                "text": "the only thing he",
-                "type": "predicate"
-              },
-              {
-                "text": "about the country was",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "In the past",
-                "type": "predicate"
-              },
-              {
-                "text": "the only thing he",
-                "type": "predicate"
-              },
-              {
-                "text": "about the country was",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "In the past",
@@ -64104,26 +60609,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。整段用的是一般过去时，此空应填过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Ann hardly",
-                "type": "predicate"
-              },
-              {
-                "text": "that",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Ann hardly",
-                "type": "predicate"
-              },
-              {
-                "text": "that",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Ann hardly",
@@ -64375,18 +60862,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。主语 people 和动词 kill 之间是被动关系，应用被动语态，结合句子是一般过去时可知应用一般过去时的被动语态：was/were done，主语是 people，be 动词用 were。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "About twenty thousand people",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "About twenty thousand people",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "About twenty thousand people",
@@ -64587,26 +61064,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。have“有”，动词，句子是一般过去时，动词用过去式，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "Most of their rooms",
-                "type": "predicate"
-              },
-              {
-                "text": "fine paintings all over",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "Most of their rooms",
-                "type": "predicate"
-              },
-              {
-                "text": "fine paintings all over",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "Most of their rooms",
@@ -64969,26 +61428,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般现在时+被动。本句主语是动作的承受者，时态是一般现在时，主语是 It，",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "by people all over",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "It",
-                "type": "predicate"
-              },
-              {
-                "text": "by people all over",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "It",
@@ -65098,34 +61539,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。中国茶文化已经成为中国文化的重要组成部分。根据“So far”可知，时态是现在完成时，主语是“Chinese tea culture”，助动词用 has。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "So far",
-                "type": "predicate"
-              },
-              {
-                "text": "Chinese tea culture",
-                "type": "predicate"
-              },
-              {
-                "text": "an important part of",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "So far",
-                "type": "predicate"
-              },
-              {
-                "text": "Chinese tea culture",
-                "type": "predicate"
-              },
-              {
-                "text": "an important part of",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "So far",
@@ -65334,26 +61749,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为现在完成时。贵州台盘村的“乡村篮球协会”已经获得了大量的关注。本句时态是现在完成时，get 的过去分词是 got/gotten，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "village in Guizhou has",
-                "type": "predicate"
-              },
-              {
-                "text": "tons of attention",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "village in Guizhou has",
-                "type": "predicate"
-              },
-              {
-                "text": "tons of attention",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "village in Guizhou has",
@@ -65457,34 +61854,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般过去时。该队的奖品是几袋大米、鱼和鸭子。本句时态是一般过去时，主语中心词 “prizes”是复数，",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "prizes",
-                "type": "predicate"
-              },
-              {
-                "text": "prizes for the team",
-                "type": "predicate"
-              },
-              {
-                "text": "bags of rice",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "prizes",
-                "type": "predicate"
-              },
-              {
-                "text": "prizes for the team",
-                "type": "predicate"
-              },
-              {
-                "text": "bags of rice",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "prizes",
@@ -65951,34 +62322,8 @@ window.examArticleBank = {
           },
           "timeCue": "本空分析为一般现在时。但我总是梦想做得更多。动名词“learning at school” 作主语，谓语动词用单数形式。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "learning at school",
-                "type": "predicate"
-              },
-              {
-                "text": "that learning at school",
-                "type": "predicate"
-              },
-              {
-                "text": "us better persons",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "learning at school",
-                "type": "predicate"
-              },
-              {
-                "text": "that learning at school",
-                "type": "predicate"
-              },
-              {
-                "text": "us better persons",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "learning at school",
@@ -66249,26 +62594,8 @@ window.examArticleBank = {
           "timeCue": "本空分析为一般过去时+被动。根据“We walked on the busy street, selling their creative pictures.”可知本句是一般过去时；且主语 60 pictures 和动词 sell 之间是被动关系，需用一般过去时的被动语态(was/were done)。主语是复数，be 动词用 were，sell 的过去分词为 sold。",
           "voiceCue": "主语承受该动作，按被动结构分析。空前已给出的助动词或 be 不重复填写。",
           "highlights": {
-            "changedVerb": [
-              {
-                "text": "pictures",
-                "type": "predicate"
-              },
-              {
-                "text": "that day",
-                "type": "predicate"
-              }
-            ],
-            "route": [
-              {
-                "text": "pictures",
-                "type": "predicate"
-              },
-              {
-                "text": "that day",
-                "type": "predicate"
-              }
-            ],
+            "changedVerb": [],
+            "route": [],
             "focus": [
               {
                 "text": "pictures",

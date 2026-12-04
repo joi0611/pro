@@ -1984,22 +1984,6 @@ window.transformTasks = [
     "id": 122
   },
   {
-    "type": "名词",
-    "direction": "名词变形容词",
-    "word": "experience",
-    "answer": [
-      "experienced"
-    ],
-    "sentence": "On Thursday, students from five French middle schools ____ (experience) calligraphy (书法) and seal carving (篆刻) under the instruction of professors and students from China.",
-    "clue": "five French middle schools / calligraphy",
-    "rule": "句意：周四，来自法国五所中学的学生在来自中国的教授和学生的指导下体验了书法和篆刻。 experience“体验，经验”，名词/动词。事情发生在过去，时态是一般过去时，谓语动词用其过去式。故填 experienced。",
-    "source": "2024年内蒙古包头中考真题 · 第2空",
-    "articleKey": "official_2024_collection_39",
-    "questionNo": 2,
-    "originalNo": "collection:39.2",
-    "id": 123
-  },
-  {
     "type": "动词",
     "direction": "动词变形容词",
     "word": "satisfy",
@@ -2013,7 +1997,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_39",
     "questionNo": 4,
     "originalNo": "collection:39.4",
-    "id": 124
+    "id": 123
   },
   {
     "type": "形容词与副词",
@@ -2029,7 +2013,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_39",
     "questionNo": 8,
     "originalNo": "collection:39.8",
-    "id": 125
+    "id": 124
   },
   {
     "type": "动词",
@@ -2045,7 +2029,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_39",
     "questionNo": 9,
     "originalNo": "collection:39.9",
-    "id": 126
+    "id": 125
   },
   {
     "type": "动词",
@@ -2061,7 +2045,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_40",
     "questionNo": 1,
     "originalNo": "collection:40.1",
-    "id": 127
+    "id": 126
   },
   {
     "type": "形容词与副词",
@@ -2077,7 +2061,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_40",
     "questionNo": 2,
     "originalNo": "collection:40.2",
-    "id": 128
+    "id": 127
   },
   {
     "type": "动词",
@@ -2093,7 +2077,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_40",
     "questionNo": 4,
     "originalNo": "collection:40.4",
-    "id": 129
+    "id": 128
   },
   {
     "type": "形容词与副词",
@@ -2109,7 +2093,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_41",
     "questionNo": 9,
     "originalNo": "collection:41.9",
-    "id": 130
+    "id": 129
   },
   {
     "type": "形容词与副词",
@@ -2125,7 +2109,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_41",
     "questionNo": 10,
     "originalNo": "collection:41.10",
-    "id": 131
+    "id": 130
   },
   {
     "type": "名词",
@@ -2141,7 +2125,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_42",
     "questionNo": 5,
     "originalNo": "collection:42.5",
-    "id": 132
+    "id": 131
   },
   {
     "type": "形容词与副词",
@@ -2157,7 +2141,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_42",
     "questionNo": 10,
     "originalNo": "collection:42.10",
-    "id": 133
+    "id": 132
   },
   {
     "type": "形容词与副词",
@@ -2173,7 +2157,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_43",
     "questionNo": 1,
     "originalNo": "collection:43.1",
-    "id": 134
+    "id": 133
   },
   {
     "type": "动词",
@@ -2189,7 +2173,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_43",
     "questionNo": 4,
     "originalNo": "collection:43.4",
-    "id": 135
+    "id": 134
   },
   {
     "type": "名词",
@@ -2205,7 +2189,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_43",
     "questionNo": 10,
     "originalNo": "collection:43.10",
-    "id": 136
+    "id": 135
   },
   {
     "type": "形容词与副词",
@@ -2221,7 +2205,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_44",
     "questionNo": 3,
     "originalNo": "collection:44.3",
-    "id": 137
+    "id": 136
   },
   {
     "type": "名词",
@@ -2237,7 +2221,7 @@ window.transformTasks = [
     "articleKey": "official_2024_collection_44",
     "questionNo": 8,
     "originalNo": "collection:44.8",
-    "id": 138
+    "id": 137
   },
   {
     "type": "形容词与副词",
@@ -2253,7 +2237,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_45",
     "questionNo": 8,
     "originalNo": "collection:45.8",
-    "id": 139
+    "id": 138
   },
   {
     "type": "形容词与副词",
@@ -2269,7 +2253,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_46",
     "questionNo": 4,
     "originalNo": "collection:46.4",
-    "id": 140
+    "id": 139
   },
   {
     "type": "形容词与副词",
@@ -2285,7 +2269,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_48",
     "questionNo": 6,
     "originalNo": "collection:48.6",
-    "id": 141
+    "id": 140
   },
   {
     "type": "形容词与副词",
@@ -2301,7 +2285,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_48",
     "questionNo": 8,
     "originalNo": "collection:48.8",
-    "id": 142
+    "id": 141
   },
   {
     "type": "形容词与副词",
@@ -2317,7 +2301,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_49",
     "questionNo": 3,
     "originalNo": "collection:49.3",
-    "id": 143
+    "id": 142
   },
   {
     "type": "动词",
@@ -2333,7 +2317,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_49",
     "questionNo": 8,
     "originalNo": "collection:49.8",
-    "id": 144
+    "id": 143
   },
   {
     "type": "形容词与副词",
@@ -2349,7 +2333,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_50",
     "questionNo": 1,
     "originalNo": "collection:50.1",
-    "id": 145
+    "id": 144
   },
   {
     "type": "动词",
@@ -2365,7 +2349,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_50",
     "questionNo": 5,
     "originalNo": "collection:50.5",
-    "id": 146
+    "id": 145
   },
   {
     "type": "形容词与副词",
@@ -2381,7 +2365,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_51",
     "questionNo": 8,
     "originalNo": "collection:51.8",
-    "id": 147
+    "id": 146
   },
   {
     "type": "动词",
@@ -2397,7 +2381,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_52",
     "questionNo": 7,
     "originalNo": "collection:52.7",
-    "id": 148
+    "id": 147
   },
   {
     "type": "形容词与副词",
@@ -2413,7 +2397,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_53",
     "questionNo": 2,
     "originalNo": "collection:53.2",
-    "id": 149
+    "id": 148
   },
   {
     "type": "名词",
@@ -2429,7 +2413,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_53",
     "questionNo": 6,
     "originalNo": "collection:53.6",
-    "id": 150
+    "id": 149
   },
   {
     "type": "动词",
@@ -2446,7 +2430,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_53",
     "questionNo": 7,
     "originalNo": "collection:53.7",
-    "id": 151
+    "id": 150
   },
   {
     "type": "形容词与副词",
@@ -2462,7 +2446,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_53",
     "questionNo": 8,
     "originalNo": "collection:53.8",
-    "id": 152
+    "id": 151
   },
   {
     "type": "动词",
@@ -2478,7 +2462,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_53",
     "questionNo": 10,
     "originalNo": "collection:53.10",
-    "id": 153
+    "id": 152
   },
   {
     "type": "形容词与副词",
@@ -2494,7 +2478,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_55",
     "questionNo": 7,
     "originalNo": "collection:55.7",
-    "id": 154
+    "id": 153
   },
   {
     "type": "名词",
@@ -2510,7 +2494,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_56",
     "questionNo": 2,
     "originalNo": "collection:56.2",
-    "id": 155
+    "id": 154
   },
   {
     "type": "名词",
@@ -2526,7 +2510,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_57",
     "questionNo": 1,
     "originalNo": "collection:57.1",
-    "id": 156
+    "id": 155
   },
   {
     "type": "形容词与副词",
@@ -2542,7 +2526,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_57",
     "questionNo": 5,
     "originalNo": "collection:57.5",
-    "id": 157
+    "id": 156
   },
   {
     "type": "形容词与副词",
@@ -2558,7 +2542,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_57",
     "questionNo": 10,
     "originalNo": "collection:57.10",
-    "id": 158
+    "id": 157
   },
   {
     "type": "形容词与副词",
@@ -2574,7 +2558,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_58",
     "questionNo": 7,
     "originalNo": "collection:58.7",
-    "id": 159
+    "id": 158
   },
   {
     "type": "名词",
@@ -2590,7 +2574,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_59",
     "questionNo": 4,
     "originalNo": "collection:59.4",
-    "id": 160
+    "id": 159
   },
   {
     "type": "形容词与副词",
@@ -2606,7 +2590,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_59",
     "questionNo": 7,
     "originalNo": "collection:59.7",
-    "id": 161
+    "id": 160
   },
   {
     "type": "形容词与副词",
@@ -2622,7 +2606,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_60",
     "questionNo": 3,
     "originalNo": "collection:60.3",
-    "id": 162
+    "id": 161
   },
   {
     "type": "动词",
@@ -2638,7 +2622,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_61",
     "questionNo": 3,
     "originalNo": "collection:61.3",
-    "id": 163
+    "id": 162
   },
   {
     "type": "形容词与副词",
@@ -2654,7 +2638,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_61",
     "questionNo": 6,
     "originalNo": "collection:61.6",
-    "id": 164
+    "id": 163
   },
   {
     "type": "名词",
@@ -2670,7 +2654,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_62",
     "questionNo": 4,
     "originalNo": "collection:62.4",
-    "id": 165
+    "id": 164
   },
   {
     "type": "形容词与副词",
@@ -2686,7 +2670,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_62",
     "questionNo": 8,
     "originalNo": "collection:62.8",
-    "id": 166
+    "id": 165
   },
   {
     "type": "名词",
@@ -2702,7 +2686,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_63",
     "questionNo": 5,
     "originalNo": "collection:63.5",
-    "id": 167
+    "id": 166
   },
   {
     "type": "形容词与副词",
@@ -2718,7 +2702,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_66",
     "questionNo": 6,
     "originalNo": "collection:66.6",
-    "id": 168
+    "id": 167
   },
   {
     "type": "形容词与副词",
@@ -2734,7 +2718,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_68",
     "questionNo": 4,
     "originalNo": "collection:68.4",
-    "id": 169
+    "id": 168
   },
   {
     "type": "动词",
@@ -2750,7 +2734,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_68",
     "questionNo": 7,
     "originalNo": "collection:68.7",
-    "id": 170
+    "id": 169
   },
   {
     "type": "形容词与副词",
@@ -2766,7 +2750,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_69",
     "questionNo": 2,
     "originalNo": "collection:69.2",
-    "id": 171
+    "id": 170
   },
   {
     "type": "名词",
@@ -2782,7 +2766,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_70",
     "questionNo": 2,
     "originalNo": "collection:70.2",
-    "id": 172
+    "id": 171
   },
   {
     "type": "形容词与副词",
@@ -2798,7 +2782,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_70",
     "questionNo": 7,
     "originalNo": "collection:70.7",
-    "id": 173
+    "id": 172
   },
   {
     "type": "形容词与副词",
@@ -2814,7 +2798,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_71",
     "questionNo": 1,
     "originalNo": "collection:71.1",
-    "id": 174
+    "id": 173
   },
   {
     "type": "形容词与副词",
@@ -2830,7 +2814,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_71",
     "questionNo": 6,
     "originalNo": "collection:71.6",
-    "id": 175
+    "id": 174
   },
   {
     "type": "形容词与副词",
@@ -2846,7 +2830,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_72",
     "questionNo": 9,
     "originalNo": "collection:72.9",
-    "id": 176
+    "id": 175
   },
   {
     "type": "名词",
@@ -2862,7 +2846,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_73",
     "questionNo": 8,
     "originalNo": "collection:73.8",
-    "id": 177
+    "id": 176
   },
   {
     "type": "形容词与副词",
@@ -2878,7 +2862,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_73",
     "questionNo": 9,
     "originalNo": "collection:73.9",
-    "id": 178
+    "id": 177
   },
   {
     "type": "形容词与副词",
@@ -2894,7 +2878,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_74",
     "questionNo": 10,
     "originalNo": "collection:74.10",
-    "id": 179
+    "id": 178
   },
   {
     "type": "形容词与副词",
@@ -2910,7 +2894,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_75",
     "questionNo": 4,
     "originalNo": "collection:75.4",
-    "id": 180
+    "id": 179
   },
   {
     "type": "形容词与副词",
@@ -2926,7 +2910,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_76",
     "questionNo": 2,
     "originalNo": "collection:76.2",
-    "id": 181
+    "id": 180
   },
   {
     "type": "动词",
@@ -2942,7 +2926,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_76",
     "questionNo": 7,
     "originalNo": "collection:76.7",
-    "id": 182
+    "id": 181
   },
   {
     "type": "形容词与副词",
@@ -2958,7 +2942,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_77",
     "questionNo": 2,
     "originalNo": "collection:77.2",
-    "id": 183
+    "id": 182
   },
   {
     "type": "形容词与副词",
@@ -2974,7 +2958,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_78",
     "questionNo": 3,
     "originalNo": "collection:78.3",
-    "id": 184
+    "id": 183
   },
   {
     "type": "形容词与副词",
@@ -2990,7 +2974,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_80",
     "questionNo": 4,
     "originalNo": "collection:80.4",
-    "id": 185
+    "id": 184
   },
   {
     "type": "名词",
@@ -3006,7 +2990,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_80",
     "questionNo": 5,
     "originalNo": "collection:80.5",
-    "id": 186
+    "id": 185
   },
   {
     "type": "形容词与副词",
@@ -3022,7 +3006,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_81",
     "questionNo": 6,
     "originalNo": "collection:81.6",
-    "id": 187
+    "id": 186
   },
   {
     "type": "动词",
@@ -3038,7 +3022,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_81",
     "questionNo": 7,
     "originalNo": "collection:81.7",
-    "id": 188
+    "id": 187
   },
   {
     "type": "形容词与副词",
@@ -3054,7 +3038,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_82",
     "questionNo": 1,
     "originalNo": "collection:82.1",
-    "id": 189
+    "id": 188
   },
   {
     "type": "动词",
@@ -3070,7 +3054,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_82",
     "questionNo": 10,
     "originalNo": "collection:82.10",
-    "id": 190
+    "id": 189
   },
   {
     "type": "形容词与副词",
@@ -3086,7 +3070,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_83",
     "questionNo": 3,
     "originalNo": "collection:83.3",
-    "id": 191
+    "id": 190
   },
   {
     "type": "形容词与副词",
@@ -3102,7 +3086,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_84",
     "questionNo": 5,
     "originalNo": "collection:84.5",
-    "id": 192
+    "id": 191
   },
   {
     "type": "动词",
@@ -3118,7 +3102,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_84",
     "questionNo": 7,
     "originalNo": "collection:84.7",
-    "id": 193
+    "id": 192
   },
   {
     "type": "形容词与副词",
@@ -3134,7 +3118,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_85",
     "questionNo": 9,
     "originalNo": "collection:85.9",
-    "id": 194
+    "id": 193
   },
   {
     "type": "形容词与副词",
@@ -3150,7 +3134,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_86",
     "questionNo": 3,
     "originalNo": "collection:86.3",
-    "id": 195
+    "id": 194
   },
   {
     "type": "名词",
@@ -3166,7 +3150,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_86",
     "questionNo": 6,
     "originalNo": "collection:86.6",
-    "id": 196
+    "id": 195
   },
   {
     "type": "动词",
@@ -3182,7 +3166,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_87",
     "questionNo": 2,
     "originalNo": "collection:87.2",
-    "id": 197
+    "id": 196
   },
   {
     "type": "形容词与副词",
@@ -3198,7 +3182,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_87",
     "questionNo": 6,
     "originalNo": "collection:87.6",
-    "id": 198
+    "id": 197
   },
   {
     "type": "动词",
@@ -3214,7 +3198,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_87",
     "questionNo": 7,
     "originalNo": "collection:87.7",
-    "id": 199
+    "id": 198
   },
   {
     "type": "动词",
@@ -3230,7 +3214,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_88",
     "questionNo": 1,
     "originalNo": "collection:88.1",
-    "id": 200
+    "id": 199
   },
   {
     "type": "动词",
@@ -3246,7 +3230,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_88",
     "questionNo": 9,
     "originalNo": "collection:88.9",
-    "id": 201
+    "id": 200
   },
   {
     "type": "名词",
@@ -3262,7 +3246,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_89",
     "questionNo": 1,
     "originalNo": "collection:89.1",
-    "id": 202
+    "id": 201
   },
   {
     "type": "形容词与副词",
@@ -3278,7 +3262,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_89",
     "questionNo": 10,
     "originalNo": "collection:89.10",
-    "id": 203
+    "id": 202
   },
   {
     "type": "形容词与副词",
@@ -3294,7 +3278,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_90",
     "questionNo": 1,
     "originalNo": "collection:90.1",
-    "id": 204
+    "id": 203
   },
   {
     "type": "名词",
@@ -3310,7 +3294,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_90",
     "questionNo": 4,
     "originalNo": "collection:90.4",
-    "id": 205
+    "id": 204
   },
   {
     "type": "形容词与副词",
@@ -3326,7 +3310,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_91",
     "questionNo": 4,
     "originalNo": "collection:91.4",
-    "id": 206
+    "id": 205
   },
   {
     "type": "动词",
@@ -3342,7 +3326,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_92",
     "questionNo": 7,
     "originalNo": "collection:92.7",
-    "id": 207
+    "id": 206
   },
   {
     "type": "形容词与副词",
@@ -3358,7 +3342,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_92",
     "questionNo": 9,
     "originalNo": "collection:92.9",
-    "id": 208
+    "id": 207
   },
   {
     "type": "名词",
@@ -3374,7 +3358,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_93",
     "questionNo": 5,
     "originalNo": "collection:93.5",
-    "id": 209
+    "id": 208
   },
   {
     "type": "动词",
@@ -3390,7 +3374,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_93",
     "questionNo": 6,
     "originalNo": "collection:93.6",
-    "id": 210
+    "id": 209
   },
   {
     "type": "动词",
@@ -3406,7 +3390,7 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_94",
     "questionNo": 6,
     "originalNo": "collection:94.6",
-    "id": 211
+    "id": 210
   },
   {
     "type": "形容词与副词",
@@ -3422,6 +3406,6 @@ window.transformTasks = [
     "articleKey": "official_2023_collection_94",
     "questionNo": 8,
     "originalNo": "collection:94.8",
-    "id": 212
+    "id": 211
   }
 ];
