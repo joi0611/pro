@@ -538,6 +538,7 @@
   }
   body.module-grammar.exam-mode #view-exam .answer-panel {
     position: relative !important;
+    inset: auto !important;
     height: 100%;
     box-sizing: border-box;
     border: 1px solid #ddd3ed;
@@ -548,6 +549,10 @@
     box-shadow: 0 -3px 14px rgba(67, 39, 111, .1);
     scroll-padding-block: 12px;
     -webkit-overflow-scrolling: touch;
+  }
+  /* Empty feedback must not reserve a grey strip below the scrollable answers. */
+  body.module-grammar.exam-mode #examFeedback:empty {
+    display: none !important;
   }
   body.module-grammar.exam-mode #view-exam .option-btn { min-height: 42px !important; font-size: 13px !important; }
   body.module-grammar.exam-mode #view-exam .answer-input { min-height: 44px; font-size: 16px !important; max-width: 100%; box-sizing: border-box; }
