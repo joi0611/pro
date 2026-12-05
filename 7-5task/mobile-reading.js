@@ -30,7 +30,7 @@
   function $(id) { return document.getElementById(id); }
   function body() { return document.body; }
   function narrow() { return window.matchMedia('(max-width: ' + MOBILE_MAX + 'px)').matches; }
-  function examActive() { var v = $('#examView'); return !!(v && v.classList.contains('active')); }
+  function examActive() { var v = $('examView'); return !!(v && v.classList.contains('active')); }
   function guidePanel() { return document.querySelector('#examView .exam-guide'); }
   function readingPanel() { return document.querySelector('#examView .exam-reading'); }
   function winH() {
@@ -76,7 +76,7 @@
     if (!body().classList.contains('module-seven-choice')) return false;
     /* 与 CSS 同源：只要答题页在场（innerHTML 已渲染）就该分屏，
        不依赖 .active（app.js 先写 innerHTML 再 setView，中间态会误判）。 */
-    return !!(guidePanel() && readingPanel());
+    return !!(examActive() && guidePanel() && readingPanel());
   }
 
   function loadPct() {
@@ -272,7 +272,7 @@
   function syncQuickNav() {
     var bar = quickNav();
     /* 只看「第五步逐空作答」是否真的在台上，不依赖 state.on（时序可能落后一帧） */
-    if (!narrow() || !solving()) { bar.hidden = true; return; }
+    if (!narrow() || !examActive() || !solving()) { bar.hidden = true; return; }
     bar.hidden = false;
 
     var order = solveOrder();
