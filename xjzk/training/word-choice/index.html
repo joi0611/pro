@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script src="/shared/training-connection.js?v=f58a2f57eddc"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
@@ -1925,6 +1926,38 @@
       body.training-active:not(.reading-mode):not(.locked) .toast { top: calc(env(safe-area-inset-top) + 52px); bottom: auto; font-size: 12px; }
     }
   </style>
+
+  <style id="word-choice-pos-fix-20261206">
+    #tagBubble .pos-section-label { margin: 0 0 8px; font-size: 14px; font-weight: 800; }
+    #tagBubble .pos-section-label span, #convertBox h3 small { font-size: 12px; font-weight: 500; color: var(--muted); }
+    #tagBubble .tag-done { width: 100%; min-height: 44px; margin-top: 12px; }
+    #convertChoices input { width: 18px; height: 18px; flex: 0 0 18px; margin: 0; accent-color: var(--accent); }
+    #convertChoices .check-choice:has(input:checked) { background: #f1eafa; border-color: var(--accent); color: var(--accent); }
+    #convertChoices small { font-size: 11px; }
+    @media (max-width: 700px) {
+      #tagPopover.show { background: rgba(30, 20, 40, .32); }
+      #tagBubble { position: fixed; left: 12px !important; right: 12px; top: auto !important; bottom: max(12px, env(safe-area-inset-bottom)); width: auto; max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); padding: 14px; border-radius: 16px; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
+      #tagBubble h3 { cursor: default; font-size: 17px; }
+      #tagBubble .close-pop { width: 40px; height: 40px; top: 6px; right: 6px; }
+      #tagBubble #posChoices, #tagBubble #convertChoices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+      #tagBubble .choice, #tagBubble .check-choice { min-width: 0; min-height: 44px; padding: 6px 4px; font-size: 13px; line-height: 1.3; }
+      #tagBubble .check-choice { justify-content: center; gap: 4px; }
+      #tagBubble .choice { flex-direction: column; }
+      #tagBubble .choice br { display: none; }
+      #tagBubble .tag-feedback { margin-top: 8px; padding: 7px 9px; font-size: 12px; }
+      #tagBubble .convert-box { margin-top: 10px; padding-top: 10px; }
+    }
+  </style>
+<style id="word-choice-written-form-20261206">
+  #wordFormEntry { display: grid; gap: 8px; margin-top: 12px; }
+  #wordFormEntry .word-form-label { font-size: 14px; font-weight: 800; }
+  #wordFormInput { box-sizing: border-box; width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--text, #292431); font-size: 18px; }
+  #wordFormInput:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+  #wordFormError { margin: 0; color: #a52e26; font-size: 13px; }
+  #wordFormError:empty { display: none; }
+  #wordFormEntry .btn { min-height: 44px; }
+  #transformHint { font-size: 13px; line-height: 1.5; }
+</style>
 </head>
 <body class="module-word-choice locked">
   <a class="skip-link" href="#mainContent">跳到主要内容</a>
@@ -1952,7 +1985,7 @@
     <header>
       <div>
         <h1>中考英语选词填空训练系统</h1>
-        <p class="sub">网页训练版把“先判断词性、再筛选空格、最后决定变形”拆成可点击步骤。学生不用手拼单词，专注语法线索和上下文判断。</p>
+        <p class="sub">网页训练版把“先判断词性、再筛选空格、最后决定变形”拆成可点击步骤。先判断词性和语境，再亲手填写单词的正确形式。</p>
       </div>
       <div class="score-card">
         完成进度
@@ -2046,9 +2079,14 @@
       <div class="word-bank" id="wordBank"></div>
   <div class="modal-layer" id="transformModal">
     <div class="modal">
-      <h3 id="transformTitle">选择变形规则</h3>
+      <h3 id="transformTitle">填写单词的正确形式</h3>
       <div id="transformHint"></div>
-      <div class="rule-options" id="ruleOptions"></div>
+      <form id="wordFormEntry">
+        <label class="word-form-label" for="wordFormInput">你的答案</label>
+        <input id="wordFormInput" name="wordFormAnswer" type="text" maxlength="80" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" inputmode="text" enterkeyhint="done" aria-describedby="transformHint wordFormError">
+        <p id="wordFormError" role="status" aria-live="polite"></p>
+        <button class="btn primary" type="submit">确认填入</button>
+      </form>
       <div class="actions">
         <button class="btn secondary" data-close="transformModal" type="button">稍后决定</button>
       </div>
@@ -2113,12 +2151,14 @@
     <div class="bubble" id="tagBubble">
       <button class="close-pop" id="closeTagBtn" type="button" aria-label="关闭词性菜单">x</button>
       <h3 id="tagTitle">标记词性</h3>
+      <p class="pos-section-label">基础词性 <span>单选</span></p>
       <div class="choices" id="posChoices"></div>
       <div class="tag-feedback" id="tagFeedback">先选择这个词的基础词性。</div>
       <div class="convert-box" id="convertBox">
-        <h3>它可能变为什么词性？</h3>
+        <h3>可转换词性 <small>可多选</small></h3>
         <div class="checks" id="convertChoices"></div>
       </div>
+      <button class="btn primary tag-done" id="tagDoneBtn" type="button">完成标记</button>
     </div>
   </div>
 
@@ -2154,7 +2194,7 @@
       <div class="guide-flow">
         <div class="guide-step"><b>第一步：标记词性</b><p>点击备选词，标记它的基础词性，并勾选可能转换的词性。</p><p>例如：<strong>kind → 形容词</strong>，也可以转换为名词 <strong>kindness</strong>。</p></div>
         <div class="guide-step"><b>第二步：判断空格</b><p>点击文章中的空格，先判断这里需要名词、动词、形容词、副词等什么词性。</p><p>系统会高亮符合当前词性的备选词。</p></div>
-        <div class="guide-step"><b>第三步：决定变形</b><p>选中单词后，再根据句子结构选择原形、单三、过去式、复数、比较级等规则。</p><p>系统只显示当前词实际存在的有效规则。</p></div>
+        <div class="guide-step"><b>第三步：填写正确形式</b><p>选中单词后，根据句子结构和上下文，自己输入应填的单词形式，再点“确认填入”。</p><p>不需要变化时也要填写原词；注意拼写和句首大小写。整篇提交后查看答案和解析。</p></div>
       </div>
       <div class="guide-reason"><h4>为什么这样练更高效？</h4><ul><li>先词性，先解决“空格需要什么”；再选词，解决“哪个词合适”；最后变形，解决“应该写成什么形式”。</li><li>这能把“词义、语法、词形”三个容易混在一起的问题分开训练，减少盲猜。</li><li>提交后系统会给出正确率、逐空错误原因和具体解析；错题会自动保存到错题本，便于针对性复习。</li></ul></div>
       <p class="guide-note">推荐顺序：先独立完成 → 再提交查看反馈 → 重点复习错题本 → 间隔一段时间后再练一次。</p>
@@ -2184,7 +2224,7 @@
     const PHONE_STORAGE_KEY = "word_choice_phone_20261011";
     const ONBOARDING_STORAGE_KEY = "word_choice_onboarding_seen_20260903";
     const SUPABASE_CONFIG = {
-      url: "https://gbjmylxohacppnybfssh.supabase.co",
+      url: (location.protocol === "file:" ? "https://gbjmylxohacppnybfssh.supabase.co" : location.origin + "/training-backend"),
       anonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imdiam15bHhvaGFjcHBueWJmc3NoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI3MDA1NzgsImV4cCI6MjA5ODI3NjU3OH0.mz5srsxdbZa4__oqKjlcysWuDo00w7UQaV8n2VNP4eE"
     };
     const SYSTEM_TYPE = "word_choice";
@@ -4750,17 +4790,17 @@ const questionBank = {
       const count = document.getElementById("notebookCount");
       if (count) count.textContent = readNotebook().length;
     }
-    const notebookRuleLabels = { keep: "保持原形", origin: "保持原级", safe: "保持原形", base: "动词原形", third: "第三人称单数", past: "一般过去时", ing: "现在分词/动名词", pp: "过去分词", plural: "名词复数", possessive: "所有格", pluralPossessive: "复数所有格", toAdj: "变形容词", toAdv: "变副词", toNoun: "变名词", toNounPlural: "变名词复数", sentence: "句首大写", compare: "比较级", super: "最高级", possAdj: "形容词性物主代词", obj: "宾格", subj: "主格", ordinal: "序数词", cardinal: "基数词" };
+    const notebookRuleLabels = { written: "自主填写词形", keep: "保持原形", origin: "保持原级", safe: "保持原形", base: "动词原形", third: "第三人称单数", past: "一般过去时", ing: "现在分词/动名词", pp: "过去分词", plural: "名词复数", possessive: "所有格", pluralPossessive: "复数所有格", toAdj: "变形容词", toAdv: "变副词", toNoun: "变名词", toNounPlural: "变名词复数", sentence: "句首大写", compare: "比较级", super: "最高级", possAdj: "形容词性物主代词", obj: "宾格", subj: "主格", ordinal: "序数词", cardinal: "基数词" };
     function notebookRuleLabel(rule) { return notebookRuleLabels[rule] || rule || "结合句子结构判断"; }
     function classifyError(target, ans) {
-      if (!ans) return ["未作答", "没有完成选词、词性和变形操作。"];
+      if (!ans || !ans.rule) return ["未作答", "还没有确认填入单词的正确形式。"];
       if (ans.need !== target.needed) return ["词性判断", `本空需要${labelFor(target.needed)}，你选择的是${labelFor(ans.need)}。先判断词性，再进行词形转换。`];
       if (ans.word !== target.correctWord) return ["选词错误", `本空需要${labelFor(target.needed)}，应先选“${target.correctWord}”，再决定词形。`];
-      if (ans.shown === target.answer && ans.rule !== target.rule) {
+      if (normalizeWrittenAnswer(ans.shown) === normalizeWrittenAnswer(target.answer) && ans.rule !== "written" && ans.rule !== target.rule) {
         return ["变形规则", `拼写正确，本空应选择“${notebookRuleLabel(target.rule)}”。`];
       }
-      if (ans.shown !== target.answer) {
-        if (target.rule === "sentence" || /^[A-Z]/.test(target.answer) && /^[a-z]/.test(ans.shown || "")) return ["句首大小写", "词形基本正确，但位于句首时首字母需要大写。"];
+      if (normalizeWrittenAnswer(ans.shown) !== normalizeWrittenAnswer(target.answer)) {
+        if (normalizeWrittenAnswer(ans.shown).toLowerCase() === normalizeWrittenAnswer(target.answer).toLowerCase()) return ["句首大小写", "词形基本正确，但位于句首时首字母需要大写。"];
         if (target.rule === "third") return ["第三人称单数", `主语和时态要求动词第三人称单数，应使用“${target.answer}”。`];
         if (["plural", "pluralPossessive"].includes(target.rule)) return ["单复数/所有格", `数量或所有格结构要求使用“${target.answer}”。`];
         if (["past", "pp", "presentPerfect"].includes(target.rule)) return ["时态/语态", `根据上下文的时态或语态，应使用“${target.answer}”。`];
@@ -4831,7 +4871,7 @@ const questionBank = {
         const sentence = item.sentence || getBlankSentence(item.questionKey, item.blankId) || target.clue || "结合上下文完成本空。";
         const sentenceHtml = escapeHtml(sentence).replace(`【空缺${escapeHtml(item.blankId)}】`, `<mark>【空缺${escapeHtml(item.blankId)}】</mark>`);
         const selectedWord = item.selectedWord || "未记录";
-        const selectedRule = item.selectedRule ? notebookRuleLabel(item.selectedRule) : `标准规则：${notebookRuleLabel(target.rule)}`;
+        const selectedRule = item.selectedRule === "written" ? `自主填写（本空考点：${notebookRuleLabel(target.rule)}）` : item.selectedRule ? notebookRuleLabel(item.selectedRule) : `标准规则：${notebookRuleLabel(target.rule)}`;
         const needed = target.needed ? labelFor(target.needed) : "未记录";
         const formula = target.formula;
         const explanation = target.explanation;
@@ -4948,7 +4988,7 @@ const questionBank = {
       state.tagStatus[wordText] = "ok";
       showTagFeedback("ok", `${wordText} 标注正确：${[key.tag, ...key.conversions].map(labelFor).join(" / ")}。`);
       renderWords();
-      scheduleTagAutoClose();
+      clearTagCloseTimer();
     }
 
     function renderWords() {
@@ -4982,7 +5022,7 @@ const questionBank = {
       const configuredConversions = wordKey[state.selectedWord]?.conversions || [];
       convertChoices.innerHTML = posList
         .filter(([key]) => configuredConversions.includes(key) && key !== state.tags[state.selectedWord])
-        .map(([key, zh, abbr]) => `<label class="check-choice"><input type="checkbox" value="${key}">${zh} ${abbr}</label>`)
+        .map(([key, zh, abbr]) => `<label class="check-choice"><input type="checkbox" value="${key}"${(state.conversions[state.selectedWord] || []).includes(key) ? " checked" : ""}><span>${zh} <small>${abbr}</small></span></label>`)
         .join("");
       document.getElementById("blankPosChoices").innerHTML = posList.map(([key, zh, abbr]) => `<button class="choice" data-blank-pos="${key}" type="button">${zh}<br>${abbr}</button>`).join("");
     }
@@ -4990,6 +5030,7 @@ const questionBank = {
     function openTagPopover(wordText, anchor) {
       clearTagCloseTimer();
       state.selectedWord = wordText;
+      renderPosChoices();
       document.getElementById("tagTitle").textContent = `标记 ${wordText} 的词性`;
       posChoices.querySelectorAll(".choice").forEach(btn => btn.classList.toggle("selected", btn.dataset.pos === state.tags[wordText]));
       const showConvert = Boolean(wordKey[wordText]?.conversions.length);
@@ -4999,6 +5040,7 @@ const questionBank = {
       });
       validateCurrentTag();
       const rect = anchor.getBoundingClientRect();
+      bubble.scrollTop = 0;
       popover.classList.add("show");
       const bubbleWidth = Math.min(420, window.innerWidth - 24);
       const bubbleHeight = bubble.offsetHeight || 320;
@@ -5134,15 +5176,17 @@ const questionBank = {
           }
         }
       });
+      const previousAnswer = state.answers[state.selectedBlank];
+      const keepAnswer = previousAnswer?.word === wordText && previousAnswer?.need === state.activeNeed && previousAnswer?.rule;
       state.answers[state.selectedBlank] = {
         word: wordText,
         need: state.activeNeed,
         basePos: state.tags[wordText] || state.activeNeed,
-        rule: null,
-        shown: wordText
+        rule: keepAnswer ? previousAnswer.rule : null,
+        shown: keepAnswer ? previousAnswer.shown : wordText
       };
       const blank = document.querySelector(`[data-blank="${state.selectedBlank}"]`);
-      blank.textContent = wordText;
+      blank.textContent = state.answers[state.selectedBlank].shown;
       blank.classList.add("filled", "fly-in");
       blank.classList.remove("later", "wrong");
       renderWords();
@@ -5272,19 +5316,26 @@ const questionBank = {
     }
 
     function openTransform(wordText, pos, basePos = pos) {
-      const safe = ["prep", "conj", "det"].includes(pos);
-      document.getElementById("transformTitle").textContent = safe ? "安全词类，无需变形" : `${wordText}：选择变形规则`;
-      document.getElementById("transformHint").textContent = safe ? "介词、连词等功能词通常直接确认。" : "选定规则后，系统会直接调用正确拼写显示在空缺处。";
-      const options = rulesFor(pos, wordText, basePos);
-      document.getElementById("ruleOptions").innerHTML = options.map(([key, label, output]) => `
-        <label class="rule">
-          <input type="radio" name="rule" value="${key}" data-output="${output}">
-          <span>${label} <b>→ ${output}</b></span>
-        </label>
-      `).join("");
+      document.getElementById("transformTitle").textContent = wordText + "：填写正确形式";
+      document.getElementById("transformHint").textContent = "结合原句，自己填写这个词的正确形式；无需变化时填写原词。注意拼写和大小写。";
+      const answer = state.answers[state.selectedBlank];
+      const input = document.getElementById("wordFormInput");
+      input.value = answer?.rule ? answer.shown : "";
+      document.getElementById("wordFormError").textContent = "";
       transformModal.classList.add("show");
       updateProgress();
       document.querySelector(".toolbar").scrollTop = 0;
+      input.focus({ preventScroll: true });
+    }
+
+    function normalizeWrittenAnswer(value) {
+      return String(value || "").trim().replace(/[’‘]/g, "'").replace(/\s+/g, " ");
+    }
+
+    function isWordChoiceAnswerCorrect(target, ans) {
+      return Boolean(ans && ans.rule && ans.need === target.needed && ans.word === target.correctWord
+        && normalizeWrittenAnswer(ans.shown) === normalizeWrittenAnswer(target.answer)
+        && (ans.rule === "written" || !getWordChoiceOfficialYear(questionBank[currentQuestionKey]) || ans.rule === target.rule));
     }
 
     function applyRule(rule, output) {
@@ -5392,8 +5443,7 @@ const questionBank = {
       const records = Object.entries(blanks).map(([id, target]) => {
         const ans = state.answers[id];
         const blank = document.querySelector(`[data-blank="${id}"]`);
-        const ok = ans && ans.need === target.needed && ans.word === target.correctWord && ans.shown === target.answer
-          && (!getWordChoiceOfficialYear(questionBank[currentQuestionKey]) || ans.rule === target.rule);
+        const ok = isWordChoiceAnswerCorrect(target, ans);
         if (ok) correct += 1;
         blank.classList.toggle("wrong", !ok);
         const [errorType, explanation] = ok ? ["", ""] : classifyError(target, ans);
@@ -5480,7 +5530,7 @@ const questionBank = {
     });
 
     bubble.addEventListener("pointerdown", event => {
-      if (event.target.closest("button, input, label, .close-pop")) return;
+      if (window.matchMedia("(max-width: 700px)").matches || event.target.closest("button, input, label, .close-pop")) return;
       clearTagCloseTimer();
       const rect = bubble.getBoundingClientRect();
       state.draggingTag = {
@@ -5548,9 +5598,19 @@ const questionBank = {
       if (btn) setNeed(btn.dataset.blankPos);
     });
 
-    document.getElementById("ruleOptions").addEventListener("change", event => {
-      const input = event.target.closest("input[name='rule']");
-      if (input) applyRule(input.value, input.dataset.output);
+    document.getElementById("wordFormEntry").addEventListener("submit", event => {
+      event.preventDefault();
+      const input = document.getElementById("wordFormInput");
+      const output = normalizeWrittenAnswer(input.value);
+      if (!output) {
+        document.getElementById("wordFormError").textContent = "请先填写单词，再确认填入。";
+        input.focus({ preventScroll: true });
+        return;
+      }
+      applyRule("written", output);
+    });
+    document.getElementById("wordFormInput").addEventListener("input", () => {
+      document.getElementById("wordFormError").textContent = "";
     });
 
     document.querySelectorAll("[data-close]").forEach(btn => {
@@ -5594,6 +5654,7 @@ const questionBank = {
     });
     document.getElementById("autoCorrectBtn").addEventListener("click", autoCorrectTags);
     document.getElementById("closeTagBtn").addEventListener("click", closePopovers);
+    document.getElementById("tagDoneBtn").addEventListener("click", closePopovers);
     document.getElementById("submitBtn").addEventListener("click", submit);
     const mobileTrainingLayout = matchMedia("(max-width: 760px)");
     const trainingToolbar = document.querySelector(".toolbar");
