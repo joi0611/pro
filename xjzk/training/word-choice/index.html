@@ -1958,6 +1958,18 @@
   #wordFormEntry .btn { min-height: 44px; }
   #transformHint { font-size: 13px; line-height: 1.5; }
 </style>
+<style id="word-choice-start-button-20261206">
+  .tagging-start { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 10px; margin: 0 0 10px; padding: 10px; border: 1px solid #ded0f2; border-radius: 10px; background: #f8f4ff; }
+  .tagging-start[hidden], #tagStartAnsweringBtn[hidden] { display: none !important; }
+  .tagging-start p { margin: 0; color: #654682; font-size: 13px; line-height: 1.5; }
+  .tagging-start .btn { min-height: 44px; white-space: nowrap; }
+  .tagging-start .btn:disabled { opacity: .5; cursor: default; }
+  @media (max-width: 760px) {
+    body.training-active .toolbar .tagging-start { position: sticky; top: 44px; z-index: 2; margin-bottom: 6px; padding: 7px; gap: 7px; }
+    .tagging-start p { font-size: 12px; }
+    .tagging-start .btn { padding: 6px 10px; font-size: 13px; }
+  }
+</style>
 </head>
 <body class="module-word-choice locked">
   <a class="skip-link" href="#mainContent">跳到主要内容</a>
@@ -2069,6 +2081,10 @@
         <button type="button" id="mobileNextBlank">下一空</button>
         <button type="button" id="mobileSubmitBtn">提交</button>
       </nav>
+      <div class="tagging-start" id="taggingStart">
+        <p id="taggingProgress" aria-live="polite">先标注备选词的词性，再开始做题。</p>
+        <button class="btn primary" id="startAnsweringBtn" type="button" disabled aria-describedby="taggingProgress">开始做题</button>
+      </div>
       <div class="toolbar-head">
         <h2>备选词</h2>
         <div class="head-actions">
@@ -2159,6 +2175,7 @@
         <div class="checks" id="convertChoices"></div>
       </div>
       <button class="btn primary tag-done" id="tagDoneBtn" type="button">完成标记</button>
+      <button class="btn primary tag-done" id="tagStartAnsweringBtn" type="button" hidden>开始做题</button>
     </div>
   </div>
 
@@ -2192,7 +2209,7 @@
       <h3>第一次使用：选词填空训练流程</h3>
       <p class="guide-lead">这套系统不是让你凭感觉直接猜答案，而是把中考选词填空拆成三个可检查的判断步骤。每一步都能看见依据，错了也能知道错在哪里。</p>
       <div class="guide-flow">
-        <div class="guide-step"><b>第一步：标记词性</b><p>点击备选词，标记它的基础词性，并勾选可能转换的词性。</p><p>例如：<strong>kind → 形容词</strong>，也可以转换为名词 <strong>kindness</strong>。</p></div>
+        <div class="guide-step"><b>第一步：标记词性</b><p>点击备选词，标记它的基础词性，并勾选可能转换的词性。全部标注完成后，点击“开始做题”，直接进入第一空。</p><p>例如：<strong>kind → 形容词</strong>，也可以转换为名词 <strong>kindness</strong>。</p></div>
         <div class="guide-step"><b>第二步：判断空格</b><p>点击文章中的空格，先判断这里需要名词、动词、形容词、副词等什么词性。</p><p>系统会高亮符合当前词性的备选词。</p></div>
         <div class="guide-step"><b>第三步：填写正确形式</b><p>选中单词后，根据句子结构和上下文，自己输入应填的单词形式，再点“确认填入”。</p><p>不需要变化时也要填写原词；注意拼写和句首大小写。整篇提交后查看答案和解析。</p></div>
       </div>
@@ -5351,7 +5368,47 @@ const questionBank = {
       showToast(`空缺 ${id} 已填入：${output}`);
     }
 
+    function getTaggingProgress() {
+      const complete = words.filter(word => {
+        const key = wordKey[word.text];
+        if (!key || state.tags[word.text] !== key.tag) return false;
+        const actual = new Set(state.conversions[word.text] || []);
+        const expected = new Set(key.conversions || []);
+        return actual.size === expected.size && [...expected].every(pos => actual.has(pos));
+      }).length;
+      return { complete, total: words.length, ready: words.length > 0 && complete === words.length };
+    }
+
+    function updateTaggingStart() {
+      const progress = getTaggingProgress();
+      const started = state.selectedBlank != null;
+      document.getElementById("taggingStart").hidden = started;
+      document.getElementById("taggingProgress").textContent = progress.ready
+        ? "词性已全部标注完成！点击“开始做题”，判断第一空需要什么词性。"
+        : "词性已标注正确 " + progress.complete + "/" + progress.total + "，请继续标注其余单词（含可转换词性）。";
+      document.getElementById("startAnsweringBtn").disabled = !progress.ready;
+      document.getElementById("tagStartAnsweringBtn").hidden = !progress.ready || started;
+    }
+
+    function startAnswering() {
+      if (!getTaggingProgress().ready) {
+        showToast("请先完成全部单词的词性标注，包括可转换词性。");
+        return;
+      }
+      const ids = Object.keys(blanks);
+      const id = ids.find(item => !state.answers[item]?.rule) || ids[0];
+      if (!id) return;
+      const blank = document.querySelector('[data-blank="' + id + '"]');
+      if (!blank) return;
+      closePopovers();
+      openBlankModal(id, blank);
+      updateProgress();
+      document.querySelector(".toolbar").scrollTop = 0;
+      showToast("开始做题：先看原句，再判断空缺 " + id + " 需要什么词性。");
+    }
+
     function updateProgress() {
+      updateTaggingStart();
       const done = Object.values(state.answers).filter(ans => ans.rule).length;
       document.getElementById("progressText").textContent = `${done} / ${Object.keys(blanks).length}`;
       document.getElementById("modeText").textContent = state.activeNeed ? `正在筛选：${labelFor(state.activeNeed)}` : "先手动标词性，错了会即时提示";
@@ -5655,6 +5712,8 @@ const questionBank = {
     document.getElementById("autoCorrectBtn").addEventListener("click", autoCorrectTags);
     document.getElementById("closeTagBtn").addEventListener("click", closePopovers);
     document.getElementById("tagDoneBtn").addEventListener("click", closePopovers);
+    document.getElementById("startAnsweringBtn").addEventListener("click", startAnswering);
+    document.getElementById("tagStartAnsweringBtn").addEventListener("click", startAnswering);
     document.getElementById("submitBtn").addEventListener("click", submit);
     const mobileTrainingLayout = matchMedia("(max-width: 760px)");
     const trainingToolbar = document.querySelector(".toolbar");
