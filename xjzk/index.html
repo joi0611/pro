@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="新疆中考英语十大专项训练系统：完形、阅读、短文填空、初中语法重构、选词、读写、单词、构词法、写作与阅读还原。">
+  <meta name="description" content="新疆中考英语十大专项训练系统：完形、阅读、语法填空、初中语法重构、选词、读写、单词、构词法、写作与阅读还原。">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <title>新疆学生无限进步 · 中考英语专项训练</title>
   <link rel="stylesheet" href="./assets/theme-purple.css?v=20261012-purple-1">
@@ -93,7 +93,46 @@
       box-shadow: 0 0 0 3px rgba(118, 85, 166, .14), 0 18px 38px rgba(63, 42, 91, .15);
     }
     @media (max-width: 760px) {
-      .module-home .hero { min-height: 540px; padding-top: 34px; }
+      .module-home .page { width: calc(100% - 24px); padding-top: 12px; }
+      .module-home header { min-height: 60px; gap: 8px; padding: 0 12px; }
+      .module-home .brand { gap: 8px; font-size: 16px; }
+      .module-home .brand-logo { width: 34px; height: 34px; font-size: 20px; }
+      .module-home nav { gap: 0; flex-shrink: 0; }
+      .module-home nav a:first-child { display: none; }
+      .module-home nav a { font-size: 13px; }
+      .module-home .hero { min-height: 0; margin-top: 12px; padding: 22px 18px; background-image: none; }
+      .module-home .hero::before, .module-home .hero::after { display: none; }
+      .module-home .hero-content { width: 100%; }
+      .module-home .eyebrow { min-height: 28px; padding: 0 10px; font-size: 12px; box-shadow: none; }
+      .module-home .hero h1 { margin-top: 14px; font-size: clamp(25px, 7.2vw, 40px); line-height: 1.25; letter-spacing: -.5px; }
+      .module-home .hero h1 span { margin-top: 3px; }
+      .module-home .hero p { margin: 12px 0 0; font-size: 13px; line-height: 1.65; }
+      .module-home .hero-action { min-height: 44px; margin-top: 14px; padding: 0 14px; font-size: 13px; box-shadow: none; }
+      .module-home .training-section { padding-top: 20px; scroll-margin-top: 12px; }
+      .module-home .section-heading { gap: 8px; margin-bottom: 12px; align-items: flex-start; }
+      .module-home .section-heading h2 { font-size: 21px; }
+      .module-home .section-heading p { font-size: 12px; line-height: 1.6; }
+      .module-home .section-tip { font-size: 12px; }
+      .module-home .training-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .module-home .training-card { min-height: 0; display: flex; flex-direction: column; gap: 0; padding: 12px 12px 0; border-radius: 12px; box-shadow: 0 3px 12px rgba(63, 42, 91, .05); }
+      .module-home .training-card:hover { transform: none; }
+      .module-home .training-card:first-child::after { display: none; }
+      .module-home .card-number { top: 12px; right: 12px; left: auto; min-width: 24px; height: 24px; border-radius: 6px; font-size: 12px; font-style: normal; clip-path: none; }
+      .module-home .card-icon, .module-home .training-card:first-child .card-icon { width: 30px; height: 30px; margin: 0 0 10px; align-self: flex-start; filter: none; }
+      .module-home .card-copy { min-height: 0; flex: 1; width: 100%; }
+      .module-home .training-card h2 { font-size: 17px; line-height: 1.4; overflow-wrap: anywhere; }
+      .module-home .training-card p { margin: 6px 0 10px; font-size: 12px; line-height: 1.6; }
+      .module-home .module-meta { display: none; }
+      .module-home .enter-btn { justify-content: space-between; min-height: 44px; margin-top: 2px; font-size: 13px; }
+      .module-home footer { min-height: 56px; padding: 12px; font-size: 12px; line-height: 1.6; text-align: center; }
+    }
+    @media (max-width: 359px) {
+      .module-home .brand { font-size: 14px; }
+      .module-home .training-card { padding-inline: 10px; }
+      .module-home .training-card h2 { font-size: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
     }
   </style>
 </head>
@@ -116,7 +155,7 @@
         <div class="hero-content">
           <span class="eyebrow">新疆中考英语 · 十大专项</span>
           <h1 id="heroTitle">把每一步想清楚，<span>进步就会发生</span></h1>
-          <p>用新疆真题和全疆模考，把完形、阅读、短文填空、初中语法重构、选词、读写、单词、构词法、写作与阅读还原拆成看得懂、练得会的步骤。</p>
+          <p>用新疆真题和全疆模考，把完形、阅读、语法填空、初中语法重构、选词、读写、单词、构词法、写作与阅读还原拆成看得懂、练得会的步骤。</p>
           <a class="hero-action" href="#training">选择训练专项 <span aria-hidden="true">→</span></a>
         </div>
       </section>
@@ -148,8 +187,8 @@
           <article class="training-card">
             <span class="card-number">03</span>
             <svg class="card-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M13 10h38v44H13z" stroke-width="4" stroke-linejoin="round"/><path d="M22 21h20M22 30h13M22 39h20" stroke-width="3" stroke-linecap="round"/><path d="m39 45 4 4 8-10" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <div class="card-copy"><h2>短文填空</h2><p>先判有无提示词，再走词性、谓语或非谓语判断链，掌握真实语篇语法。</p><span class="module-meta">通用登录码进入</span></div>
-            <a class="enter-btn" href="./training/grammar/index.html" aria-label="进入短文填空训练，需先输入登录码">输入登录码进入 →</a>
+            <div class="card-copy"><h2>语法填空</h2><p>先判有无提示词，再走词性、谓语或非谓语判断链，掌握真实语篇语法。</p><span class="module-meta">通用登录码进入</span></div>
+            <a class="enter-btn" href="./training/grammar/index.html" aria-label="进入语法填空训练，需先输入登录码">输入登录码进入 →</a>
           </article>
 
           <article class="training-card">
