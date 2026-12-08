@@ -1,0 +1,82 @@
+/* Mobile training only: compact reading surface with a separate action dock. */
+@media (max-width:760px){
+ body.module-word-choice.training-active{background:#faf8fe!important;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+ body.training-active .modal-layer{z-index:400}
+ body.training-active .popover{z-index:300}
+ body.module-word-choice.training-active > .workbook-site-header,
+ body.module-word-choice.training-active .app > header,
+ body.module-word-choice.training-active > .site-footer{display:none!important}
+ body.module-word-choice.training-active .app{width:100%!important;margin:0;padding:0 10px!important}
+ body.training-active .mobile-article-title{display:grid;grid-template-columns:56px minmax(0,1fr) 64px;align-items:center;gap:6px;position:sticky;top:0;z-index:90;margin:0 -10px;padding:5px 10px;background:#fff;border-bottom:1px solid #ede6f5;min-height:52px}
+ body.training-active .mobile-article-title strong{font-size:14px;text-align:center}
+ body.training-active .mobile-article-title button{min-height:40px;padding:4px;font-size:12px;border:0;background:#f5f0fc}
+ body.training-active .toolbar{position:sticky;top:52px;z-index:85;max-height:none;overflow:visible;margin:0 -10px 10px;padding:8px 10px 10px!important;border:0!important;border-bottom:1px solid #e6ddef!important;border-radius:0;box-shadow:0 4px 10px #51317b08;background:#fff!important}
+ body.training-active .toolbar-head{flex-direction:row;align-items:center;gap:6px;margin:0 0 7px}
+ body.training-active .toolbar-head h2{font-size:14px;white-space:nowrap}
+ body.training-active .head-actions{width:auto;gap:5px;flex-wrap:nowrap}
+ body.training-active .head-actions button{min-height:36px;padding:4px 8px;font-size:12px;box-shadow:none!important}
+ body.training-active .word-bank{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;max-height:174px;overflow-y:auto;overscroll-behavior-y:contain;touch-action:pan-y;scrollbar-width:thin}
+ body.training-active .word{min-width:0;min-height:48px;padding:6px 4px 4px;border-width:1px;border-radius:6px;box-shadow:none!important}
+ body.training-active .word .term{display:block;padding-right:10px;font-size:12px;line-height:1.25;overflow-wrap:anywhere}
+ body.training-active .word .tags{display:flex;flex-wrap:wrap;gap:3px;margin-top:3px;line-height:1.1}
+ body.training-active .word .tag{font-size:10px;padding:0;border:0;background:transparent!important;min-height:0}
+ body.training-active .word .unknown-btn{top:2px;right:2px;width:15px;height:15px;font-size:10px;line-height:15px;min-height:0}
+ #mobileTrainingNote{margin:7px 0 0;color:#796b89;font-size:11px;line-height:1.4}
+ #mobileStartAnswerBtn{display:block;width:100%;min-height:40px;margin:8px 0 0;border:0;border-radius:7px;background:#7655a6;color:white;font:inherit;font-size:13px;font-weight:600}
+ #mobileStartAnswerBtn[hidden]{display:none}
+ body.training-active .main-grid{display:block;margin:0;overflow:visible;max-height:none}
+ body.training-active .main-grid > .panel{margin:0;padding:12px!important;border:1px solid #e7dff0!important;border-radius:9px;background:#fff!important;box-shadow:none!important;overflow:visible}
+ body.training-active .main-grid > .panel > h2{display:none}
+ body.training-active #articleSource{display:block;max-width:100%;padding:0;margin:0 0 5px;border:0;background:none;font-size:11px;line-height:1.5;color:#857591;overflow-wrap:anywhere}
+ body.training-active .article-instruction{margin:4px 0 9px;font-size:11px;line-height:1.5;color:#857591}
+ body.training-active #passage{border:0;background:transparent;box-shadow:none;border-radius:0;padding:0;font-size:17px;line-height:1.95;text-align:left;overflow-wrap:break-word}
+ body.training-active .blank{min-width:76px;min-height:38px;padding:3px 7px;font-size:14px;line-height:1.4;scroll-margin-top:calc(var(--training-top) + 12px);scroll-margin-bottom:300px}
+ body.training-active .later-btn{min-height:34px;min-width:24px;padding:2px 5px;font-size:14px}
+ body.training-active .main-grid > .panel > .actions{margin-top:18px;justify-content:flex-end}
+ body.training-active #submitBtn{display:none}
+ body.training-active #resetBtn{min-height:36px;font-size:12px;padding:4px 10px}
+ body.training-active .mobile-chain-nav{display:grid;grid-template-columns:58px minmax(0,1fr) 58px 48px;align-items:center;gap:5px;position:fixed;inset:auto 0 0;z-index:110;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e1d5ef;box-shadow:0 -4px 16px #4021640a}
+ body.training-active .mobile-chain-nav button{min-height:44px;padding:3px;font-size:12px}
+ body.training-active #mobileSubmitBtn{color:#fff;background:#7655a6;border-color:#7655a6}
+ body.training-active #mobileChainStatus{font-size:11px;line-height:1.5;font-weight:500;color:#625374;text-align:center;white-space:pre-line}
+ body.training-active #inlinePosPanel{bottom:calc(76px + env(safe-area-inset-bottom))!important;left:8px!important;right:8px!important;width:auto!important;max-height:calc(var(--mobile-viewport-height,100dvh) * .48)!important;padding:12px;border-radius:12px!important;background:#fff!important;border:1px solid #cdbce5!important;box-shadow:0 -8px 30px #34204f24!important;scroll-padding:8px}
+ body.training-active .inline-pos-title{margin:0 32px 10px 0;font-size:13px}
+ .mobile-pos-close{display:none}
+ body.training-active #inlinePosPanel .mobile-pos-close{display:block;position:absolute;right:6px;top:4px;min-width:36px;min-height:36px;border:0;background:none;color:#79658f;font-size:22px}
+ body.training-active .inline-pos-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ body.training-active .inline-pos-grid .choice{min-height:42px;padding:4px;font-size:12px;line-height:1.2}
+ body.training-active .formula-toggle{min-height:38px;font-size:13px;margin-top:8px}
+ body.training-active .formula-box{font-size:12px;line-height:1.6}
+ body.training-active .thinking-hint{margin:7px 0;overflow-wrap:anywhere}
+ body.training-active.mobile-pos-open .word-bank,body.training-active.mobile-typing .word-bank,
+ body.training-active.mobile-pos-open #mobileStartAnswerBtn,body.training-active.mobile-typing #mobileStartAnswerBtn{display:none}
+ body.training-active #transformModal{position:fixed;inset:auto 8px calc(var(--keyboard-inset,0px) + 10px + env(safe-area-inset-bottom));z-index:260;padding:0;background:transparent;max-height:calc(var(--mobile-viewport-height,100dvh) * .65)}
+ body.training-active #transformModal .modal{width:100%;max-height:calc(var(--mobile-viewport-height,100dvh) * .65);padding:14px;border:1px solid #cdbce5;border-radius:12px;box-shadow:0 -8px 30px #34204f24;overflow-y:auto;touch-action:pan-y}
+ body.training-active #transformModal h3{font-size:15px;margin:0 0 6px}
+ body.training-active #transformHint{font-size:12px;line-height:1.5;margin:0 0 10px}
+ body.training-active #wordFormEntry{margin:0}
+ body.training-active .word-form-label{font-size:12px;margin:0 0 5px}
+ body.training-active #wordFormInput{font-size:16px;min-height:44px;padding:9px 10px}
+ body.training-active #wordFormError:empty{display:none}
+ body.training-active #wordFormEntry .actions{display:grid;grid-template-columns:1fr 1fr;margin-top:10px;gap:8px}
+ body.training-active #wordFormEntry button{min-height:42px;padding:6px;font-size:13px}
+ body.training-active.mobile-typing .mobile-chain-nav{visibility:hidden}
+ body.training-active #tagBubble{position:fixed!important;inset:auto 8px calc(76px + env(safe-area-inset-bottom))!important;width:auto!important;max-height:calc(var(--mobile-viewport-height,100dvh) * .6);padding:12px;touch-action:pan-y;overscroll-behavior:contain}
+ body.training-active #tagBubble h3{font-size:14px;margin:0 32px 9px 0}
+ body.training-active #posChoices{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ body.training-active #posChoices .choice{min-height:42px;padding:4px;font-size:12px}
+ body.training-active #convertChoices{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ body.training-active #tagFeedback{font-size:12px;line-height:1.6;padding:7px}
+ body.training-active #convertBox{padding:8px;margin-top:8px}
+ body.training-active .analysis{scroll-margin-top:calc(var(--training-top) + 10px);padding:12px 0;overflow-wrap:anywhere}
+ body.training-active .analysis h2{font-size:18px}
+ body.training-active .analysis-row{font-size:13px;line-height:1.7;padding:10px}
+ body.training-active .feedback-summary{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ body.training-active .feedback-card{padding:8px 4px}
+ body.training-active .feedback-card strong{font-size:22px}
+ body.training-active .feedback-card small,body.training-active .feedback-card span{font-size:10px}
+ body.training-active #toast{bottom:calc(82px + env(safe-area-inset-bottom));max-width:calc(100vw - 28px);font-size:12px;pointer-events:none}
+ body.training-active .notebook-modal .modal,body.training-active .onboarding-modal .modal{max-height:calc(var(--mobile-viewport-height,100dvh) - 40px);touch-action:pan-y}
+}
+@media(max-width:359px){body.training-active .word-bank{grid-template-columns:repeat(3,minmax(0,1fr));max-height:168px}body.training-active #passage{font-size:16px}}
+@media(min-width:761px){#mobileTrainingNote,#mobileStartAnswerBtn,.mobile-pos-close{display:none}}
