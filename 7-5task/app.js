@@ -22,7 +22,8 @@
   function normalizeExam(exam) {
     const originalNumbers = [...new Set(exam.passage.flatMap((paragraph) => [...String(paragraph).matchAll(/\[\[(\d+)\]\]/g)].map((match) => Number(match[1]))))].sort((a, b) => a - b);
     const numberMap = Object.fromEntries(originalNumbers.map((number, index) => [number, index + 1]));
-    const passage = exam.passage.map((paragraph) => String(paragraph).replace(/\[\[(\d+)\]\]/g, (_marker, number) => `[[${numberMap[Number(number)]}]]`));
+    const numberedPassage = exam.passage.map((paragraph) => String(paragraph).replace(/\[\[(\d+)\]\]/g, (_marker, number) => `[[${numberMap[Number(number)]}]]`));
+    const passage = window.SEVEN_CHOICE_POSITIONS.normalizePassage({ ...exam, passage: numberedPassage });
     const answers = Object.fromEntries(originalNumbers.map((number) => [numberMap[number], exam.answers[number]]));
     return {
       ...exam,
@@ -30,7 +31,8 @@
       range: `1—${originalNumbers.length}`,
       passage,
       answers,
-      analysis: window.SEVEN_CHOICE_VERIFIED_GUIDANCE?.[exam.id]?.questions || exam.analysis,
+      analysis: Object.fromEntries(originalNumbers.map(number => [numberMap[number],
+        window.SEVEN_CHOICE_VERIFIED_GUIDANCE?.[exam.id]?.questions?.[number] || exam.analysis?.[number]])),
     };
   }
 
@@ -414,20 +416,23 @@
     const paragraphIndex = exam.passage.findIndex((paragraph) => paragraph.includes(marker));
     const paragraph = exam.passage[paragraphIndex] || "";
     const markerIndex = paragraph.indexOf(marker);
-    const localBefore = paragraph.slice(0, markerIndex).replace(/[\s\S]*\[\[\d+\]\]/, "");
-    const localAfter = paragraph.slice(markerIndex + marker.length).split(/\[\[\d+\]\]/)[0];
+    const paragraphBefore = paragraph.slice(0, markerIndex);
+    const paragraphAfter = paragraph.slice(markerIndex + marker.length);
+    const localBefore = paragraphBefore.replace(/[\s\S]*\[\[\d+\]\]/, "");
+    const localAfter = paragraphAfter.split(/\[\[\d+\]\]/)[0];
     let before = localBefore.trim();
     let after = localAfter.trim();
     const markerRemainder = paragraph.replace(marker, "").trim();
     // Word 导入后，独占一行的小标题可能保留“◆”等项目符号；这些装饰符
     // 不应让标题空被误判成段尾。正文字符仍然存在时再按句中位置处理。
-    const isolated = markerRemainder === "" || !/[A-Za-z0-9\u3400-\u9fff]/.test(markerRemainder);
+    const hasContent = text => /[\p{L}\p{N}]/u.test(text) || /\[\[\d+\]\]/.test(text);
+    const isolated = !hasContent(markerRemainder);
     if (!before && paragraphIndex > 0) before = exam.passage[paragraphIndex - 1];
     if (!after && paragraphIndex < exam.passage.length - 1) after = exam.passage[paragraphIndex + 1];
     return {
-      paragraphIndex, isolated,
-      atStart: !localBefore.trim(),
-      atEnd: !localAfter.trim(),
+      paragraphIndex, paragraph, paragraphBefore, paragraphAfter, isolated,
+      atStart: !hasContent(paragraphBefore),
+      atEnd: !hasContent(paragraphAfter),
       before: cleanContextSnippet(before, true),
       after: cleanContextSnippet(after, false),
     };
@@ -447,9 +452,7 @@
   function examQuestionProfile(exam, number) {
     const context = examBlankContext(exam, number);
     const importedAnalysis = exam.analysis?.[number];
-    // 解析文档对题型功能的判断优先于 Word 导入后的换行结果。有些“小标题 + 正文”
-    // 被合并到同一个段落中，单看 marker 前后文本会错误地判成“段首”。
-    const headingSignal = context.isolated || /小标题/.test(`${importedAnalysis?.method || ""} ${importedAnalysis?.observe || ""} ${importedAnalysis?.chain || ""}`);
+    const headingSignal = window.SEVEN_CHOICE_POSITIONS.isHeading(exam, number);
     const answerOption = exam.options.find((option) => option.startsWith(`${exam.answers[number]}.`)) || exam.answers[number];
     const optionText = answerOption.replace(/^[A-G]\.\s*/, "");
     const nearby = `${context.before} ${context.after}`;
@@ -603,7 +606,8 @@
         ? { prompt: `“${evidence}”中的代词要求前文提供什么？`, options: ["可被指代的复数人物或事物", "一个无关地点", "一个没有先行词的单数物品"], answer: "可被指代的复数人物或事物" }
         : { prompt: `“${evidence}”中的代词要求前文提供什么？`, options: ["明确的单数先行对象", "多个无关人物", "新的段落标题"], answer: "明确的单数先行对象" };
     }
-    if (/小标题|段落主旨|总领|概括/.test(method)) return { prompt: `“${evidence}”对段落中心有什么提示？`, options: ["小标题要概括整段中心", "只复述一个局部细节", "改写成无关祝愿"], answer: "小标题要概括整段中心" };
+    if (profile.headingSignal) return { prompt: `“${evidence}”对小标题有什么要求？`, options: ["小标题要概括整段中心", "只复述一个局部细节", "改写成无关祝愿"], answer: "小标题要概括整段中心" };
+    if (/段落主旨|总领|概括/.test(method)) return { prompt: `“${evidence}”对段落中心有什么提示？`, options: ["概括或引出本段中心", "只复述无关细节", "改写成无关祝愿"], answer: "概括或引出本段中心" };
     if (/问答|设问|疑问/.test(method)) return { prompt: `“${evidence}”构成问答信号，选项需要做什么？`, options: ["直接回答或承接问题", "重复问题但不回答", "转入无关话题"], answer: "直接回答或承接问题" };
     if (/转折|对比/.test(method)) return { prompt: `“${evidence}”体现了什么筛选要求？`, options: ["保持前后转折或对比方向", "只匹配句子长度", "忽略前后逻辑"], answer: "保持前后转折或对比方向" };
     if (/因果/.test(method)) return { prompt: `“${evidence}”属于因果链的一端，选项需要做什么？`, options: ["补齐对应原因或结果", "重复无关背景", "改变全文主题"], answer: "补齐对应原因或结果" };
@@ -636,11 +640,11 @@
     const exactTerms = proposedTerms.filter((term) => new RegExp(escapeRegExp(term), "i").test(passageText));
     const highlightTerms = exactTerms.length ? exactTerms : conciseFallbackEvidence(profile);
     const evidenceTask = evidenceCandidatesFor(exam, profile, highlightTerms);
-    const meaningTask = meaningTaskFor(guidance?.method || feature, profile, highlightTerms);
+    const meaningTask = meaningTaskFor(profile.headingSignal ? "小标题概括" : guidance?.method || feature, profile, highlightTerms);
     const exactGuidance = guidance ? { ...guidance, highlightTerms } : { highlightTerms };
     return {
       level: profile.priorityLabel,
-      observe: imported?.observe || `${examPositionText(profile)} 当前空前后内容是：“${evidence}”。`,
+      observe: `${examPositionText(profile)} ${imported?.observe ? positionSafeAnalysis(imported.observe, profile) : `当前空前后内容是：“${evidence}”。`}`,
       clue: imported?.clue || relation,
       plain: imported?.plain || `不要只看主题相近，要寻找能同时满足位置功能、上下文证据和“${feature}”特征的句子。`,
       prompt: evidenceSelectionQuestion(exactGuidance, feature),
@@ -722,9 +726,19 @@
 
   function examPositionText(profile) {
     if (profile.headingSignal) return "空格承担段落小标题功能，应概括下方整段内容，并与相邻小标题的格式和层级保持一致。";
-    if (profile.atStart) return "空格位于段首或句首，要重点判断它是否负责引出本段主题、承接上一段或开启新的说明。";
-    if (profile.atEnd) return "空格位于段尾，要同时收住前文并为下一段或下一句留下自然接口。";
-    return "空格位于段中，是承上启下的位置；答案既要接住前句，又要能自然引出后句。";
+    if (profile.isolated) return "空格独立成段。独立成行不等于小标题，应结合相邻段落判断它的承接、过渡或总结作用。";
+    if (profile.atStart) return "空格位于本段开头。先看本段后文，再判断它与上文的联系；句首不一定是段首。";
+    if (profile.atEnd) return "空格位于本段末尾。先看本段前文，判断它的补充、总结或过渡作用。";
+    return "空格位于本段中间。结合本段的空前、空后内容判断衔接关系；不预设每一空都是承上启下。";
+  }
+
+  function positionSafeAnalysis(text, profile) {
+    // Imported position claims can describe a surrounding title, or contradict
+    // the actual rendered paragraph. Keep the evidence, replace only claims.
+    return String(text || "")
+      .replace(/独占一行[，,]?[^。]*小标题[。]?/g, profile.headingSignal ? "此空为段落小标题。" : "")
+      .replace(/位于(?:结尾段|首段|尾段|本段|第[一二三四五六七八九十\d]+段)?(?:段首|段中|段尾)[。；，,]?/g, "")
+      .replace(/第\s*\d+\s*空位于[^。]*[。]/g, "");
   }
 
   function examLogicText(profile, answerLetter) {
@@ -751,13 +765,15 @@
 
   const POSITION_LABELS = {
     heading: "标题 / 小标题",
-    start: "段首 / 句首",
-    middle: "段中 / 桥梁",
-    end: "段尾 / 收束",
+    start: "段首",
+    middle: "段中",
+    end: "段尾",
+    standalone: "独立句段",
   };
 
   function examPositionKey(profile) {
     if (profile.headingSignal) return "heading";
+    if (profile.isolated) return "standalone";
     if (profile.atStart) return "start";
     if (profile.atEnd) return "end";
     return "middle";
@@ -773,6 +789,7 @@
   }
 
   function breakthroughMethod(exam, number, profile) {
+    if (profile.headingSignal) return "小标题格式与段落主旨";
     if (exam.id === 1) {
       return ({ 1: "首段过渡总领", 2: "代词指代突破", 3: "小标题格式突破", 4: "词汇关联突破", 5: "同义复现突破" })[number] || examQuestionFeature(profile);
     }
@@ -1017,6 +1034,25 @@
     return "both";
   }
 
+  function examParagraphMarkup(paragraph, exam) {
+    const heading = [...paragraph.matchAll(/\[\[(\d+)\]\]/g)]
+      .some(match => window.SEVEN_CHOICE_POSITIONS.isHeading(exam, match[1]));
+    return `<p${heading ? ' class="exam-section-heading"' : ""}>${examPassageParagraph(paragraph, exam)}</p>`;
+  }
+
+  function substitutionPreview(exam, number, candidateText) {
+    const profile = examQuestionProfile(exam, number);
+    const clean = text => escapeHtml(text).replace(/\[\[(\d+)\]\]/g, "（第 $1 空）");
+    const current = `${clean(profile.paragraphBefore)}<b>${escapeHtml(candidateText)}</b>${clean(profile.paragraphAfter)}`;
+    // Preserve paragraph boundaries; never join the previous paragraph onto a
+    // heading or a paragraph-initial answer just to populate the before slot.
+    const previous = profile.atStart && !profile.headingSignal && profile.paragraphIndex > 0
+      ? `<p class="substitution-neighbor">${clean(exam.passage[profile.paragraphIndex - 1])}</p>` : "";
+    const next = profile.atEnd && profile.paragraphIndex + 1 < exam.passage.length
+      ? `<p class="substitution-neighbor">${clean(exam.passage[profile.paragraphIndex + 1])}</p>` : "";
+    return `<div class="substitution-preview">${previous}<p${profile.headingSignal ? ' class="exam-section-heading"' : ""}>${current}</p>${next}</div>`;
+  }
+
   function examOneAdaptiveGuideMarkup(exam, number, profile, guide, detail) {
     const feedback = !guide.choice ? "" : guide.stage === 3
       ? `<p class="adaptive-feedback wrong" role="status">这个解释与高亮证据不完全对应，请重新判断证据表达的关系。</p>`
@@ -1040,7 +1076,7 @@
       const candidateText = candidateOption.replace(/^[A-G]\.\s*/, "");
       const checked = guide.validations || [];
       const checks = detail.validationChecks || [];
-      body = `<strong>引导 5：代入原文验证</strong><p class="adaptive-detail">你已筛出 ${escapeHtml(guide.candidate)} 项。请依次点击下面三项完成验证；点完第 3 项后，系统会自动锁定答案并直接显示下一空。</p><div class="substitution-preview"><span>${escapeHtml(profile.before || "（段首）")}</span><b>${escapeHtml(candidateText)}</b><span>${escapeHtml(profile.after || "（段尾）")}</span></div><div class="validation-progress"><span>验证进度 · 点完自动进入下一空</span><strong>${checked.length} / ${checks.length}</strong></div><div class="validation-checks">${checks.map((item, index) => `<button type="button" class="validation-check ${checked.includes(item.key) ? "checked" : ""}" data-adaptive-kind="validation" data-adaptive-value="${item.key}" aria-pressed="${checked.includes(item.key)}"><span class="validation-check-index" aria-hidden="true">${checked.includes(item.key) ? "✓" : String(index + 1)}</span><span class="validation-check-copy"><span>${escapeHtml(item.label)}</span><small>${checked.includes(item.key) ? "已完成" : "点击验证"}</small></span></button>`).join("")}</div>`;
+      body = `<strong>引导 5：代入原文验证</strong><p class="adaptive-detail">你已筛出 ${escapeHtml(guide.candidate)} 项。请依次点击下面三项完成验证；点完第 3 项后，系统会自动锁定答案并直接显示下一空。</p>${substitutionPreview(exam, number, candidateText)}<div class="validation-progress"><span>验证进度 · 点完自动进入下一空</span><strong>${checked.length} / ${checks.length}</strong></div><div class="validation-checks">${checks.map((item, index) => `<button type="button" class="validation-check ${checked.includes(item.key) ? "checked" : ""}" data-adaptive-kind="validation" data-adaptive-value="${item.key}" aria-pressed="${checked.includes(item.key)}"><span class="validation-check-index" aria-hidden="true">${checked.includes(item.key) ? "✓" : String(index + 1)}</span><span class="validation-check-copy"><span>${escapeHtml(item.label)}</span><small>${checked.includes(item.key) ? "已完成" : "点击验证"}</small></span></button>`).join("")}</div>`;
     } else {
       body = `<strong>证据链完成</strong><p>你已经通过“点击原文证据—解释证据含义—筛选选项—代入验证”独立确定了答案。</p>`;
     }
@@ -1070,7 +1106,7 @@
     const adaptiveOwnsOptions = adaptiveGuide?.stage >= 2 && adaptiveGuide.stage <= 5;
     const finalLetter = optionLetter(exam.options[exam.options.length - 1]) || "G";
     return `<div class="guide-step solve-step"><p class="guide-kicker">第五步</p><div class="solve-heading"><div><h3>逐空作答：第 ${number} 空</h3><p>当前顺序 ${index + 1} / ${order.length} · 已完成 ${completed} / ${order.length}</p></div><span>${guidedConclusionVisible ? escapeHtml(examQuestionFeature(profile)) : "独立试做"}</span></div>
-      <div class="solve-guide"><strong>${guidedConclusionVisible ? "本空判断结论" : "先独立试做"}</strong><p>${guidedConclusionVisible ? escapeHtml(examPositionText(profile)) : "先观察空格位于段首、段中、段尾还是独立成行，再判断它要承接哪部分信息。"}</p><p>观察左侧高亮的空前、空后证据，再从 A—${finalLetter} 中选择。</p></div>
+      <div class="solve-guide"><strong>${guidedConclusionVisible ? "本空判断结论" : "先独立试做"}</strong><p>${guidedConclusionVisible ? escapeHtml(examPositionText(profile)) : "先区分小标题与正文，再观察空格位于段首、段中、段尾还是独立句段。"}</p><p>观察左侧高亮的空前、空后证据，再从 A—${finalLetter} 中选择。</p></div>
       ${adaptiveGuideMarkup(exam, number, profile)}
       ${adaptiveOwnsOptions ? "" : examOptionsPanel(exam, number)}
       ${selected ? `<p class="guide-feedback ${solved ? "correct" : guideComplete ? "neutral" : "wrong"}" role="status">${solved ? "选择正确。该选项已变灰锁定，后续空不能再次选择。" : guideComplete ? "证据链已完成。" : adaptiveGuide?.stage === 5 ? "当前正在代入验证：请点击上方三项检查，完成后确认本空答案。" : adaptiveGuide ? "首次错选已排除，请继续完成上方取证步骤。" : "第一次选择不正确，答案选项已暂时锁定，请完成上方引导。"}</p>` : ""}
@@ -1174,7 +1210,7 @@
         <header class="exam-title-block"><p>题目来源：${escapeHtml(exam.source)} · 本篇设空 ${escapeHtml(exam.range)}</p><h2>${escapeHtml(exam.title)}</h2><span>从 A—${finalLetter} 中选出能填入空白处的最佳选项${extraOptionCount ? `，其中有${extraOptionCount === 1 ? "一" : extraOptionCount === 2 ? "两" : extraOptionCount}项多余` : ""}。请跟随右侧四步引导完成。</span></header>
         <div class="exam-workspace guided-exam-workspace">
           <div class="exam-left-column">
-            <div class="exam-reading ${evidencePickMode ? "evidence-pick-mode" : ""}"><div class="panel-heading"><h3>题目原文</h3><span>${evidencePickMode ? "双击原文取证" : currentNumber ? `当前：第 ${currentNumber} 空` : "按右侧步骤观察"}</span></div>${exam.passage.map((paragraph) => `<p>${examPassageParagraph(paragraph, exam)}</p>`).join("")}</div>
+            <div class="exam-reading ${evidencePickMode ? "evidence-pick-mode" : ""}"><div class="panel-heading"><h3>题目原文</h3><span>${evidencePickMode ? "双击原文取证" : currentNumber ? `当前：第 ${currentNumber} 空` : "按右侧步骤观察"}</span></div>${exam.passage.map((paragraph) => examParagraphMarkup(paragraph, exam)).join("")}</div>
           </div>
           ${examGuideMarkup(exam)}
         </div>

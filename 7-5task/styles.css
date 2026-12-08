@@ -1581,3 +1581,14 @@ body.module-seven-choice {
 }
 
 .module-seven-choice .exam-card-index { color: #fff !important; }
+
+.exam-reading p.exam-section-heading,
+.substitution-preview p.exam-section-heading {
+  display: block;
+  margin: 1em 0 .35em;
+  font-weight: 750;
+  line-height: 1.55;
+}
+.substitution-preview { display: block; }
+.substitution-preview p { margin: .45em 0; }
+.substitution-preview .substitution-neighbor { color: #586078; }
