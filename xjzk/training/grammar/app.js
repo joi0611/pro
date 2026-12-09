@@ -162,7 +162,17 @@ function inferAnswerMistakeTag(q){const text=[q.point,q.focus,q.clue,q.explain,q
 function scrollActiveBlankIntoView(){setTimeout(()=>{const box=document.querySelector('.exam-passage');const active=document.querySelector('.blank-token.active');if(!box||!active)return;const br=box.getBoundingClientRect();const ar=active.getBoundingClientRect();box.scrollTop+=ar.top-br.top-box.clientHeight/2+active.clientHeight/2;},40);}
 
 function buildGrammarPrintPassage(article){
-  return (article.paragraphs||[]).map(paragraph=>'<p>'+escapeHtml(paragraph).replace(/\[\[(\d+)\]\]/g,'<span class="print-blank">$1. __________</span>')+'</p>').join('');
+  const questions=new Map((article.questions||[]).map(question=>[String(question.no),question]));
+  return (article.paragraphs||[]).map(paragraph=>'<p>'+escapeHtml(paragraph).replace(/\[\[(\d+)\]\](\s*[（(][^()（）]*[)）])?/g,(match,no,existingPrompt)=>{
+    const question=questions.get(no);
+    const rawPrompt=question&&question.hasPrompt!==false?String(question.prompt||'').trim():'';
+    const word=rawPrompt.replace(/^[（(]\s*|\s*[)）]$/g,'').trim();
+    const prompt=word?' ('+escapeHtml(word)+')':'';
+    const existing=existingPrompt||'';
+    const existingWord=existing.trim().replace(/^[（(]\s*|\s*[)）]$/g,'').trim();
+    const suffix=existingWord===escapeHtml(word)&&word?existing:prompt+existing;
+    return '<span class="print-blank">'+no+'. __________</span>'+suffix;
+  })+'</p>').join('');
 }
 
 function printGrammarPaper(){
