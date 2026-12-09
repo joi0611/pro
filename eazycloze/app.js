@@ -971,10 +971,23 @@ function detectCollocation(q, sentence, ctx) {
   return null;
 }
 
+/* Safari compatibility: preserve sentence boundaries without RegExp lookbehind. */
+function splitSentenceTextCompat(text, broad) {
+  var re = broad ? /[.!?。！？]\s+/g : /[.!?]["']?\s+(?=[A-Z])/g;
+  var parts = [], start = 0, match;
+  while ((match = re.exec(text))) {
+    var boundary = match.index + match[0].search(/\s/);
+    parts.push(text.slice(start, boundary));
+    start = re.lastIndex;
+  }
+  parts.push(text.slice(start));
+  return parts;
+}
+
 function getQuestionSentence(qid, articleText) {
   var text = String(articleText || "");
   var marker = "__" + qid + "__";
-  var sentences = text.split(/(?<=[.!?]["']?)\s+(?=[A-Z])/);
+  var sentences = splitSentenceTextCompat(text, false);
   var sent = sentences.find(function (s) { return s.indexOf(marker) >= 0; });
   return sent ? sent.trim() : text;
 }
@@ -2923,7 +2936,7 @@ function getClueSourceSentence(question, clue) {
   var sents = [];
   (lesson.reading_sentences || []).forEach(function (s) { sents.push(s); });
   var passageText = (lesson.article_text_with_blanks || "").replace(/__\d+__/g, " ____ ");
-  sents.push.apply(sents, passageText.split(/(?<=[.!?。！？])\s+/));
+  sents.push.apply(sents, splitSentenceTextCompat(passageText, true));
   var found = sents.find(function (s) { var low = (s || "").toLowerCase(); return targets.some(function (t) { return low.includes(t); }); });
   return found || "";
 }
@@ -3231,7 +3244,7 @@ function chooseAnswer(q, opt, btn) {
 
 function getSentenceAroundBlank(qid) {
   var text = lesson.article_text_with_blanks || ""; var marker = "__" + qid + "__";
-  var sentences = text.split(/(?<=[.!?]["']?)\s+(?=[A-Z])/);
+  var sentences = splitSentenceTextCompat(text, false);
   var sent = sentences.find(function (s) { return s.includes(marker); });
   return sent ? sent.trim() : text;
 }
@@ -3888,16 +3901,21 @@ function init() {
   }
 
   var loginType = "code";
+  var loginBusy = false;
+  var restoringLogin = false;
+  var loginChoiceVersion = 0;
 
   function setBusy(busy) {
+    loginBusy = busy;
     var b = $("gateBtn"), codeInput = $("gateCode"), phoneInput = $("gatePhone");
-    if (b) { b.disabled = busy; b.textContent = busy ? "正在验证…" : "登录并学习"; }
-    if (codeInput) codeInput.disabled = busy;
-    if (phoneInput) phoneInput.disabled = busy;
-    [$("gateCodeTab"), $("gatePhoneTab")].forEach(function (tab) { if (tab) tab.disabled = busy; });
+    if (b) { b.disabled = busy; b.textContent = busy ? (restoringLogin ? "正在恢复登录…" : "正在验证…") : "登录并学习"; }
+    if (codeInput) codeInput.disabled = busy && !restoringLogin;
+    if (phoneInput) phoneInput.disabled = busy && !restoringLogin;
+    [$("gateCodeTab"), $("gatePhoneTab")].forEach(function (tab) { if (tab) tab.disabled = busy && !restoringLogin; });
   }
 
   function selectLoginType(type) {
+    loginChoiceVersion++;
     loginType = type === "phone" ? "phone" : "code";
     var isPhone = loginType === "phone";
     $("gateCode").hidden = isPhone;
@@ -3907,7 +3925,9 @@ function init() {
     $("gateSub").textContent = isPhone ? "仅限管理员已开通的手机号，无需短信验证码。" : "原有登录码继续有效，一码最多绑定4台设备。";
     $("gateNote").textContent = isPhone ? "手机号不能自行注册，未开通请联系管理员。" : "进入后，讲义和题目均可打印。";
     var m = $("gateMsg"); if (m) m.hidden = true;
-    setTimeout(function () { (isPhone ? $("gatePhone") : $("gateCode")).focus(); }, 0);
+    /* Focus during the tap itself so iOS can open its numeric keyboard. */
+    (isPhone ? $("gatePhone") : $("gateCode")).focus();
+    if (restoringLogin) showMsg("正在恢复原账号，可先切换并填写；恢复完成后可点击登录。", true);
   }
 
   /* 本地模拟：同一激活码最多 MAX_DEVICES 台「设备」（localStorage 设备号） */
@@ -3948,6 +3968,7 @@ function init() {
   }
 
   function submit() {
+    if (loginBusy) return;
     var isPhone = loginType === "phone";
     var input = isPhone ? $("gatePhone") : $("gateCode");
     var value = ((input && input.value) || "").trim();
@@ -4002,6 +4023,7 @@ function init() {
       if (input) input.focus();
       return;
     }
+    restoringLogin = true;
     setBusy(true);
     showMsg("\u6B63\u5728\u8BFB\u53D6\u5B66\u4E60\u8BB0\u5F55\u2026", true);
     var restorePromise = savedType === "phone"
@@ -4011,19 +4033,27 @@ function init() {
           return loadRemoteProgress(savedValue).then(function (progress) { return { identity: savedValue, progress: progress }; });
         });
     restorePromise.then(function (result) {
+      restoringLogin = false;
       setBusy(false);
+      /* A deliberate tab switch must not be overwritten by a late restore. */
+      if (loginChoiceVersion) {
+        showMsg("请确认当前登录方式，点击登录并学习。", true);
+        return;
+      }
       startAuthorizedSession(result.identity, savedType, result.progress);
     }).catch(function (error) {
+      restoringLogin = false;
       setBusy(false);
       if (error && error.message === "INVALID_CODE") {
         try { localStorage.removeItem(ACT_KEY); } catch (e) {}
         showMsg("原登录码已失效，请重新输入", false);
       } else {
         try { localStorage.removeItem(ACT_KEY); } catch (e) {}
-        selectLoginType(savedType);
+        if (!loginChoiceVersion) selectLoginType(savedType);
         showMsg((error && error.message) || "登录状态已失效，请重新登录", false);
       }
-      if (input) input.focus();
+      var activeInput = loginType === "phone" ? $("gatePhone") : input;
+      if (activeInput) activeInput.focus();
     });
   }
 
