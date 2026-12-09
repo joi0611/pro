@@ -2209,6 +2209,52 @@ function isNovemberUpload(lesson) {
   return lesson.update_tag === "2026年11月更新";
 }
 
+/* 直接使用题库原文，不读取学生作答或训练界面的高亮内容。 */
+function buildOriginalPrintHtml(les) {
+  var questions = les.questions || [];
+  var article = escapeHtml(les.article_text_with_blanks || "").replace(/__(\d+)__/g, function (_, n) {
+    return '<span class="pb-blank"><i>' + n + '</i><u></u></span>';
+  });
+  var opts = questions.map(function (q) {
+    return '<div class="pq"><span class="pq-no">' + escapeHtml(q.q) + '.</span><div class="pq-opts">' +
+      (q.options || []).map(function (option, i) {
+        return '<span class="popt"><b>' + String.fromCharCode(65 + i) + '.</b> ' + escapeHtml(option) + '</span>';
+      }).join("") + '</div></div>';
+  }).join("");
+  var key = questions.map(function (q) {
+    var index = (q.options || []).indexOf(q.answer);
+    var answer = index >= 0 ? String.fromCharCode(65 + index) + '（' + q.answer + '）' : (q.answer || '答案暂缺');
+    return '<span>' + escapeHtml(q.q) + '. ' + escapeHtml(answer) + '</span>';
+  }).join("");
+  return '<article class="print-wrap original-paper"><h1>完形填空 · 原题</h1>' +
+    '<p class="print-source">来源：' + escapeHtml(les.source || les.title_cn || les.title || '来源未标注') + '</p>' +
+    '<div class="print-info"><span>姓名：____________</span><span>班级：____________</span><span>日期：____________</span></div>' +
+    '<div class="print-article">' + article + '</div><section class="print-qs"><h3>题目与选项</h3>' + opts + '</section>' +
+    '<footer class="print-answer-key"><strong>参考答案：</strong><div>' + key + '</div></footer></article>';
+}
+
+function printOriginalLesson(les) {
+  if (!les) return;
+  var area = $("printArea");
+  if (!area) {
+    area = document.createElement("div");
+    area.id = "printArea";
+    area.className = "print-area";
+    document.body.appendChild(area);
+  }
+  area.innerHTML = buildOriginalPrintHtml(les);
+  document.body.classList.add("printing-original");
+  var previousTitle = document.title;
+  document.title = (les.source || les.title_cn || les.title || '完形填空') + ' · 原题';
+  function cleanup() {
+    document.body.classList.remove("printing-original");
+    document.title = previousTitle;
+    window.removeEventListener("afterprint", cleanup);
+  }
+  window.addEventListener("afterprint", cleanup);
+  try { window.print(); } catch (e) { cleanup(); toast("无法打开打印，请使用浏览器的打印功能。"); }
+}
+
 function buildLessonRow(l, no) {
   var done = isDone(l.id);
   var title = String(l.source || l.title_cn || l.title || "未命名").trim();
@@ -2229,9 +2275,11 @@ function buildLessonRow(l, no) {
       '<div class="lesson-chips">' + chips.join("") + '</div>' +
     '</div>' +
     '<div class="lesson-side">' +
+      '<button class="lesson-print-btn btn ghost" type="button">打印原题</button>' +
       '<button class="lesson-practice-btn" type="button">' + (done ? "重新练习" : "练习") + '</button>' +
     '</div>';
 
+  row.querySelector(".lesson-print-btn").addEventListener("click", function () { printOriginalLesson(l); });
   row.querySelector(".lesson-practice-btn").addEventListener("click", function () {
     if (done) resetLessonProgress(l.id);
     openLesson(l.id);
@@ -3747,6 +3795,8 @@ function bindUI() {
 
   /* 做题视图按钮 */
   var backBtn = $("backBtn"); if (backBtn) backBtn.addEventListener("click", backToLibrary);
+  var originalPrintBtn = $("originalPrintBtn");
+  if (originalPrintBtn) originalPrintBtn.addEventListener("click", function () { printOriginalLesson(lesson); });
   var checkBtn = $("checkAnswerBtn"); if (checkBtn) checkBtn.addEventListener("click", function () { if (currentQ) checkAnswer(currentQ); });
 
   /* 错题本 */

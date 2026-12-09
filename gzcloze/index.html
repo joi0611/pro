@@ -1,12 +1,13 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+<script src="/shared/training-connection.js?v=f58a2f57eddc"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <title>广州中考完形填空训练系统 · 无限进步</title>
-  <link rel="stylesheet" href="style.css?v=20261107i" />
-  <link rel="stylesheet" href="mobile-study.css?v=20261124a" />
+  <link rel="stylesheet" href="style.css?v=20261208-print" />
+  <link rel="stylesheet" href="mobile-study.css?v=20261208-print" />
   <style>
     .lesson-main .lesson-upload-date {
       display: inline-block;
@@ -153,6 +154,7 @@
           <button class="study-tab active" data-pane="practice" type="button" role="tab" aria-selected="true">真题练习</button>
           <button class="study-tab" data-pane="trans" type="button" role="tab" aria-selected="false">翻译精读</button>
         </div>
+        <button id="originalPrintBtn" class="btn ghost print-btn" type="button">打印原题</button>
 
       </div>
 
@@ -434,7 +436,7 @@
 
   <!-- 题库、讲义、配套题和分析规则均在登录成功后加载；登录首屏只加载门禁所需文件。 -->
   <script src="supabase-config.js?v=20261021a"></script>
-  <script src="app.js?v=20261127-handout-quiz"></script>
+  <script src="app.js?v=20261208-print"></script>
   <script src="mobile-study.js?v=20261124a"></script>
 </body>
 </html>

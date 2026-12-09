@@ -46,7 +46,7 @@
     min-height: 30px;
     font-size: 12.5px;
   }
-  body.study-mobile .study-toolbar .print-btn { display: none !important; }
+  body.study-mobile .study-toolbar .print-btn { display: inline-flex; padding: 4px 8px; min-height: 30px; font-size: 12px; }
   body.study-mobile .study-tabs { padding: 2px; border-radius: 8px; }
   body.study-mobile .study-tab { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 
