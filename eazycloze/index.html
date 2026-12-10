@@ -7,7 +7,7 @@
   <title>完形填空训练系统 · 全国中考 · 无限进步</title>
   <style>body.gate-locked>*:not(#gateView){display:none!important}body.gate-locked #gateView{display:flex!important}</style>
   <link rel="stylesheet" href="style.css?v=dd7c6ebec219" />
-  <link rel="stylesheet" href="mobile-study.css?v=20261118h" />
+  <link rel="stylesheet" href="mobile-study.css?v=bd8051c53fc4" />
 </head>
 <body class="gate-locked">
 
@@ -23,12 +23,33 @@
       <input id="gateCode" class="gate-input" type="text" autocomplete="off" spellcheck="false" placeholder="请输入登录码" maxlength="32" />
       <input id="gatePhone" class="gate-input" type="tel" inputmode="numeric" autocomplete="tel" placeholder="请输入已开通的11位手机号" maxlength="11" hidden />
       <p id="gateMsg" class="gate-msg" hidden></p>
-      <button id="gateBtn" class="gate-btn" type="button">登录并学习</button>
+      <button id="gateBtn" class="gate-btn" type="button" disabled>正在加载登录服务…</button>
       <p id="gateNote" class="gate-note">手机号不能自行注册，需由管理员提前开通。</p>
     </div>
   </div>
 
 
+
+<script id="earlyGateTabs">
+(function () {
+  var gate = document.getElementById('gateView');
+  function select(type) {
+    if (gate.loginSelect) { gate.loginSelect(type); return; }
+    gate.pendingLoginType = type;
+    var phone = type === 'phone';
+    document.getElementById('gateCode').hidden = phone;
+    document.getElementById('gatePhone').hidden = !phone;
+    document.getElementById('gateCodeTab').classList.toggle('active', !phone);
+    document.getElementById('gatePhoneTab').classList.toggle('active', phone);
+    document.getElementById('gateSub').textContent = phone ? '仅限管理员已开通的手机号，无需短信验证码。' : '原有登录码继续有效，一码最多绑定4台设备。';
+    document.getElementById('gateNote').textContent = phone ? '手机号不能自行注册，未开通请联系管理员。' : '进入后，讲义和题目均可打印。';
+    document.getElementById(phone ? 'gatePhone' : 'gateCode').focus();
+  }
+  document.getElementById('gateCodeTab').addEventListener('click', function () { select('code'); });
+  document.getElementById('gatePhoneTab').addEventListener('click', function () { select('phone'); });
+  gate.earlyTabsReady = true;
+})();
+</script>
 
   <!-- ============ 顶栏导航 ============ -->
   <header class="topbar">
@@ -499,7 +520,7 @@
   <script src="quiz-300.js?v=21608f0ed8f0"></script>
   <script src="handout-content.js?v=dfcb7920dc9e"></script>
   <script src="quiz-progress.js?v=be056e1b922d"></script>
-  <script src="app.js?v=f519411a8c9d"></script>
-  <script src="mobile-study.js?v=20261118h"></script>
+  <script src="app.js?v=19aedc5bb75b"></script>
+  <script src="mobile-study.js?v=27824de30abd"></script>
 </body>
 </html>

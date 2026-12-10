@@ -4013,8 +4013,16 @@ function init() {
     var input = $("gateCode");
     if (btn) btn.addEventListener("click", submit);
     [$("gateCode"), $("gatePhone")].forEach(function (field) { if (field) field.addEventListener("keydown", function (e) { if (e.key === "Enter") submit(); }); });
-    $("gateCodeTab").addEventListener("click", function () { selectLoginType("code"); });
-    $("gatePhoneTab").addEventListener("click", function () { selectLoginType("phone"); });
+    g.loginSelect = selectLoginType;
+    if (!g.earlyTabsReady) {
+      $("gateCodeTab").addEventListener("click", function () { selectLoginType("code"); });
+      $("gatePhoneTab").addEventListener("click", function () { selectLoginType("phone"); });
+    }
+    setBusy(false);
+    if (g.pendingLoginType) {
+      selectLoginType(g.pendingLoginType);
+      return;
+    }
     var saved = readJson(ACT_KEY, null);
     var savedType = saved && saved.type === "phone" ? "phone" : "code";
     var savedValue = saved ? String(saved.value || saved.code || "").trim() : "";
