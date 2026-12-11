@@ -1462,6 +1462,75 @@
     return { clues: clues, clueTypes: types, evidence: picks };
   };
 
+  /* 否定与限定取证（2026-12-11）
+   * 不能把 didn't miss / refused to give up 截成肯定词组。
+   * 保留已有人工线索；只补空前同一短语内的限定，或补全线索左端。
+   * 不跨标点、分句、其他空格；not only / no matter / never mind 另按原结构处理。
+   * 固化题库同样执行此安全补全，供导入审计和界面共用。 */
+  root.clozeCompleteNegationClues = function (question, full) {
+    full = String(full || "");
+    var marker = "__" + question.q + "__", bi = full.indexOf(marker);
+    var clues = (question.clues || []).slice();
+    var types = Object.assign({}, question.clueTypes || {});
+    var additions = [];
+    if (bi < 0) return { clues: clues, clueTypes: types, additions: additions };
+    var negRe = /\b(?:[a-z]+n['’]t|cannot|not|never|no|hardly|scarcely|rarely|seldom|without|neither|nor|refus\w*\s+to|fail\w*\s+to|unable\s+to)\b/gi;
+    function nearest(phrase) {
+      var low = full.toLowerCase(), target = phrase.toLowerCase(), at = -1, best = -1, dist = Infinity;
+      while ((at = low.indexOf(target, at + 1)) >= 0) {
+        var d = at + phrase.length <= bi ? bi - at - phrase.length : at >= bi ? at - bi : 0;
+        if (d < dist) { best = at; dist = d; }
+      }
+      return best;
+    }
+    function guards(end, maxWords, expanding) {
+      var start = Math.max(0, end - 120), prefix = full.slice(start, end), hit, result = [];
+      negRe.lastIndex = 0;
+      while ((hit = negRe.exec(prefix))) {
+        var suffix = prefix.slice(hit.index + hit[0].length);
+        if (/[.!?;,:，；：。！？\n]|__\d+__/.test(suffix)) continue;
+        if (/\b(?:and|but|or|because|that|when|if|while|although|who|which|than)\b/i.test(suffix)) continue;
+        if ((suffix.match(/[a-z]+/gi) || []).length > maxWords) continue;
+        result.push({ start: start + hit.index, word: hit[0], end: start + hit.index + hit[0].length });
+      }
+      return result;
+    }
+    // 先延长原有线索，防止短片段覆盖较长片段而吞掉否定关系。
+    clues = clues.map(function (clue) {
+      var at = nearest(clue);
+      if (at < 0 || /__\d+__/.test(clue)) return clue;
+      var hits = guards(at, 2, true);
+      if (!hits.length) return clue;
+      var h = hits[hits.length - 1];
+      var expanded = full.slice(h.start, at + clue.length);
+      if (expanded === clue) return clue;
+      types[expanded] = types[clue] || "语境线索·否定限定";
+      if (/^not\s+only\b/i.test(expanded)) types[expanded] = "逻辑线索·并列";
+      if (/^no\s+matter\b/i.test(expanded)) types[expanded] = "逻辑线索·让步";
+      if (/^never\s+mind\b/i.test(expanded)) types[expanded] = "固定搭配";
+      delete types[clue];
+      additions.push({ kind: "expand", before: clue, clue: expanded });
+      return expanded;
+    });
+    guards(bi, 4).forEach(function (h) {
+      var covered = clues.some(function (c) {
+        var at = nearest(c);
+        return at >= 0 && at <= h.start && at + c.length >= h.end;
+      });
+      if (covered) return;
+      // 取否定词至空前的连续原文，避免多个 didn't 时定位到别的句子。
+      var clue = full.slice(h.start, bi).trim().replace(/[（(]+$/, "").trim();
+      if (!clue || clues.indexOf(clue) >= 0) return;
+      clues.push(clue);
+      types[clue] = "语境线索·否定限定";
+      if (/^not\s+only\b/i.test(clue)) types[clue] = "逻辑线索·并列";
+      if (/^no\s+matter\b/i.test(clue)) types[clue] = "逻辑线索·让步";
+      if (/^never\s+mind\b/i.test(clue)) types[clue] = "固定搭配";
+      additions.push({ kind: "add", clue: clue });
+    });
+    return { clues: Array.from(new Set(clues)), clueTypes: types, additions: additions };
+  };
+
   /* ============================================================
    * 12. 对外 API
    * ============================================================ */
@@ -1473,6 +1542,7 @@
     findRepetition: root.clozeFindRepetition,
     analyze: root.clozeAnalyze,
     buildClues: root.clozeBuildClues,
+    completeNegationClues: root.clozeCompleteNegationClues,
     blankSpan: blankSpan,
     clueStyle: root.clozeClueStyle,
     splitSentences: splitSentences,

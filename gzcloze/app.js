@@ -2349,8 +2349,12 @@ function openLesson(id) {
    * 线索（clues）已由数据层固化，freezeClues 的篇目不再重算。 */
   (lesson.questions || []).forEach(function (q) {
     normalizeQuestionRouteAndCollocation(q, lesson.article_text_with_blanks || "");
-    if (lesson.freezeClues) return;
-    normalizeQuestionClues(q, lesson.article_text_with_blanks || "");
+    if (!lesson.freezeClues) normalizeQuestionClues(q, lesson.article_text_with_blanks || "");
+    if (window.clozeCompleteNegationClues) {
+      var completed = window.clozeCompleteNegationClues(q, lesson.article_text_with_blanks || "");
+      q.clues = completed.clues;
+      q.clueTypes = completed.clueTypes;
+    }
   });
   passageParts = parsePassage(lesson.article_text_with_blanks || "");
   selectedId = null; answers = {}; checked = {}; posPassed = {}; reasoningRoutes = {}; currentQ = null;
@@ -2891,6 +2895,9 @@ function planClueMatches(question, blankPos) {
   var picked = [];
   (question.clues || []).forEach(function (clue, clueIndex) {
     var targets = getClueSearchTargets(clue);
+    // 有完整原文时必须匹配完整线索，不能让较近的肯定子短语替代否定词组。
+    // 例如 couldn't play the guitar 不能降级成另一处 play the guitar。
+    if (!/__\d+__/.test(clue) && lowFull.indexOf(String(clue).toLowerCase()) >= 0) targets = [String(clue)];
     if (!targets.length) return;
     var best = null;
     targets.forEach(function (target) {
@@ -2900,6 +2907,9 @@ function planClueMatches(question, blankPos) {
       while ((at = lowFull.indexOf(lowTarget, from)) !== -1) {
         var end = at + target.length;
         from = end;
+        // no / not 等短词必须落在完整单词边界，不能命中 know / nothing 的内部。
+        if (/^[A-Za-z]/.test(target) && /[A-Za-z'’]/.test(full.charAt(at - 1))) continue;
+        if (/[A-Za-z]$/.test(target) && /[A-Za-z'’]/.test(full.charAt(end))) continue;
         if (full.slice(at, end).indexOf("__") >= 0) continue;        // 跨空格的匹配不作数
         var dist = blankDistance(at, end, blankPos);
         if (!best || dist < best.dist || (dist === best.dist && (end - at) > (best.end - best.start))) {
@@ -3015,7 +3025,9 @@ function getClueSourceSentence(question, clue) {
   (lesson.reading_sentences || []).forEach(function (s) { sents.push(s); });
   var passageText = (lesson.article_text_with_blanks || "").replace(/__\d+__/g, " ____ ");
   sents.push.apply(sents, passageText.split(/(?<=[.!?。！？])\s+/));
-  var found = sents.find(function (s) { var low = (s || "").toLowerCase(); return targets.some(function (t) { return low.includes(t); }); });
+  var exact = String(clue || "").toLowerCase();
+  var found = sents.find(function (s) { return (s || "").toLowerCase().includes(exact); });
+  if (!found) found = sents.find(function (s) { var low = (s || "").toLowerCase(); return targets.some(function (t) { return low.includes(t); }); });
   return found || "";
 }
 
@@ -3640,7 +3652,7 @@ function renderProgress() {
 /* 题库（builtin-lessons.js，10MB）改为动态加载：
  * 未登录用户打开页面不必下载它，登录验证通过后再注入 script 标签。
  * 加载完成后调用 init()，再渲染主页。 */
-var LESSONS_SRC = "builtin-lessons.js?v=20261211-huafu-zhixin";
+var LESSONS_SRC = "builtin-lessons.js?v=20261211-negation";
 var _lessonsReady = false;
 var _resourcesReady = false;
 
@@ -3662,7 +3674,7 @@ function loadAppResources() {
   if (_resourcesReady) return Promise.resolve();
   var sources = [
     "collocation-rules.js?v=20261107k",
-    "clue-rules.js?v=20261107k",
+    "clue-rules.js?v=20261211-negation",
     "diag-classify.js?v=20261107k",
     "methodology.js?v=20261107k",
     "quiz-300.js?v=21608f0ed8f0",

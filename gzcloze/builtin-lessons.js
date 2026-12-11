@@ -523,10 +523,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "thinking",
         "clues": [
-          "he told his mother"
+          "he told his mother",
+          "Without"
         ],
         "clueTypes": {
-          "he told his mother": "语境线索·邻近取证"
+          "he told his mother": "语境线索·邻近取证",
+          "Without": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“he told his mother”，结合句意、语法和上下文逻辑，可确定选 thinking；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -828,13 +830,13 @@ window.BUILTIN_LESSONS = [
         "answer": "changes",
         "clues": [
           "However, after three weeks",
-          "the experiment, but",
+          "not just continue the experiment, but",
           "the seasons change"
         ],
         "clueTypes": {
           "However, after three weeks": "逻辑线索·转折",
-          "the experiment, but": "逻辑线索·转折",
-          "the seasons change": "复现线索·派生词复现"
+          "the seasons change": "复现线索·派生词复现",
+          "not just continue the experiment, but": "逻辑线索·转折"
         },
         "explanation": "原题37。圈出空格附近的“I started noticing some；which I liked, and”，结合句意、语法和上下文逻辑，可确定选 changes；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -1657,11 +1659,11 @@ window.BUILTIN_LESSONS = [
         "answer": "beauty",
         "clues": [
           "you'll find beauty",
-          "love there is no"
+          "Without love there is no"
         ],
         "clueTypes": {
           "you'll find beauty": "复现线索·原词复现",
-          "love there is no": "语境线索·邻近取证"
+          "Without love there is no": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“love there is no”，结合句意、语法和上下文逻辑，可确定选 beauty；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -2225,13 +2227,13 @@ window.BUILTIN_LESSONS = [
         "answer": "end",
         "clues": [
           "season is ending",
-          "mean the end",
+          "not mean the end",
           "to the gardening season"
         ],
         "clueTypes": {
           "season is ending": "复现线索·派生词复现",
-          "mean the end": "复现线索·原词复现",
-          "to the gardening season": "语境线索·邻近取证"
+          "to the gardening season": "语境线索·邻近取证",
+          "not mean the end": "复现线索·原词复现"
         },
         "explanation": "原题28。圈出空格附近的“would put a/an；to the gardening season”，结合句意、语法和上下文逻辑，可确定选 end；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -2249,14 +2251,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "gardener",
         "clues": [
-          "end to gardening",
+          "not mean the end to gardening",
           "but he is not",
           "is a gardener"
         ],
         "clueTypes": {
-          "end to gardening": "复现线索·派生词复现",
           "but he is not": "逻辑线索·转折",
-          "is a gardener": "复现线索·原词复现"
+          "is a gardener": "复现线索·原词复现",
+          "not mean the end to gardening": "复现线索·派生词复现"
         },
         "explanation": "原题29。圈出空格附近的“he is not a”，结合句意、语法和上下文逻辑，可确定选 gardener；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -2512,11 +2514,13 @@ window.BUILTIN_LESSONS = [
         "answer": "realize",
         "clues": [
           "But in my anger",
-          "That's when I understood"
+          "That's when I understood",
+          "didn't even"
         ],
         "clueTypes": {
           "But in my anger": "逻辑线索·转折",
-          "That's when I understood": "复现线索·同场复现"
+          "That's when I understood": "复现线索·同场复现",
+          "didn't even": "语境线索·否定限定"
         },
         "explanation": "原题12。圈出空格附近的“anger, I didn't even；that I had taken”，结合句意、语法和上下文逻辑，可确定选 realize；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -3294,14 +3298,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "successful",
         "clues": [
-          "program could be so",
+          "never thought my program could be so",
           "like plants, with great care",
           "It's exciting"
         ],
         "clueTypes": {
-          "program could be so": "逻辑线索·因果",
           "like plants, with great care": "情感线索·情感一致",
-          "It's exciting": "情感线索·情感一致"
+          "It's exciting": "情感线索·情感一致",
+          "never thought my program could be so": "逻辑线索·因果"
         },
         "explanation": "原题25。圈出空格附近的“program could be so”，结合句意、语法和上下文逻辑，可确定选 successful；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -5188,14 +5192,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "riding",
         "clues": [
-          "go bike riding",
+          "can't go bike riding",
           "with him after school",
           "Sara, decided to go"
         ],
         "clueTypes": {
-          "go bike riding": "复现线索·原词复现",
           "with him after school": "语境线索·邻近取证",
-          "Sara, decided to go": "语境线索·邻近取证"
+          "Sara, decided to go": "语境线索·邻近取证",
+          "can't go bike riding": "复现线索·原词复现"
         },
         "explanation": "原题21。圈出空格附近的“Sara, decided to go；with him after school”，结合句意、语法和上下文逻辑，可确定选 riding；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -5529,12 +5533,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "However, this didn't make",
           "develop our hobbies",
-          "him give up his"
+          "didn't make him give up his"
         ],
         "clueTypes": {
           "However, this didn't make": "逻辑线索·转折",
           "develop our hobbies": "复现线索·派生词复现",
-          "him give up his": "语境线索·邻近取证"
+          "didn't make him give up his": "语境线索·邻近取证"
         },
         "explanation": "原题28。圈出空格附近的“him give up his”，结合句意、语法和上下文逻辑，可确定选 hobby；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -5553,13 +5557,13 @@ window.BUILTIN_LESSONS = [
         "answer": "disagreed",
         "clues": [
           "again and again",
-          "gave up",
-          "give up"
+          "never gave up",
+          "didn't make him give up"
         ],
         "clueTypes": {
           "again and again": "情感线索·情感一致",
-          "gave up": "情感线索·情感一致",
-          "give up": "情感线索·情感一致"
+          "never gave up": "情感线索·情感一致",
+          "didn't make him give up": "情感线索·情感一致"
         },
         "explanation": "原题29。圈出空格附近的“to use his drawings”，结合句意、语法和上下文逻辑，可确定选 disagreed；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -5603,13 +5607,13 @@ window.BUILTIN_LESSONS = [
         "answer": "unhappy",
         "clues": [
           "again and again",
-          "gave up",
-          "give up"
+          "never gave up",
+          "didn't make him give up"
         ],
         "clueTypes": {
           "again and again": "情感线索·情感一致",
-          "gave up": "情感线索·情感一致",
-          "give up": "情感线索·情感一致"
+          "never gave up": "情感线索·情感一致",
+          "didn't make him give up": "情感线索·情感一致"
         },
         "explanation": "原题31。圈出空格附近的“think of their own；experience in the past”，结合句意、语法和上下文逻辑，可确定选 unhappy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -5675,14 +5679,16 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "give up",
         "clues": [
-          "make him give",
+          "didn't make him give",
           "learn a very important lesson",
-          "take shorter time to succeed"
+          "take shorter time to succeed",
+          "never"
         ],
         "clueTypes": {
-          "make him give": "复现线索·原词复现",
           "learn a very important lesson": "情感线索·情感一致",
-          "take shorter time to succeed": "情感线索·情感一致"
+          "take shorter time to succeed": "情感线索·情感一致",
+          "didn't make him give": "复现线索·原词复现",
+          "never": "语境线索·否定限定"
         },
         "explanation": "原题34。圈出空格附近的“our hobbies and never；who knows what will”，结合句意、语法和上下文逻辑，可确定选 give up；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -7162,14 +7168,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "winners",
         "clues": [
-          "those who win",
+          "not always those who win",
           "be cheering for the",
           "I think"
         ],
         "clueTypes": {
-          "those who win": "复现线索·派生词复现",
           "be cheering for the": "语境线索·邻近取证",
-          "I think": "语境线索·邻近取证"
+          "I think": "语境线索·邻近取证",
+          "not always those who win": "复现线索·派生词复现"
         },
         "explanation": "原题22。圈出空格附近的“be cheering for the；I think”，结合句意、语法和上下文逻辑，可确定选 winners；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -7471,12 +7477,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "proudly",
         "clues": [
-          "happy or proud",
+          "didn't feel happy or proud",
           "them to my parents"
         ],
         "clueTypes": {
-          "happy or proud": "复现线索·派生词复现",
-          "them to my parents": "语境线索·邻近取证"
+          "them to my parents": "语境线索·邻近取证",
+          "didn't feel happy or proud": "复现线索·派生词复现"
         },
         "explanation": "原题22。圈出空格附近的“them to my parents”，结合句意、语法和上下文逻辑，可确定选 proudly；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -7649,14 +7655,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "amazed",
         "clues": [
-          "mind because she has practiced",
+          "doesn't mind because she has practiced",
           "is busy, Gu still enjoys",
           "wears beautiful costumes"
         ],
         "clueTypes": {
-          "mind because she has practiced": "情感线索·情感一致",
           "is busy, Gu still enjoys": "复现线索·同场复现",
-          "wears beautiful costumes": "情感线索·情感一致"
+          "wears beautiful costumes": "情感线索·情感一致",
+          "doesn't mind because she has practiced": "情感线索·情感一致"
         },
         "explanation": "原题27。圈出空格附近的“People are；to see how well”，结合句意、语法和上下文逻辑，可确定选 amazed；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -7765,13 +7771,13 @@ window.BUILTIN_LESSONS = [
         "answer": "difficult",
         "clues": [
           "but Gu doesn't mind",
-          "because she has practiced",
+          "doesn't mind because she has practiced",
           "so long"
         ],
         "clueTypes": {
           "but Gu doesn't mind": "逻辑线索·转折",
-          "because she has practiced": "逻辑线索·因果",
-          "so long": "逻辑线索·因果"
+          "so long": "逻辑线索·因果",
+          "doesn't mind because she has practiced": "逻辑线索·因果"
         },
         "explanation": "原题32。圈出空格附近的“foot positions that are；but Gu doesn't mind”，结合句意、语法和上下文逻辑，可确定选 difficult；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -8026,11 +8032,13 @@ window.BUILTIN_LESSONS = [
         "answer": "running",
         "clues": [
           "good at running",
-          "He could not climb"
+          "He could not climb",
+          "not good at"
         ],
         "clueTypes": {
           "good at running": "复现线索·原词复现",
-          "He could not climb": "语境线索·邻近取证"
+          "He could not climb": "语境线索·邻近取证",
+          "not good at": "语境线索·否定限定"
         },
         "explanation": "原题20。圈出空格附近的“was not good at；He could not climb”，结合句意、语法和上下文逻辑，可确定选 running；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -9143,13 +9151,13 @@ window.BUILTIN_LESSONS = [
         "answer": "forget",
         "clues": [
           "like you, but I",
-          "understand or remember",
+          "not understand or remember",
           "One day, the"
         ],
         "clueTypes": {
           "like you, but I": "逻辑线索·转折",
-          "understand or remember": "复现线索·反义词复现",
-          "One day, the": "逻辑线索·时间"
+          "One day, the": "逻辑线索·时间",
+          "not understand or remember": "复现线索·反义词复现"
         },
         "explanation": "原题17。圈出空格附近的“like you, but I；what I read as”，结合句意、语法和上下文逻辑，可确定选 forget；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -10669,12 +10677,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "appearance",
         "clues": [
-          "judge her by her",
+          "No one should judge her by her",
           "I thought"
         ],
         "clueTypes": {
-          "judge her by her": "语境线索·邻近取证",
-          "I thought": "语境线索·邻近取证"
+          "I thought": "语境线索·邻近取证",
+          "No one should judge her by her": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“judge her by her；I thought”，结合句意、语法和上下文逻辑，可确定选 appearance；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -10807,12 +10815,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "her tail looked",
           "saw that the grandfather's eyes",
-          "vet's, so I have seen"
+          "vet's, so I have seen",
+          "never mind what Minnie"
         ],
         "clueTypes": {
           "her tail looked": "复现线索·原词复现",
           "saw that the grandfather's eyes": "复现线索·同场复现",
-          "vet's, so I have seen": "复现线索·同场复现"
+          "vet's, so I have seen": "复现线索·同场复现",
+          "never mind what Minnie": "固定搭配"
         },
         "explanation": "原题23。圈出空格附近的“never mind what Minnie”，结合句意、语法和上下文逻辑，可确定选 looked；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -11084,13 +11094,13 @@ window.BUILTIN_LESSONS = [
         "answer": "difficult",
         "clues": [
           "all day",
-          "give up",
-          "think it is a waste"
+          "Don't give up",
+          "don't you think it is a waste"
         ],
         "clueTypes": {
           "all day": "情感线索·情感一致",
-          "give up": "情感线索·情感一致",
-          "think it is a waste": "情感线索·情感一致"
+          "Don't give up": "情感线索·情感一致",
+          "don't you think it is a waste": "情感线索·情感一致"
         },
         "explanation": "原题27。圈出空格附近的“It is；for you to make”，结合句意、语法和上下文逻辑，可确定选 difficult；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -11639,11 +11649,13 @@ window.BUILTIN_LESSONS = [
         "answer": "angry",
         "clues": [
           "So I asked, \"Why",
-          "of rubbish, full of anger"
+          "of rubbish, full of anger",
+          "wasn't you"
         ],
         "clueTypes": {
           "So I asked, \"Why": "逻辑线索·因果",
-          "of rubbish, full of anger": "复现线索·同场复现"
+          "of rubbish, full of anger": "复现线索·同场复现",
+          "wasn't you": "语境线索·否定限定"
         },
         "explanation": "原题35。圈出空格附近的“asked, \"Why wasn't you”，结合句意、语法和上下文逻辑，可确定选 angry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -11882,12 +11894,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "did",
         "clues": [
-          "know why, but still",
+          "not know why, but still",
           "as the teacher said"
         ],
         "clueTypes": {
-          "know why, but still": "逻辑线索·转折",
-          "as the teacher said": "语境线索·邻近取证"
+          "as the teacher said": "语境线索·邻近取证",
+          "not know why, but still": "逻辑线索·转折"
         },
         "explanation": "原题18。圈出空格附近的“know why, but still；as the teacher said”，结合句意、语法和上下文逻辑，可确定选 did；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -13087,12 +13099,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "think maybe it is broken",
           "There's nothing wrong",
-          "One sunny afternoon"
+          "One sunny afternoon",
+          "don't need to"
         ],
         "clueTypes": {
           "think maybe it is broken": "情感线索·情感一致",
           "There's nothing wrong": "情感线索·情感一致",
-          "One sunny afternoon": "情感线索·情感一致"
+          "One sunny afternoon": "情感线索·情感一致",
+          "don't need to": "语境线索·否定限定"
         },
         "explanation": "原题29。圈出空格附近的“You don't need to”，结合句意、语法和上下文逻辑，可确定选 worry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -13227,12 +13241,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "forget",
         "clues": [
-          "so busy that they",
+          "Don't get so busy that they",
           "they may think you"
         ],
         "clueTypes": {
-          "so busy that they": "逻辑线索·因果",
-          "they may think you": "语境线索·邻近取证"
+          "they may think you": "语境线索·邻近取证",
+          "Don't get so busy that they": "逻辑线索·因果"
         },
         "explanation": "原题35。圈出空格附近的“they may think you”，结合句意、语法和上下文逻辑，可确定选 forget；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -13403,12 +13417,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "really",
         "clues": [
-          "believe that it would",
+          "didn't believe that it would",
           "help grow fruit"
         ],
         "clueTypes": {
-          "believe that it would": "语境线索·邻近取证",
-          "help grow fruit": "语境线索·邻近取证"
+          "help grow fruit": "语境线索·邻近取证",
+          "didn't believe that it would": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“believe that it would；help grow fruit”，结合句意、语法和上下文逻辑，可确定选 really；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -13682,14 +13696,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "left",
         "clues": [
-          "that when my dad went",
+          "wasn't long after that when my dad went",
           "You are right",
           "he would tell me"
         ],
         "clueTypes": {
-          "that when my dad went": "复现线索·同场复现",
           "You are right": "复现线索·反义词复现",
-          "he would tell me": "语境线索·邻近取证"
+          "he would tell me": "语境线索·邻近取证",
+          "wasn't long after that when my dad went": "复现线索·同场复现"
         },
         "explanation": "原题34。圈出空格附近的“Before he；he would tell me”，结合句意、语法和上下文逻辑，可确定选 left；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -14666,10 +14680,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "new",
         "clues": [
-          "but also"
+          "not only challenges (挑战) but also"
         ],
         "clueTypes": {
-          "but also": "逻辑线索·转折"
+          "not only challenges (挑战) but also": "逻辑线索·并列"
         },
         "explanation": "原题38。圈出空格附近的“but also”，结合句意、语法和上下文逻辑，可确定选 new；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -15590,12 +15604,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "anymore, but she still",
           "Shorten, a worker",
-          "love for working"
+          "love for working",
+          "doesn't need to"
         ],
         "clueTypes": {
           "anymore, but she still": "逻辑线索·转折",
           "Shorten, a worker": "复现线索·派生词复现",
-          "love for working": "复现线索·派生词复现"
+          "love for working": "复现线索·派生词复现",
+          "doesn't need to": "语境线索·否定限定"
         },
         "explanation": "原题55。圈出空格附近的“She doesn't need to；anymore, but she still”，结合句意、语法和上下文逻辑，可确定选 work；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -15679,12 +15695,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "so she has to",
           "noon, when the postman comes",
-          "Then, Jim runs"
+          "Then, Jim runs",
+          "cannot"
         ],
         "clueTypes": {
           "so she has to": "逻辑线索·因果",
           "noon, when the postman comes": "复现线索·同场复现",
-          "Then, Jim runs": "复现线索·同场复现"
+          "Then, Jim runs": "复现线索·同场复现",
+          "cannot": "语境线索·否定限定"
         },
         "explanation": "原题26。圈出空格附近的“Susan cannot；so she has to”，结合句意、语法和上下文逻辑，可确定选 walk；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -16116,13 +16134,13 @@ window.BUILTIN_LESSONS = [
         "answer": "know about",
         "clues": [
           "but they didn't want",
-          "want the guests to",
+          "didn't want the guests to",
           "their worry"
         ],
         "clueTypes": {
           "but they didn't want": "逻辑线索·转折",
-          "want the guests to": "语境线索·邻近取证",
-          "their worry": "语境线索·邻近取证"
+          "their worry": "语境线索·邻近取证",
+          "didn't want the guests to": "语境线索·邻近取证"
         },
         "explanation": "原题27。圈出空格附近的“want the guests to；their worry”，结合句意、语法和上下文逻辑，可确定选 know about；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -16350,13 +16368,13 @@ window.BUILTIN_LESSONS = [
         "answer": "box",
         "clues": [
           "a small box",
-          "you give me this",
+          "don't you give me this",
           "of insects"
         ],
         "clueTypes": {
           "a small box": "复现线索·原词复现",
-          "you give me this": "语境线索·邻近取证",
-          "of insects": "语境线索·邻近取证"
+          "of insects": "语境线索·邻近取证",
+          "don't you give me this": "语境线索·邻近取证"
         },
         "explanation": "原题34。圈出空格附近的“you give me this；of insects”，结合句意、语法和上下文逻辑，可确定选 box；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -16646,10 +16664,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "food",
         "clues": [
-          "the others eat their"
+          "won't let the others eat their"
         ],
         "clueTypes": {
-          "the others eat their": "语境线索·邻近取证"
+          "won't let the others eat their": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“the others eat their”，结合句意、语法和上下文逻辑，可确定选 food；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -16711,10 +16729,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "easy",
         "clues": [
-          "job to inject a"
+          "job to inject a",
+          "not a (an)"
         ],
         "clueTypes": {
-          "job to inject a": "语境线索·邻近取证"
+          "job to inject a": "语境线索·邻近取证",
+          "not a (an)": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“job to inject a”，结合句意、语法和上下文逻辑，可确定选 easy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -16890,12 +16910,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "standing",
         "clues": [
-          "to run and were",
+          "not able to run and were",
           "by the side of"
         ],
         "clueTypes": {
-          "to run and were": "语境线索·邻近取证",
-          "by the side of": "语境线索·邻近取证"
+          "by the side of": "语境线索·邻近取证",
+          "not able to run and were": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“to run and were；by the side of”，结合句意、语法和上下文逻辑，可确定选 standing；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -17076,12 +17096,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "walk there but got lost",
           "had no trouble",
-          "for me,\" said the"
+          "for me,\" said the",
+          "not a"
         ],
         "clueTypes": {
           "walk there but got lost": "复现线索·同场复现",
           "had no trouble": "复现线索·近义词复现",
-          "for me,\" said the": "语境线索·邻近取证"
+          "for me,\" said the": "语境线索·邻近取证",
+          "not a": "语境线索·否定限定"
         },
         "explanation": "原题25。圈出空格附近的“It is not a；for me,\" said the”，结合句意、语法和上下文逻辑，可确定选 problem；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -17548,13 +17570,13 @@ window.BUILTIN_LESSONS = [
         "answer": "friends",
         "clues": [
           "tried but the same",
-          "know your friend",
+          "don't really know your friend",
           "to his friends"
         ],
         "clueTypes": {
           "tried but the same": "逻辑线索·转折",
-          "know your friend": "复现线索·派生词复现",
-          "to his friends": "复现线索·原词复现"
+          "to his friends": "复现线索·原词复现",
+          "don't really know your friend": "复现线索·派生词复现"
         },
         "explanation": "原题20。圈出空格附近的“Then another of his；tried but the same”，结合句意、语法和上下文逻辑，可确定选 friends；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -17943,11 +17965,11 @@ window.BUILTIN_LESSONS = [
         "answer": "heavy",
         "clues": [
           "hard work",
-          "get water with two"
+          "didn't need to get water with two"
         ],
         "clueTypes": {
           "hard work": "情感线索·情感一致",
-          "get water with two": "语境线索·邻近取证"
+          "didn't need to get water with two": "语境线索·邻近取证"
         },
         "explanation": "原题34。圈出空格附近的“get water with two”，结合句意、语法和上下文逻辑，可确定选 heavy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -19536,11 +19558,11 @@ window.BUILTIN_LESSONS = [
         "answer": "long",
         "clues": [
           "time; they are cheap",
-          "space; they live a"
+          "don't need much space; they live a"
         ],
         "clueTypes": {
           "time; they are cheap": "语境线索·邻近取证",
-          "space; they live a": "语境线索·邻近取证"
+          "don't need much space; they live a": "语境线索·邻近取证"
         },
         "explanation": "原题16。圈出空格附近的“space; they live a；time; they are cheap”，结合句意、语法和上下文逻辑，可确定选 long；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -20152,12 +20174,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "standing",
         "clues": [
-          "to run and were",
+          "not able to run and were",
           "by the side of"
         ],
         "clueTypes": {
-          "to run and were": "语境线索·邻近取证",
-          "by the side of": "语境线索·邻近取证"
+          "by the side of": "语境线索·邻近取证",
+          "not able to run and were": "语境线索·邻近取证"
         },
         "explanation": "原题22。圈出空格附近的“to run and were；by the side of”，结合句意、语法和上下文逻辑，可确定选 standing；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -20294,14 +20316,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "strange",
         "clues": [
-          "how the stranger",
+          "didn't understand how the stranger",
           "He didn't understand how",
           "Smith felt very"
         ],
         "clueTypes": {
-          "how the stranger": "复现线索·派生词复现",
           "He didn't understand how": "复现线索·同场复现",
-          "Smith felt very": "语境线索·邻近取证"
+          "Smith felt very": "语境线索·邻近取证",
+          "didn't understand how the stranger": "复现线索·派生词复现"
         },
         "explanation": "原题28。圈出空格附近的“Smith felt very”，结合句意、语法和上下文逻辑，可确定选 strange；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -20342,12 +20364,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "that it was really difficult",
           "on foot but were losing",
-          "had no trouble"
+          "had no trouble",
+          "not a"
         ],
         "clueTypes": {
           "that it was really difficult": "复现线索·同场复现",
           "on foot but were losing": "情感线索·情感一致",
-          "had no trouble": "复现线索·近义词复现"
+          "had no trouble": "复现线索·近义词复现",
+          "not a": "语境线索·否定限定"
         },
         "explanation": "原题30。圈出空格附近的“It is not a；for me,\" said the”，结合句意、语法和上下文逻辑，可确定选 problem；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -21169,13 +21193,13 @@ window.BUILTIN_LESSONS = [
         "answer": "relax",
         "clues": [
           "Second, it helps people",
-          "a bright wall, a colorful",
+          "never saw before a bright wall, a colorful",
           "go out, why not try"
         ],
         "clueTypes": {
           "Second, it helps people": "情感线索·情感一致",
-          "a bright wall, a colorful": "情感线索·情感一致",
-          "go out, why not try": "情感线索·情感一致"
+          "go out, why not try": "情感线索·情感一致",
+          "never saw before a bright wall, a colorful": "情感线索·情感一致"
         },
         "explanation": "原题27。圈出空格附近的“Second, it helps people”，结合句意、语法和上下文逻辑，可确定选 relax；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -21683,12 +21707,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "own voice, he became sad",
           "Why are you so upset",
-          "so nice"
+          "not so nice"
         ],
         "clueTypes": {
           "own voice, he became sad": "复现线索·同场复现",
           "Why are you so upset": "复现线索·同场复现",
-          "so nice": "情感线索·情感一致"
+          "not so nice": "情感线索·情感一致"
         },
         "explanation": "原题18。圈出空格附近的“He began to”，结合句意、语法和上下文逻辑，可确定选 cry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -21954,11 +21978,11 @@ window.BUILTIN_LESSONS = [
         "answer": "country",
         "clues": [
           "from my country",
-          "as those in my"
+          "not the same as those in my"
         ],
         "clueTypes": {
           "from my country": "复现线索·原词复现",
-          "as those in my": "语境线索·邻近取证"
+          "not the same as those in my": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“as those in my”，结合句意、语法和上下文逻辑，可确定选 country；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -22388,14 +22412,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "the Great Wall",
         "clues": [
-          "reach the Great",
+          "not reach the Great",
           "horses to walk",
           "Then, we went to"
         ],
         "clueTypes": {
-          "reach the Great": "复现线索·原词复现",
           "horses to walk": "复现线索·派生词复现",
-          "Then, we went to": "逻辑线索·时间"
+          "Then, we went to": "逻辑线索·时间",
+          "not reach the Great": "复现线索·原词复现"
         },
         "explanation": "原题33。圈出空格附近的“Then, we went to”，结合句意、语法和上下文逻辑，可确定选 the Great Wall；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -23015,12 +23039,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "guitar",
         "clues": [
-          "play the guitar",
+          "couldn't play the guitar",
           "better at playing the"
         ],
         "clueTypes": {
-          "play the guitar": "复现线索·原词复现",
-          "better at playing the": "语境线索·邻近取证"
+          "better at playing the": "语境线索·邻近取证",
+          "couldn't play the guitar": "复现线索·原词复现"
         },
         "explanation": "原题24。圈出空格附近的“better at playing the”，结合句意、语法和上下文逻辑，可确定选 guitar；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -23232,12 +23256,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "a new friend",
           "Dawson was kind and gave",
-          "we keep trying to smile"
+          "we keep trying to smile",
+          "not"
         ],
         "clueTypes": {
           "a new friend": "复现线索·派生词复现",
           "Dawson was kind and gave": "复现线索·同场复现",
-          "we keep trying to smile": "复现线索·同场复现"
+          "we keep trying to smile": "复现线索·同场复现",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题25。圈出空格附近的“Dawson is not；in town”，结合句意、语法和上下文逻辑，可确定选 friendly；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -23281,11 +23307,13 @@ window.BUILTIN_LESSONS = [
         "answer": "looked like",
         "clues": [
           "But she told herself",
-          "she would like"
+          "she would like",
+          "not as cold as he"
         ],
         "clueTypes": {
           "But she told herself": "逻辑线索·转折",
-          "she would like": "复现线索·原词复现"
+          "she would like": "复现线索·原词复现",
+          "not as cold as he": "语境线索·否定限定"
         },
         "explanation": "原题27。圈出空格附近的“as cold as he；and tried smiling at”，结合句意、语法和上下文逻辑，可确定选 looked like；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -24422,12 +24450,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "however, you'll find a",
           "Maybe you fear",
-          "finding rice, noodles, or"
+          "finding rice, noodles, or",
+          "won't have any"
         ],
         "clueTypes": {
           "however, you'll find a": "逻辑线索·转折",
           "Maybe you fear": "情感线索·情感一致",
-          "finding rice, noodles, or": "语境线索·邻近取证"
+          "finding rice, noodles, or": "语境线索·邻近取证",
+          "won't have any": "语境线索·否定限定"
         },
         "explanation": "原题35。圈出空格附近的“you won't have any；finding rice, noodles, or”，结合句意、语法和上下文逻辑，可确定选 problems；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -25840,10 +25870,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "great",
         "clues": [
-          "as mine, but it's"
+          "not the same as mine, but it's"
         ],
         "clueTypes": {
-          "as mine, but it's": "逻辑线索·转折"
+          "not the same as mine, but it's": "逻辑线索·转折"
         },
         "explanation": "原题15。圈出空格附近的“as mine, but it's”，结合句意、语法和上下文逻辑，可确定选 great；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -26298,12 +26328,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "or",
         "clues": [
-          "find his favorite T-shirt",
+          "couldn't find his favorite T-shirt",
           "his favorite toy"
         ],
         "clueTypes": {
-          "find his favorite T-shirt": "逻辑线索·并列",
-          "his favorite toy": "语境线索·邻近取证"
+          "his favorite toy": "语境线索·邻近取证",
+          "couldn't find his favorite T-shirt": "逻辑线索·并列"
         },
         "explanation": "原题19。圈出空格附近的“find his favorite T-shirt；his favorite toy”，结合句意、语法和上下文逻辑，可确定选 or；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -26841,10 +26871,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "welcome",
         "clues": [
-          "holding hands, hugging or"
+          "holding hands, hugging or",
+          "not"
         ],
         "clueTypes": {
-          "holding hands, hugging or": "语境线索·邻近取证"
+          "holding hands, hugging or": "语境线索·邻近取证",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“country, India does not；holding hands, hugging or”，结合句意、语法和上下文逻辑，可确定选 welcome；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -27278,14 +27310,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "return",
         "clues": [
-          "have his return",
+          "not have his return",
           "there for him to",
           "in the evening"
         ],
         "clueTypes": {
-          "have his return": "复现线索·原词复现",
           "there for him to": "语境线索·邻近取证",
-          "in the evening": "语境线索·邻近取证"
+          "in the evening": "语境线索·邻近取证",
+          "not have his return": "复现线索·原词复现"
         },
         "explanation": "原题8。圈出空格附近的“there for him to；in the evening”，结合句意、语法和上下文逻辑，可确定选 return；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -29243,12 +29275,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "must",
         "clues": [
-          "drinking water, so we",
+          "not have safe drinking water, so we",
           "protect this important resource"
         ],
         "clueTypes": {
-          "drinking water, so we": "逻辑线索·因果",
-          "protect this important resource": "语境线索·邻近取证"
+          "protect this important resource": "语境线索·邻近取证",
+          "not have safe drinking water, so we": "逻辑线索·因果"
         },
         "explanation": "原题19。圈出空格附近的“drinking water, so we；protect this important resource”，结合句意、语法和上下文逻辑，可确定选 must；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -31449,12 +31481,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "passed",
         "clues": [
-          "how this knowledge was",
+          "don't fully understand how this knowledge was",
           "from one island to"
         ],
         "clueTypes": {
-          "how this knowledge was": "语境线索·邻近取证",
-          "from one island to": "语境线索·邻近取证"
+          "from one island to": "语境线索·邻近取证",
+          "don't fully understand how this knowledge was": "语境线索·邻近取证"
         },
         "explanation": "原题35。圈出空格附近的“how this knowledge was；from one island to”，结合句意、语法和上下文逻辑，可确定选 passed；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -35228,10 +35260,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "throw",
         "clues": [
-          "litter everywhere"
+          "litter everywhere",
+          "Don't"
         ],
         "clueTypes": {
-          "litter everywhere": "语境线索·邻近取证"
+          "litter everywhere": "语境线索·邻近取证",
+          "Don't": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“litter everywhere”，结合句意、语法和上下文逻辑，可确定选 throw；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -35349,14 +35383,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "problems",
         "clues": [
-          "big the problems",
+          "no matter (不管) how big the problems",
           "you won't want to miss",
           "Ne Zha faces new"
         ],
         "clueTypes": {
-          "big the problems": "复现线索·原词复现",
           "you won't want to miss": "情感线索·情感一致",
-          "Ne Zha faces new": "语境线索·邻近取证"
+          "Ne Zha faces new": "语境线索·邻近取证",
+          "no matter (不管) how big the problems": "逻辑线索·让步"
         },
         "explanation": "原题27。圈出空格附近的“Ne Zha faces new”，结合句意、语法和上下文逻辑，可确定选 problems；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -35537,14 +35571,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "second",
         "clues": [
-          "want to miss the",
+          "won't want to miss the",
           "If you loved the",
           "loved the first"
         ],
         "clueTypes": {
-          "want to miss the": "熟词生义",
           "If you loved the": "逻辑线索·条件",
-          "loved the first": "逻辑线索·时间"
+          "loved the first": "逻辑线索·时间",
+          "won't want to miss the": "熟词生义"
         },
         "explanation": "原题35。圈出空格附近的“want to miss the”，结合句意、语法和上下文逻辑，可确定选 second；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -36565,12 +36599,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "but their behavior became better",
           "never forget",
-          "students who did not understand"
+          "students who did not understand",
+          "Not only did their grades"
         ],
         "clueTypes": {
           "but their behavior became better": "逻辑线索·转折",
           "never forget": "情感线索·情感一致",
-          "students who did not understand": "情感线索·情感一致"
+          "students who did not understand": "情感线索·情感一致",
+          "Not only did their grades": "逻辑线索·并列"
         },
         "explanation": "原题20。圈出空格附近的“only did their grades；but their behavior became”，结合句意、语法和上下文逻辑，可确定选 improve；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -39094,11 +39130,13 @@ window.BUILTIN_LESSONS = [
         "answer": "understand",
         "clues": [
           "The day became",
-          "if he was a"
+          "if he was a",
+          "unable to"
         ],
         "clueTypes": {
           "The day became": "复现线索·同场复现",
-          "if he was a": "逻辑线索·条件"
+          "if he was a": "逻辑线索·条件",
+          "unable to": "语境线索·否定限定"
         },
         "explanation": "原题17。圈出空格附近的“he was unable to；them, as if he”，结合句意、语法和上下文逻辑，可确定选 understand；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -41094,10 +41132,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "after all",
         "clues": [
-          "really own anything here"
+          "can't really own anything here"
         ],
         "clueTypes": {
-          "really own anything here": "语境线索·邻近取证"
+          "can't really own anything here": "语境线索·邻近取证"
         },
         "explanation": "原题45。圈出空格附近的“really own anything here”，结合句意、语法和上下文逻辑，可确定选 after all；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -41699,12 +41737,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "Even if it doesn't",
           "if it doesn't come",
-          "come true in"
+          "doesn't come true in",
+          "won't be"
         ],
         "clueTypes": {
           "Even if it doesn't": "逻辑线索·让步",
           "if it doesn't come": "逻辑线索·条件",
-          "come true in": "逻辑线索·时间"
+          "doesn't come true in": "逻辑线索·时间",
+          "won't be": "语境线索·否定限定"
         },
         "explanation": "原题35。圈出空格附近的“end, I won't be”，结合句意、语法和上下文逻辑，可确定选 sorry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -42916,11 +42956,13 @@ window.BUILTIN_LESSONS = [
         "answer": "sad",
         "clues": [
           "Even if it doesn't",
-          "if it doesn't come"
+          "if it doesn't come",
+          "won't be"
         ],
         "clueTypes": {
           "Even if it doesn't": "逻辑线索·让步",
-          "if it doesn't come": "逻辑线索·条件"
+          "if it doesn't come": "逻辑线索·条件",
+          "won't be": "语境线索·否定限定"
         },
         "explanation": "原题35。圈出空格附近的“end, I won't be”，结合句意、语法和上下文逻辑，可确定选 sad；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -43188,12 +43230,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "though you didn't reach",
           "but I got",
-          "reach the top, you"
+          "didn't reach the top, you"
         ],
         "clueTypes": {
           "though you didn't reach": "逻辑线索·让步",
           "but I got": "复现线索·原词复现",
-          "reach the top, you": "语境线索·邻近取证"
+          "didn't reach the top, you": "语境线索·邻近取证"
         },
         "explanation": "原题34。圈出空格附近的“reach the top, you；a lot along the”，结合句意、语法和上下文逻辑，可确定选 got；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -43213,12 +43255,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "and not every dream",
           "goal isn't the most important",
-          "every goal will be achieved"
+          "not every goal will be achieved",
+          "not every effort ends in"
         ],
         "clueTypes": {
           "and not every dream": "情感线索·情感一致",
           "goal isn't the most important": "情感线索·情感一致",
-          "every goal will be achieved": "复现线索·同场复现"
+          "not every goal will be achieved": "复现线索·同场复现",
+          "not every effort ends in": "语境线索·否定限定"
         },
         "explanation": "原题35。圈出空格附近的“every effort ends in；and not every dream”，结合句意、语法和上下文逻辑，可确定选 success；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -43332,14 +43376,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "find",
         "clues": [
-          "can we find",
+          "No way can we find",
           "paper and more time looking",
           "colors have you found"
         ],
         "clueTypes": {
-          "can we find": "复现线索·原词复现",
           "paper and more time looking": "复现线索·同场复现",
-          "colors have you found": "复现线索·同场复现"
+          "colors have you found": "复现线索·同场复现",
+          "No way can we find": "复现线索·原词复现"
         },
         "explanation": "原题27。圈出空格附近的“colors were easy to”，结合句意、语法和上下文逻辑，可确定选 find；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -44200,12 +44244,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "stop",
         "clues": [
-          "sounds, but that doesn't",
+          "can't hear any sounds, but that doesn't",
           "her from following her"
         ],
         "clueTypes": {
-          "sounds, but that doesn't": "逻辑线索·转折",
-          "her from following her": "语境线索·邻近取证"
+          "her from following her": "语境线索·邻近取证",
+          "can't hear any sounds, but that doesn't": "逻辑线索·转折"
         },
         "explanation": "原题31。圈出空格附近的“sounds, but that doesn't；her from following her”，结合句意、语法和上下文逻辑，可确定选 stop；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -44693,12 +44737,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "for grown children",
           "they live by themselves",
-          "often live with their"
+          "don't often live with their"
         ],
         "clueTypes": {
           "for grown children": "复现线索·原词复现",
           "they live by themselves": "同位解释",
-          "often live with their": "语境线索·邻近取证"
+          "don't often live with their": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“often live with their；they live by themselves”，结合句意、语法和上下文逻辑，可确定选 children；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -46593,13 +46637,13 @@ window.BUILTIN_LESSONS = [
         "answer": "different",
         "clues": [
           "But what do you",
-          "are the same",
+          "No two people are the same",
           "your best friend have"
         ],
         "clueTypes": {
           "But what do you": "逻辑线索·转折",
-          "are the same": "复现线索·反义词复现",
-          "your best friend have": "语境线索·邻近取证"
+          "your best friend have": "语境线索·邻近取证",
+          "No two people are the same": "复现线索·反义词复现"
         },
         "explanation": "原题16。圈出空格附近的“your best friend have”，结合句意、语法和上下文逻辑，可确定选 different；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -46761,10 +46805,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "talk to",
         "clues": [
-          "so angry that I"
+          "so angry that I",
+          "didn't"
         ],
         "clueTypes": {
-          "so angry that I": "逻辑线索·因果"
+          "so angry that I": "逻辑线索·因果",
+          "didn't": "语境线索·否定限定"
         },
         "explanation": "原题23。圈出空格附近的“angry that I didn't；her for days”，结合句意、语法和上下文逻辑，可确定选 talk to；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -46945,14 +46991,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "friends",
         "clues": [
-          "girl has so many",
+          "no other girl has so many",
           "blue on Friendship",
           "their good friend"
         ],
         "clueTypes": {
-          "girl has so many": "逻辑线索·因果",
           "blue on Friendship": "复现线索·派生词复现",
-          "their good friend": "复现线索·派生词复现"
+          "their good friend": "复现线索·派生词复现",
+          "no other girl has so many": "逻辑线索·因果"
         },
         "explanation": "原题23。圈出空格附近的“girl has so many；at school”，结合句意、语法和上下文逻辑，可确定选 friends；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -48129,11 +48175,11 @@ window.BUILTIN_LESSONS = [
         "answer": "mouth-watering",
         "clues": [
           "dishes that came up",
-          "to try all the"
+          "couldn't wait to try all the"
         ],
         "clueTypes": {
           "dishes that came up": "固定搭配",
-          "to try all the": "固定搭配"
+          "couldn't wait to try all the": "固定搭配"
         },
         "explanation": "原题18。圈出空格附近的“to try all the；dishes that came up”，结合句意、语法和上下文逻辑，可确定选 mouth-watering；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -48726,13 +48772,13 @@ window.BUILTIN_LESSONS = [
         "answer": "After",
         "clues": [
           "trying hard, she found that her",
-          "so good",
+          "not so good",
           "trying hard"
         ],
         "clueTypes": {
           "trying hard, she found that her": "逻辑线索·关系词",
-          "so good": "逻辑线索·因果",
-          "trying hard": "语境线索·搭配骨架"
+          "trying hard": "语境线索·搭配骨架",
+          "not so good": "逻辑线索·因果"
         },
         "explanation": "原题18。圈出空格附近的“trying hard, she found”，结合句意、语法和上下文逻辑，可确定选 After；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -49327,11 +49373,13 @@ window.BUILTIN_LESSONS = [
         "answer": "easy",
         "clues": [
           "one but I still",
-          "do more difficult"
+          "do more difficult",
+          "not a(an)"
         ],
         "clueTypes": {
           "one but I still": "逻辑线索·转折",
-          "do more difficult": "复现线索·反义词复现"
+          "do more difficult": "复现线索·反义词复现",
+          "not a(an)": "语境线索·否定限定"
         },
         "explanation": "原题18。圈出空格附近的“one but I still”，结合句意、语法和上下文逻辑，可确定选 easy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -50968,12 +51016,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "decided",
         "clues": [
-          "a second thought, she",
+          "Without a second thought, she",
           "to help"
         ],
         "clueTypes": {
-          "a second thought, she": "语境线索·邻近取证",
-          "to help": "语境线索·邻近取证"
+          "to help": "语境线索·邻近取证",
+          "Without a second thought, she": "语境线索·邻近取证"
         },
         "explanation": "原题34。圈出空格附近的“a second thought, she；to help”，结合句意、语法和上下文逻辑，可确定选 decided；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -51488,11 +51536,11 @@ window.BUILTIN_LESSONS = [
         "answer": "large",
         "clues": [
           "so money is not",
-          "have to be very"
+          "doesn't have to be very"
         ],
         "clueTypes": {
           "so money is not": "逻辑线索·因果",
-          "have to be very": "语境线索·邻近取证"
+          "doesn't have to be very": "语境线索·邻近取证"
         },
         "explanation": "原题31。圈出空格附近的“have to be very；so money is not”，结合句意、语法和上下文逻辑，可确定选 large；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -53773,14 +53821,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "schools",
         "clues": [
-          "children to school",
+          "can't send their children to school",
           "Thanks to schools",
           "in the neighborhood"
         ],
         "clueTypes": {
-          "children to school": "复现线索·派生词复现",
           "Thanks to schools": "复现线索·原词复现",
-          "in the neighborhood": "语境线索·邻近取证"
+          "in the neighborhood": "语境线索·邻近取证",
+          "can't send their children to school": "复现线索·派生词复现"
         },
         "explanation": "原题32。圈出空格附近的“There are only two；in the neighborhood”，结合句意、语法和上下文逻辑，可确定选 schools；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -53871,12 +53919,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "so",
         "clues": [
-          "their children enough food",
+          "can't give their children enough food",
           "they usually don't pay"
         ],
         "clueTypes": {
-          "their children enough food": "逻辑线索·因果",
-          "they usually don't pay": "语境线索·邻近取证"
+          "they usually don't pay": "语境线索·邻近取证",
+          "can't give their children enough food": "逻辑线索·因果"
         },
         "explanation": "原题36。圈出空格附近的“their children enough food；they usually don't pay”，结合句意、语法和上下文逻辑，可确定选 so；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -53940,12 +53988,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "sure",
         "clues": [
-          "food, but we are",
+          "not have enough food, but we are",
           "that my sister has"
         ],
         "clueTypes": {
-          "food, but we are": "逻辑线索·转折",
-          "that my sister has": "语境线索·邻近取证"
+          "that my sister has": "语境线索·邻近取证",
+          "not have enough food, but we are": "逻辑线索·转折"
         },
         "explanation": "原题39。圈出空格附近的“food, but we are；that my sister has”，结合句意、语法和上下文逻辑，可确定选 sure；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -54791,14 +54839,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "worries",
         "clues": [
-          "do much work",
+          "can't do much work",
           "about me,\" the mother",
           "about me"
         ],
         "clueTypes": {
-          "do much work": "复现线索·派生词复现",
           "about me,\" the mother": "语境线索·邻近取证",
-          "about me": "语境线索·搭配骨架"
+          "about me": "语境线索·搭配骨架",
+          "can't do much work": "复现线索·派生词复现"
         },
         "explanation": "原题27。圈出空格附近的“about me,\" the mother”，结合句意、语法和上下文逻辑，可确定选 worries；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -55048,12 +55096,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "lucky",
         "clues": [
-          "because we often help",
+          "not only because we often help",
           "told her sister how"
         ],
         "clueTypes": {
-          "because we often help": "逻辑线索·因果",
-          "told her sister how": "语境线索·邻近取证"
+          "told her sister how": "语境线索·邻近取证",
+          "not only because we often help": "逻辑线索·并列"
         },
         "explanation": "原题35。圈出空格附近的“told her sister how；she is to have”，结合句意、语法和上下文逻辑，可确定选 lucky；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -55962,12 +56010,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "because there aren't many",
           "or basketball because there",
-          "often play sports like"
+          "don't often play sports like"
         ],
         "clueTypes": {
           "because there aren't many": "逻辑线索·因果",
           "or basketball because there": "语境线索·邻近取证",
-          "often play sports like": "语境线索·邻近取证"
+          "don't often play sports like": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“often play sports like；or basketball because there”，结合句意、语法和上下文逻辑，可确定选 football；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -56549,12 +56597,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "If you don't milk",
           "cow and start",
-          "every day, it will"
+          "don't milk it every day, it will"
         ],
         "clueTypes": {
           "If you don't milk": "逻辑线索·条件",
           "cow and start": "复现线索·反义词复现",
-          "every day, it will": "语境线索·邻近取证"
+          "don't milk it every day, it will": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“every day, it will；giving milk”，结合句意、语法和上下文逻辑，可确定选 stop；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -57393,11 +57441,11 @@ window.BUILTIN_LESSONS = [
         "answer": "won",
         "clues": [
           "But last November, after",
-          "win but they are champions"
+          "didn't win but they are champions"
         ],
         "clueTypes": {
           "But last November, after": "逻辑线索·转折",
-          "win but they are champions": "复现线索·同场复现"
+          "didn't win but they are champions": "复现线索·同场复现"
         },
         "explanation": "原题3。圈出空格附近的“school race, the boy；hearts of thousands of”，结合句意、语法和上下文逻辑，可确定选 won；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -60076,11 +60124,11 @@ window.BUILTIN_LESSONS = [
         "answer": "angry",
         "clues": [
           "David got",
-          "his son's feeling"
+          "didn't know his son's feeling"
         ],
         "clueTypes": {
           "David got": "语境线索·邻近取证",
-          "his son's feeling": "复现线索·上下义词复现"
+          "didn't know his son's feeling": "复现线索·上下义词复现"
         },
         "explanation": "原题36。圈出空格附近的“David got；and asked\n\"No, Dad”，结合句意、语法和上下文逻辑，可确定选 angry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -60124,11 +60172,11 @@ window.BUILTIN_LESSONS = [
         "answer": "surprised",
         "clues": [
           "David was",
-          "his son's feeling"
+          "didn't know his son's feeling"
         ],
         "clueTypes": {
           "David was": "语境线索·邻近取证",
-          "his son's feeling": "复现线索·上下义词复现"
+          "didn't know his son's feeling": "复现线索·上下义词复现"
         },
         "explanation": "原题38。圈出空格附近的“David was”，结合句意、语法和上下文逻辑，可确定选 surprised；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -60376,14 +60424,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "change",
         "clues": [
-          "the weather changes",
+          "no matter (无论) how the weather changes",
           "the park with their friends",
           "they are excited and happy"
         ],
         "clueTypes": {
-          "the weather changes": "复现线索·派生词复现",
           "the park with their friends": "情感线索·情感一致",
-          "they are excited and happy": "情感线索·情感一致"
+          "they are excited and happy": "情感线索·情感一致",
+          "no matter (无论) how the weather changes": "逻辑线索·让步"
         },
         "explanation": "原题36。圈出空格附近的“it is raining, things”，结合句意、语法和上下文逻辑，可确定选 change；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -60967,10 +61015,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "large",
         "clues": [
-          "have to be very"
+          "doesn't have to be very"
         ],
         "clueTypes": {
-          "have to be very": "语境线索·邻近取证"
+          "doesn't have to be very": "语境线索·邻近取证"
         },
         "explanation": "原题31。圈出空格附近的“have to be very”，结合句意、语法和上下文逻辑，可确定选 large；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -61211,12 +61259,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "because they can't write",
           "At home",
-          "need to do their"
+          "don't need to do their"
         ],
         "clueTypes": {
           "because they can't write": "逻辑线索·因果",
           "At home": "复现线索·派生词复现",
-          "need to do their": "语境线索·邻近取证"
+          "don't need to do their": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“need to do their；because they can't write”，结合句意、语法和上下文逻辑，可确定选 homework；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -63930,13 +63978,13 @@ window.BUILTIN_LESSONS = [
         "answer": "pears",
         "clues": [
           "see a pear",
-          "and said that many",
+          "didn't agree and said that many",
           "were on the tree"
         ],
         "clueTypes": {
           "see a pear": "复现线索·派生词复现",
-          "and said that many": "语境线索·邻近取证",
-          "were on the tree": "语境线索·邻近取证"
+          "were on the tree": "语境线索·邻近取证",
+          "didn't agree and said that many": "语境线索·邻近取证"
         },
         "explanation": "原题37。圈出空格附近的“and said that many；were on the tree”，结合句意、语法和上下文逻辑，可确定选 pears；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -63977,10 +64025,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "quickly",
         "clues": [
-          "things too"
+          "not to judge (评判) things too"
         ],
         "clueTypes": {
-          "things too": "语境线索·邻近取证"
+          "not to judge (评判) things too": "语境线索·邻近取证"
         },
         "explanation": "原题39。圈出空格附近的“things too”，结合句意、语法和上下文逻辑，可确定选 quickly；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -64352,12 +64400,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "things we need",
           "but I must do",
-          "to go to school"
+          "to go to school",
+          "don't"
         ],
         "clueTypes": {
           "things we need": "复现线索·原词复现",
           "but I must do": "逻辑线索·转折",
-          "to go to school": "语境线索·邻近取证"
+          "to go to school": "语境线索·邻近取证",
+          "don't": "语境线索·否定限定"
         },
         "explanation": "原题17。圈出空格附近的“I don't；to go to school”，结合句意、语法和上下文逻辑，可确定选 need；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -64969,12 +65019,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "die",
         "clues": [
-          "I will die",
+          "Don't you know I will die",
           "He thinks he will"
         ],
         "clueTypes": {
-          "I will die": "复现线索·原词复现",
-          "He thinks he will": "语境线索·邻近取证"
+          "He thinks he will": "语境线索·邻近取证",
+          "Don't you know I will die": "复现线索·原词复现"
         },
         "explanation": "原题18。圈出空格附近的“He thinks he will”，结合句意、语法和上下文逻辑，可确定选 die；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -65387,11 +65437,11 @@ window.BUILTIN_LESSONS = [
         "answer": "morning",
         "clues": [
           "If our parents ask",
-          "on time in the"
+          "can't get up on time in the"
         ],
         "clueTypes": {
           "If our parents ask": "逻辑线索·条件",
-          "on time in the": "语境线索·邻近取证"
+          "can't get up on time in the": "语境线索·邻近取证"
         },
         "explanation": "原题23。圈出空格附近的“on time in the”，结合句意、语法和上下文逻辑，可确定选 morning；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -65410,11 +65460,13 @@ window.BUILTIN_LESSONS = [
         "answer": "happy",
         "clues": [
           "not be happy",
-          "Then our teachers"
+          "Then our teachers",
+          "can't be"
         ],
         "clueTypes": {
           "not be happy": "复现线索·原词复现",
-          "Then our teachers": "逻辑线索·时间"
+          "Then our teachers": "逻辑线索·时间",
+          "can't be": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“our teachers can't be”，结合句意、语法和上下文逻辑，可确定选 happy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -66315,12 +66367,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "can make them feel nervous",
           "As a result, they lose",
-          "Growing up alone"
+          "Growing up alone",
+          "don't be"
         ],
         "clueTypes": {
           "can make them feel nervous": "复现线索·同场复现",
           "As a result, they lose": "情感线索·情感一致",
-          "Growing up alone": "情感线索·情感一致"
+          "Growing up alone": "情感线索·情感一致",
+          "don't be": "语境线索·否定限定"
         },
         "explanation": "原题25。圈出空格附近的“Anyway, don't be；of shyness一you are”，结合句意、语法和上下文逻辑，可确定选 afraid；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -66871,10 +66925,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "quickly",
         "clues": [
-          "things too"
+          "not lo judge（评判）things too"
         ],
         "clueTypes": {
-          "things too": "语境线索·邻近取证"
+          "not lo judge（评判）things too": "语境线索·邻近取证"
         },
         "explanation": "原题24。圈出空格附近的“things too”，结合句意、语法和上下文逻辑，可确定选 quickly；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -68004,14 +68058,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "friends",
         "clues": [
-          "any local friends",
+          "don't have any local friends",
           "He says I can learn",
           "Although I enjoy"
         ],
         "clueTypes": {
-          "any local friends": "复现线索·原词复现",
           "He says I can learn": "情感线索·情感一致",
-          "Although I enjoy": "情感线索·情感一致"
+          "Although I enjoy": "情感线索·情感一致",
+          "don't have any local friends": "复现线索·原词复现"
         },
         "explanation": "原题21。圈出空格附近的“and make some Chinese；He says I can”，结合句意、语法和上下文逻辑，可确定选 friends；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -69260,12 +69314,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "so cold that people",
           "Then she knows",
-          "clothes outside the house"
+          "clothes outside the house",
+          "can't hang their"
         ],
         "clueTypes": {
           "so cold that people": "逻辑线索·因果",
           "Then she knows": "逻辑线索·时间",
-          "clothes outside the house": "语境线索·邻近取证"
+          "clothes outside the house": "语境线索·邻近取证",
+          "can't hang their": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“people can't hang their；clothes outside the house”，结合句意、语法和上下文逻辑，可确定选 wet；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -69371,12 +69427,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "so I really want",
           "to my blog",
-          "are from there, so"
+          "are from there, so",
+          "not many"
         ],
         "clueTypes": {
           "so I really want": "逻辑线索·因果",
           "to my blog": "复现线索·派生词复现",
-          "are from there, so": "语境线索·邻近取证"
+          "are from there, so": "语境线索·邻近取证",
+          "not many": "语境线索·否定限定"
         },
         "explanation": "原题11。圈出空格附近的“I know not many；are from there, so”，结合句意、语法和上下文逻辑，可确定选 bloggers；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -71027,13 +71085,13 @@ window.BUILTIN_LESSONS = [
         "answer": "important",
         "clues": [
           "your ideas is so",
-          "turned me into a confident",
+          "not only turned me into a confident",
           "made me realize that warm"
         ],
         "clueTypes": {
           "your ideas is so": "逻辑线索·因果",
-          "turned me into a confident": "情感线索·情感一致",
-          "made me realize that warm": "情感线索·情感一致"
+          "made me realize that warm": "情感线索·情感一致",
+          "not only turned me into a confident": "逻辑线索·并列"
         },
         "explanation": "原题19。圈出空格附近的“your ideas is so；in society”，结合句意、语法和上下文逻辑，可确定选 important；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -71051,10 +71109,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "bravely",
         "clues": [
-          "turned me into a confident"
+          "not only turned me into a confident"
         ],
         "clueTypes": {
-          "turned me into a confident": "复现线索·同场复现"
+          "not only turned me into a confident": "逻辑线索·并列"
         },
         "explanation": "原题20。圈出空格附近的“myself by showing opinions”，结合句意、语法和上下文逻辑，可确定选 bravely；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -72638,12 +72696,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "they like talking",
           "if you don't have",
-          "to play with or"
+          "don't have someone to play with or"
         ],
         "clueTypes": {
           "they like talking": "复现线索·派生词复现",
           "if you don't have": "逻辑线索·条件",
-          "to play with or": "语境线索·邻近取证"
+          "don't have someone to play with or": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“to play with or”，结合句意、语法和上下文逻辑，可确定选 talk；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -73520,12 +73578,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "they like talking",
           "if you don't have",
-          "to play with or"
+          "don't have someone to play with or"
         ],
         "clueTypes": {
           "they like talking": "复现线索·派生词复现",
           "if you don't have": "逻辑线索·条件",
-          "to play with or": "语境线索·邻近取证"
+          "don't have someone to play with or": "语境线索·邻近取证"
         },
         "explanation": "原题22。圈出空格附近的“to play with or”，结合句意、语法和上下文逻辑，可确定选 talk；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -75147,12 +75205,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "we can live",
           "If we go on",
-          "on the Earth any"
+          "on the Earth any",
+          "not"
         ],
         "clueTypes": {
           "we can live": "复现线索·原词复现",
           "If we go on": "逻辑线索·条件",
-          "on the Earth any": "语境线索·邻近取证"
+          "on the Earth any": "语境线索·邻近取证",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题18。圈出空格附近的“this, we may not；on the Earth any”，结合句意、语法和上下文逻辑，可确定选 live；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -76214,12 +76274,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "school",
         "clues": [
-          "class but also after",
+          "not only in class but also after",
           "In middle school"
         ],
         "clueTypes": {
-          "class but also after": "逻辑线索·转折",
-          "In middle school": "复现线索·原词复现"
+          "In middle school": "复现线索·原词复现",
+          "not only in class but also after": "逻辑线索·并列"
         },
         "explanation": "原题29。圈出空格附近的“class but also after”，结合句意、语法和上下文逻辑，可确定选 school；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -76483,12 +76543,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "work with bread",
           "so much that I",
-          "from the shops any"
+          "from the shops any",
+          "don't buy any"
         ],
         "clueTypes": {
           "work with bread": "复现线索·原词复现",
           "so much that I": "逻辑线索·因果",
-          "from the shops any": "语境线索·邻近取证"
+          "from the shops any": "语境线索·邻近取证",
+          "don't buy any": "语境线索·否定限定"
         },
         "explanation": "原题38。圈出空格附近的“I don't buy any；from the shops any”，结合句意、语法和上下文逻辑，可确定选 bread；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -76724,14 +76786,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "photo",
         "clues": [
-          "in the photo",
+          "aren't in the photo",
           "of my family",
           "This is a"
         ],
         "clueTypes": {
-          "in the photo": "复现线索·原词复现",
           "of my family": "语境线索·邻近取证",
-          "This is a": "语境线索·邻近取证"
+          "This is a": "语境线索·邻近取证",
+          "aren't in the photo": "复现线索·原词复现"
         },
         "explanation": "原题16。圈出空格附近的“This is a；of my family”，结合句意、语法和上下文逻辑，可确定选 photo；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -77122,14 +77184,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "work",
         "clues": [
-          "for more workers",
+          "no money for more workers",
           "finish the work",
           "Many people can"
         ],
         "clueTypes": {
-          "for more workers": "复现线索·派生词复现",
           "finish the work": "复现线索·原词复现",
-          "Many people can": "熟词生义"
+          "Many people can": "熟词生义",
+          "no money for more workers": "复现线索·派生词复现"
         },
         "explanation": "原题20。圈出空格附近的“Many people can；in it”，结合句意、语法和上下文逻辑，可确定选 work；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -79812,11 +79874,11 @@ window.BUILTIN_LESSONS = [
         "answer": "used to",
         "clues": [
           "But now he was",
-          "as hard as he"
+          "no longer work as hard as he"
         ],
         "clueTypes": {
           "But now he was": "逻辑线索·转折",
-          "as hard as he": "语境线索·邻近取证"
+          "no longer work as hard as he": "语境线索·邻近取证"
         },
         "explanation": "原题18。圈出空格附近的“as hard as he”，结合句意、语法和上下文逻辑，可确定选 used to；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -79947,14 +80009,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "hardly",
         "clues": [
-          "work as hard",
+          "no longer work as hard",
           "see his legs",
           "He could"
         ],
         "clueTypes": {
-          "work as hard": "复现线索·派生词复现",
           "see his legs": "语境线索·邻近取证",
-          "He could": "语境线索·邻近取证"
+          "He could": "语境线索·邻近取证",
+          "no longer work as hard": "复现线索·派生词复现"
         },
         "explanation": "原题24。圈出空格附近的“He could；see his legs”，结合句意、语法和上下文逻辑，可确定选 hardly；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -80276,12 +80338,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "more and better",
           "and inventing every day, trying",
-          "across the world and improved"
+          "across the world and improved",
+          "no island would be"
         ],
         "clueTypes": {
           "more and better": "复现线索·原词复现",
           "and inventing every day, trying": "情感线索·情感一致",
-          "across the world and improved": "情感线索·情感一致"
+          "across the world and improved": "情感线索·情感一致",
+          "no island would be": "语境线索·否定限定"
         },
         "explanation": "原题30。圈出空格附近的“no island would be；than where he was”，结合句意、语法和上下文逻辑，可确定选 better；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -80804,10 +80868,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "angry",
         "clues": [
-          "to say we were"
+          "no need to say we were"
         ],
         "clueTypes": {
-          "to say we were": "语境线索·邻近取证"
+          "no need to say we were": "语境线索·邻近取证"
         },
         "explanation": "原题26。圈出空格附近的“to say we were”，结合句意、语法和上下文逻辑，可确定选 angry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -81202,11 +81266,11 @@ window.BUILTIN_LESSONS = [
         "answer": "money",
         "clues": [
           "because they knew that",
-          "longer measured friendship with"
+          "no longer measured friendship with"
         ],
         "clueTypes": {
           "because they knew that": "逻辑线索·因果",
-          "longer measured friendship with": "语境线索·邻近取证"
+          "no longer measured friendship with": "语境线索·邻近取证"
         },
         "explanation": "原题30。圈出空格附近的“longer measured friendship with；because they knew that”，结合句意、语法和上下文逻辑，可确定选 money；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -81714,12 +81778,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "but they still had",
           "In this way",
-          "to tell the numbers"
+          "to tell the numbers",
+          "no"
         ],
         "clueTypes": {
           "but they still had": "逻辑线索·转折",
           "In this way": "复现线索·原词复现",
-          "to tell the numbers": "语境线索·邻近取证"
+          "to tell the numbers": "语境线索·邻近取证",
+          "no": "语境线索·否定限定"
         },
         "explanation": "原题21。圈出空格附近的“they still had no；to tell the numbers”，结合句意、语法和上下文逻辑，可确定选 way；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -82606,14 +82672,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "using",
         "clues": [
-          "and finally, using",
+          "didn't stop and finally, using",
           "your intelligence to think",
           "is the matter of"
         ],
         "clueTypes": {
-          "and finally, using": "复现线索·原词复现",
           "your intelligence to think": "语境线索·邻近取证",
-          "is the matter of": "语境线索·邻近取证"
+          "is the matter of": "语境线索·邻近取证",
+          "didn't stop and finally, using": "复现线索·原词复现"
         },
         "explanation": "原题20。圈出空格附近的“is the matter of；your intelligence to think”，结合句意、语法和上下文逻辑，可确定选 using；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -82728,13 +82794,13 @@ window.BUILTIN_LESSONS = [
         "answer": "hard",
         "clues": [
           "time, but that is",
-          "them to work out problems",
+          "unable to use them to work out problems",
           "if they make the wrong"
         ],
         "clueTypes": {
           "time, but that is": "逻辑线索·转折",
-          "them to work out problems": "复现线索·同场复现",
-          "if they make the wrong": "复现线索·同场复现"
+          "if they make the wrong": "复现线索·同场复现",
+          "unable to use them to work out problems": "复现线索·同场复现"
         },
         "explanation": "原题25。圈出空格附近的“child may have a；time, but that is”，结合句意、语法和上下文逻辑，可确定选 hard；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -83282,14 +83348,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "returned",
         "clues": [
-          "anything in return",
+          "without asking for anything in return",
           "in China, returned",
           "to France for vacation"
         ],
         "clueTypes": {
-          "anything in return": "复现线索·派生词复现",
           "in China, returned": "复现线索·原词复现",
-          "to France for vacation": "语境线索·邻近取证"
+          "to France for vacation": "语境线索·邻近取证",
+          "without asking for anything in return": "复现线索·派生词复现"
         },
         "explanation": "原题23。圈出空格附近的“When he；to France for vacation”，结合句意、语法和上下文逻辑，可确定选 returned；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -83330,14 +83396,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "trip",
         "clues": [
-          "book their trip",
+          "couldn't wait to book their trip",
           "showing China's modern development",
           "host them during the"
         ],
         "clueTypes": {
-          "book their trip": "复现线索·原词复现",
           "showing China's modern development": "语境线索·邻近取证",
-          "host them during the": "语境线索·邻近取证"
+          "host them during the": "语境线索·邻近取证",
+          "couldn't wait to book their trip": "复现线索·原词复现"
         },
         "explanation": "原题25。圈出空格附近的“host them during the；showing China's modern development”，结合句意、语法和上下文逻辑，可确定选 trip；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -83766,13 +83832,13 @@ window.BUILTIN_LESSONS = [
         "answer": "fight",
         "clues": [
           "But Mulan's father believed",
-          "girls as fighting",
+          "not take girls as fighting",
           "old to fight"
         ],
         "clueTypes": {
           "But Mulan's father believed": "逻辑线索·转折",
-          "girls as fighting": "复现线索·派生词复现",
-          "old to fight": "复现线索·原词复现"
+          "old to fight": "复现线索·原词复现",
+          "not take girls as fighting": "复现线索·派生词复现"
         },
         "explanation": "原题18。圈出空格附近的“should know how to；even girls”，结合句意、语法和上下文逻辑，可确定选 fight；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -83911,12 +83977,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "Mulan received a special prize",
           "family greeted her with joy",
-          "the men who had worked"
+          "the men who had worked",
+          "not"
         ],
         "clueTypes": {
           "Mulan received a special prize": "情感线索·情感一致",
           "family greeted her with joy": "情感线索·情感一致",
-          "the men who had worked": "情感线索·情感一致"
+          "the men who had worked": "情感线索·情感一致",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“them, they could not；their eyes”，结合句意、语法和上下文逻辑，可确定选 believe；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -84398,10 +84466,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "saying",
         "clues": [
-          "anything at first"
+          "anything at first",
+          "without"
         ],
         "clueTypes": {
-          "anything at first": "逻辑线索·时间"
+          "anything at first": "逻辑线索·时间",
+          "without": "语境线索·否定限定"
         },
         "explanation": "原题34。圈出空格附近的“anything at first”，结合句意、语法和上下文逻辑，可确定选 saying；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -86142,11 +86212,11 @@ window.BUILTIN_LESSONS = [
         "answer": "angry",
         "clues": [
           "Finally, I became very",
-          "close your ears in anger"
+          "not just close your ears in anger"
         ],
         "clueTypes": {
           "Finally, I became very": "逻辑线索·时间",
-          "close your ears in anger": "复现线索·同场复现"
+          "not just close your ears in anger": "复现线索·同场复现"
         },
         "explanation": "原题17。圈出空格附近的“Finally, I became very”，结合句意、语法和上下文逻辑，可确定选 angry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -86233,12 +86303,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "wanted to change",
           "very short, but",
-          "others' words are also important"
+          "others' words are also important",
+          "couldn't"
         ],
         "clueTypes": {
           "wanted to change": "复现线索·原词复现",
           "very short, but": "逻辑线索·转折",
-          "others' words are also important": "复现线索·同场复现"
+          "others' words are also important": "复现线索·同场复现",
+          "couldn't": "语境线索·否定限定"
         },
         "explanation": "原题21。圈出空格附近的“of them I couldn't；like being very short”，结合句意、语法和上下文逻辑，可确定选 change；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -87021,12 +87093,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "their table, but",
           "asked to join",
-          "if they're friendly"
+          "not sure if they're friendly"
         ],
         "clueTypes": {
           "their table, but": "逻辑线索·转折",
           "asked to join": "复现线索·原词复现",
-          "if they're friendly": "逻辑线索·条件"
+          "not sure if they're friendly": "逻辑线索·条件"
         },
         "explanation": "原题16。圈出空格附近的“You want to；someone at their table”，结合句意、语法和上下文逻辑，可确定选 join；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -87347,12 +87419,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "big",
         "clues": [
-          "have to do something",
+          "don't have to do something",
           "to change lives"
         ],
         "clueTypes": {
-          "have to do something": "语境线索·邻近取证",
-          "to change lives": "语境线索·邻近取证"
+          "to change lives": "语境线索·邻近取证",
+          "don't have to do something": "语境线索·邻近取证"
         },
         "explanation": "原题30。圈出空格附近的“have to do something；to change lives”，结合句意、语法和上下文逻辑，可确定选 big；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -88200,10 +88272,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "lonely",
         "clues": [
-          "even though I had"
+          "even though I had",
+          "didn't really feel"
         ],
         "clueTypes": {
-          "even though I had": "逻辑线索·让步"
+          "even though I had": "逻辑线索·让步",
+          "didn't really feel": "语境线索·否定限定"
         },
         "explanation": "原题19。圈出空格附近的“I didn't really feel；even though I had”，结合句意、语法和上下文逻辑，可确定选 lonely；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -88290,14 +88364,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "hardly",
         "clues": [
-          "until then that my",
-          "then that my parents",
+          "didn't know until then that my",
+          "didn't know until then that my parents",
           "slept while I was"
         ],
         "clueTypes": {
-          "until then that my": "逻辑线索·时间",
-          "then that my parents": "语境线索·邻近取证",
-          "slept while I was": "语境线索·邻近取证"
+          "slept while I was": "语境线索·邻近取证",
+          "didn't know until then that my": "逻辑线索·时间",
+          "didn't know until then that my parents": "语境线索·邻近取证"
         },
         "explanation": "原题23。圈出空格附近的“then that my parents；slept while I was”，结合句意、语法和上下文逻辑，可确定选 hardly；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -89601,11 +89675,11 @@ window.BUILTIN_LESSONS = [
         "answer": "invention",
         "clues": [
           "However, you may not",
-          "Mark Elliott Zuckerberg's first"
+          "not Mark Elliott Zuckerberg's first"
         ],
         "clueTypes": {
           "However, you may not": "逻辑线索·转折",
-          "Mark Elliott Zuckerberg's first": "逻辑线索·时间"
+          "not Mark Elliott Zuckerberg's first": "逻辑线索·时间"
         },
         "explanation": "原题16。圈出空格附近的“Mark Elliott Zuckerberg's first”，结合句意、语法和上下文逻辑，可确定选 invention；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -90815,13 +90889,13 @@ window.BUILTIN_LESSONS = [
         "answer": "master",
         "clues": [
           "a bad master",
-          "the servant then",
+          "not the servant then",
           "it has become the"
         ],
         "clueTypes": {
           "a bad master": "复现线索·原词复现",
-          "the servant then": "逻辑线索·时间",
-          "it has become the": "语境线索·邻近取证"
+          "it has become the": "语境线索·邻近取证",
+          "not the servant then": "逻辑线索·时间"
         },
         "explanation": "原题14。圈出空格附近的“it has become the”，结合句意、语法和上下文逻辑，可确定选 master；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -91344,12 +91418,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "but also a representation",
           "the traditional clothing",
-          "and convenient clothes"
+          "and convenient clothes",
+          "not only a kind of"
         ],
         "clueTypes": {
           "but also a representation": "逻辑线索·转折",
           "the traditional clothing": "复现线索·原词复现",
-          "and convenient clothes": "复现线索·派生词复现"
+          "and convenient clothes": "复现线索·派生词复现",
+          "not only a kind of": "逻辑线索·并列"
         },
         "explanation": "原题16。圈出空格附近的“only a kind of；but also a representation”，结合句意、语法和上下文逻辑，可确定选 clothing；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -91927,12 +92003,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "but also a represent",
           "the traditional clothing",
-          "and convenient clothes"
+          "and convenient clothes",
+          "not only a kind of"
         ],
         "clueTypes": {
           "but also a represent": "逻辑线索·转折",
           "the traditional clothing": "复现线索·原词复现",
-          "and convenient clothes": "复现线索·派生词复现"
+          "and convenient clothes": "复现线索·派生词复现",
+          "not only a kind of": "逻辑线索·并列"
         },
         "explanation": "原题1。圈出空格附近的“only a kind of；but also a represent”，结合句意、语法和上下文逻辑，可确定选 clothing；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -94403,12 +94481,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "the oldest person had started",
           "For example, we weren't",
-          "to start our meal"
+          "weren't allowed to start our meal"
         ],
         "clueTypes": {
           "the oldest person had started": "逻辑线索·时间",
           "For example, we weren't": "逻辑线索·举例",
-          "to start our meal": "语境线索·邻近取证"
+          "weren't allowed to start our meal": "语境线索·邻近取证"
         },
         "explanation": "原题21。圈出空格附近的“to start our meal；the oldest person had”，结合句意、语法和上下文逻辑，可确定选 until；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -94583,14 +94661,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "worries",
         "clues": [
-          "this crazy world",
+          "can't change this crazy world",
           "with these words",
           "life was full of"
         ],
         "clueTypes": {
-          "this crazy world": "复现线索·派生词复现",
           "with these words": "复现线索·派生词复现",
-          "life was full of": "语境线索·邻近取证"
+          "life was full of": "语境线索·邻近取证",
+          "can't change this crazy world": "复现线索·派生词复现"
         },
         "explanation": "原题21。圈出空格附近的“life was full of”，结合句意、语法和上下文逻辑，可确定选 worries；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -94629,14 +94707,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "world",
         "clues": [
-          "this crazy world",
+          "can't change this crazy world",
           "of the first",
           "times someone changed my"
         ],
         "clueTypes": {
-          "this crazy world": "复现线索·原词复现",
           "of the first": "逻辑线索·时间",
-          "times someone changed my": "语境线索·邻近取证"
+          "times someone changed my": "语境线索·邻近取证",
+          "can't change this crazy world": "复现线索·原词复现"
         },
         "explanation": "原题23。圈出空格附近的“times someone changed my”，结合句意、语法和上下文逻辑，可确定选 world；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -96593,13 +96671,13 @@ window.BUILTIN_LESSONS = [
         "answer": "lose",
         "clues": [
           "I lost",
-          "hesitation or we may",
+          "without any hesitation or we may",
           "the chance"
         ],
         "clueTypes": {
           "I lost": "复现线索·同场复现",
-          "hesitation or we may": "语境线索·邻近取证",
-          "the chance": "语境线索·邻近取证"
+          "the chance": "语境线索·邻近取证",
+          "without any hesitation or we may": "语境线索·邻近取证"
         },
         "explanation": "原题35。圈出空格附近的“hesitation or we may；the chance”，结合句意、语法和上下文逻辑，可确定选 lose；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -98666,12 +98744,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "Because it seems that",
           "that everyone on the train",
-          "And she seemed very happy"
+          "And she seemed very happy",
+          "doesn't"
         ],
         "clueTypes": {
           "Because it seems that": "逻辑线索·因果",
           "that everyone on the train": "情感线索·情感一致",
-          "And she seemed very happy": "情感线索·情感一致"
+          "And she seemed very happy": "情感线索·情感一致",
+          "doesn't": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“your daughter's situation doesn't；said one of them”，结合句意、语法和上下文逻辑，可确定选 improve；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -98825,12 +98905,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "teaching and learning become better",
           "Some scientists believe",
-          "also using AI to help"
+          "also using AI to help",
+          "no longer just"
         ],
         "clueTypes": {
           "teaching and learning become better": "情感线索·情感一致",
           "Some scientists believe": "复现线索·同场复现",
-          "also using AI to help": "情感线索·情感一致"
+          "also using AI to help": "情感线索·情感一致",
+          "no longer just": "语境线索·否定限定"
         },
         "explanation": "原题18。圈出空格附近的“things no longer just”，结合句意、语法和上下文逻辑，可确定选 dreams；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -99426,12 +99508,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "because I felt sad",
           "A few",
-          "There were many"
+          "There were many",
+          "not sleep for"
         ],
         "clueTypes": {
           "because I felt sad": "逻辑线索·因果",
           "A few": "复现线索·原词复现",
-          "There were many": "复现线索·反义词复现"
+          "There were many": "复现线索·反义词复现",
+          "not sleep for": "语境线索·否定限定"
         },
         "explanation": "原题28。圈出空格附近的“could not sleep for；nights because I felt”，结合句意、语法和上下文逻辑，可确定选 a few；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -99545,12 +99629,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "I believe these thorns help",
           "feeling sad again, I smiled",
-          "I think things will change"
+          "I think things will change",
+          "didn't"
         ],
         "clueTypes": {
           "I believe these thorns help": "情感线索·情感一致",
           "feeling sad again, I smiled": "情感线索·情感一致",
-          "I think things will change": "情感线索·情感一致"
+          "I think things will change": "情感线索·情感一致",
+          "didn't": "语境线索·否定限定"
         },
         "explanation": "原题33。圈出空格附近的“I didn't”，结合句意、语法和上下文逻辑，可确定选 win；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -100092,10 +100178,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "negative",
         "clues": [
-          "grow because of his"
+          "not grow because of his"
         ],
         "clueTypes": {
-          "grow because of his": "逻辑线索·因果"
+          "not grow because of his": "逻辑线索·因果"
         },
         "explanation": "原题26。圈出空格附近的“grow because of his”，结合句意、语法和上下文逻辑，可确定选 negative；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -100686,12 +100772,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "made it",
           "and kept learning",
-          "Those inventors would also dream"
+          "Those inventors would also dream",
+          "didn't"
         ],
         "clueTypes": {
           "made it": "情感线索·情感一致",
           "and kept learning": "情感线索·情感一致",
-          "Those inventors would also dream": "情感线索·情感一致"
+          "Those inventors would also dream": "情感线索·情感一致",
+          "didn't": "语境线索·否定限定"
         },
         "explanation": "原题21。圈出空格附近的“They didn't；and kept learning”，结合句意、语法和上下文逻辑，可确定选 give up；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -103274,13 +103362,13 @@ window.BUILTIN_LESSONS = [
         "answer": "homework",
         "clues": [
           "Our homework",
-          "take it home",
+          "no need to take it home",
           "and after-school training"
         ],
         "clueTypes": {
           "Our homework": "复现线索·原词复现",
-          "take it home": "复现线索·派生词复现",
-          "and after-school training": "语境线索·邻近取证"
+          "and after-school training": "语境线索·邻近取证",
+          "no need to take it home": "复现线索·派生词复现"
         },
         "explanation": "原题17。圈出空格附近的“of the；and after-school training”，结合句意、语法和上下文逻辑，可确定选 homework；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -103922,10 +104010,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "worry about",
         "clues": [
-          "that,\" answered the Turtle"
+          "that,\" answered the Turtle",
+          "Don't"
         ],
         "clueTypes": {
-          "that,\" answered the Turtle": "语境线索·邻近取证"
+          "that,\" answered the Turtle": "语境线索·邻近取证",
+          "Don't": "语境线索·否定限定"
         },
         "explanation": "原题19。圈出空格附近的“that,\" answered the Turtle”，结合句意、语法和上下文逻辑，可确定选 worry about；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -104493,12 +104583,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "To my great surprise",
           "what you're really like",
-          "you ever"
+          "didn't you ever"
         ],
         "clueTypes": {
           "To my great surprise": "复现线索·同场复现",
           "what you're really like": "语境线索·邻近取证",
-          "you ever": "语境线索·搭配骨架"
+          "didn't you ever": "语境线索·搭配骨架"
         },
         "explanation": "原题19。圈出空格附近的“Jane，didn't you ever；what you're really like”，结合句意、语法和上下文逻辑，可确定选 wonder；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -104828,10 +104918,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "negative",
         "clues": [
-          "grow because of his"
+          "not grow because of his"
         ],
         "clueTypes": {
-          "grow because of his": "逻辑线索·因果"
+          "not grow because of his": "逻辑线索·因果"
         },
         "explanation": "原题26。圈出空格附近的“grow because of his”，结合句意、语法和上下文逻辑，可确定选 negative；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -105032,12 +105122,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "made it",
           "about how I became successful",
-          "run away, you would succeed"
+          "didn't run away, you would succeed"
         ],
         "clueTypes": {
           "made it": "情感线索·情感一致",
           "about how I became successful": "情感线索·情感一致",
-          "run away, you would succeed": "情感线索·情感一致"
+          "didn't run away, you would succeed": "情感线索·情感一致"
         },
         "explanation": "原题17。圈出空格附近的“job with a little；pay than my last”，结合句意、语法和上下文逻辑，可确定选 better；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -105174,12 +105264,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "because I was able",
           "made it",
-          "run away, you would succeed"
+          "didn't run away, you would succeed"
         ],
         "clueTypes": {
           "because I was able": "逻辑线索·因果",
           "made it": "情感线索·情感一致",
-          "run away, you would succeed": "情感线索·情感一致"
+          "didn't run away, you would succeed": "情感线索·情感一致"
         },
         "explanation": "原题23。圈出空格附近的“It was；because I was able”，结合句意、语法和上下文逻辑，可确定选 fantastic；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -106522,12 +106612,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "you're really like",
           "and do what",
-          "ever want to know"
+          "didn't you ever want to know"
         ],
         "clueTypes": {
           "you're really like": "逻辑线索·关系词",
           "and do what": "复现线索·原词复现",
-          "ever want to know": "语境线索·邻近取证"
+          "didn't you ever want to know": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“ever want to know；you're really like”，结合句意、语法和上下文逻辑，可确定选 what；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -106593,12 +106683,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "about my shortcomings",
           "was very short",
-          "change, like being very"
+          "couldn't change, like being very"
         ],
         "clueTypes": {
           "about my shortcomings": "复现线索·派生词复现",
           "was very short": "复现线索·原词复现",
-          "change, like being very": "语境线索·邻近取证"
+          "couldn't change, like being very": "语境线索·邻近取证"
         },
         "explanation": "原题22。圈出空格附近的“change, like being very”，结合句意、语法和上下文逻辑，可确定选 short；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -106799,11 +106889,11 @@ window.BUILTIN_LESSONS = [
         "answer": "reason",
         "clues": [
           "But no one could",
-          "one could tell the"
+          "no one could tell the"
         ],
         "clueTypes": {
           "But no one could": "逻辑线索·转折",
-          "one could tell the": "语境线索·邻近取证"
+          "no one could tell the": "语境线索·邻近取证"
         },
         "explanation": "原题18。圈出空格附近的“one could tell the”，结合句意、语法和上下文逻辑，可确定选 reason；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -107166,12 +107256,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "about my shortcomings",
           "was very short",
-          "change, like being very"
+          "couldn't change, like being very"
         ],
         "clueTypes": {
           "about my shortcomings": "复现线索·派生词复现",
           "was very short": "复现线索·原词复现",
-          "change, like being very": "语境线索·邻近取证"
+          "couldn't change, like being very": "语境线索·邻近取证"
         },
         "explanation": "原题21。圈出空格附近的“change, like being very”，结合句意、语法和上下文逻辑，可确定选 short；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -107345,11 +107435,11 @@ window.BUILTIN_LESSONS = [
         "answer": "hair",
         "clues": [
           "because of my",
-          "have any hair"
+          "didn't have any hair"
         ],
         "clueTypes": {
           "because of my": "逻辑线索·因果",
-          "have any hair": "复现线索·原词复现"
+          "didn't have any hair": "复现线索·原词复现"
         },
         "explanation": "原题16。圈出空格附近的“because of my”，结合句意、语法和上下文逻辑，可确定选 hair；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -107393,13 +107483,13 @@ window.BUILTIN_LESSONS = [
         "answer": "play",
         "clues": [
           "when they played",
-          "like to play",
+          "didn't like to play",
           "window and watched them"
         ],
         "clueTypes": {
           "when they played": "复现线索·派生词复现",
-          "like to play": "复现线索·原词复现",
-          "window and watched them": "语境线索·邻近取证"
+          "window and watched them": "语境线索·邻近取证",
+          "didn't like to play": "复现线索·原词复现"
         },
         "explanation": "原题18。圈出空格附近的“window and watched them”，结合句意、语法和上下文逻辑，可确定选 play；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -108622,11 +108712,11 @@ window.BUILTIN_LESSONS = [
         "answer": "their",
         "clues": [
           "Because people there have",
-          "worries about anything in"
+          "no worries about anything in"
         ],
         "clueTypes": {
           "Because people there have": "逻辑线索·因果",
-          "worries about anything in": "语境线索·邻近取证"
+          "no worries about anything in": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“worries about anything in”，结合句意、语法和上下文逻辑，可确定选 their；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -108646,12 +108736,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "and they help",
           "we call Denmark the \"Happy",
-          "have a lot of sunshine"
+          "doesn't have a lot of sunshine"
         ],
         "clueTypes": {
           "and they help": "复现线索·原词复现",
           "we call Denmark the \"Happy": "情感线索·情感一致",
-          "have a lot of sunshine": "情感线索·情感一致"
+          "doesn't have a lot of sunshine": "情感线索·情感一致"
         },
         "explanation": "原题20。圈出空格附近的“lot of things to”，结合句意、语法和上下文逻辑，可确定选 help；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -109253,12 +109343,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "had a strong",
           "keep on",
-          "won't let the English win"
+          "won't let the English win",
+          "not"
         ],
         "clueTypes": {
           "had a strong": "复现线索·原词复现",
           "keep on": "情感线索·情感一致",
-          "won't let the English win": "情感线索·情感一致"
+          "won't let the English win": "情感线索·情感一致",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题15。圈出空格附近的“It's not”，结合句意、语法和上下文逻辑，可确定选 strong；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -110785,14 +110877,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "problems",
         "clues": [
-          "give up",
+          "didn't give up",
           "no one",
           "valley, Jack discovered a hidden"
         ],
         "clueTypes": {
-          "give up": "情感线索·情感一致",
           "no one": "情感线索·情感一致",
-          "valley, Jack discovered a hidden": "情感线索·情感一致"
+          "valley, Jack discovered a hidden": "情感线索·情感一致",
+          "didn't give up": "情感线索·情感一致"
         },
         "explanation": "原题22。圈出空格附近的“Jack faced many；like slippery rocks and”，结合句意、语法和上下文逻辑，可确定选 problems；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -112297,14 +112389,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "grades",
         "clues": [
-          "the highest grades",
+          "didn't get the highest grades",
           "made a graded",
           "I needed to work"
         ],
         "clueTypes": {
-          "the highest grades": "复现线索·原词复现",
           "made a graded": "复现线索·派生词复现",
-          "I needed to work": "语境线索·邻近取证"
+          "I needed to work": "语境线索·邻近取证",
+          "didn't get the highest grades": "复现线索·原词复现"
         },
         "explanation": "原题23。圈出空格附近的“To get good；I needed to work”，结合句意、语法和上下文逻辑，可确定选 grades；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -112597,13 +112689,13 @@ window.BUILTIN_LESSONS = [
         "answer": "clean",
         "clues": [
           "robot vacuum cleaner",
-          "spend hours cleaning",
+          "don't need to spend hours cleaning",
           "to keep the floors"
         ],
         "clueTypes": {
           "robot vacuum cleaner": "复现线索·派生词复现",
-          "spend hours cleaning": "复现线索·派生词复现",
-          "to keep the floors": "语境线索·邻近取证"
+          "to keep the floors": "语境线索·邻近取证",
+          "don't need to spend hours cleaning": "复现线索·派生词复现"
         },
         "explanation": "原题23。圈出空格附近的“to keep the floors”，结合句意、语法和上下文逻辑，可确定选 clean；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -112828,12 +112920,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "was still there, but",
           "when the villagers were tired",
-          "as you expect, don't lose"
+          "don't happen as you expect, don't lose"
         ],
         "clueTypes": {
           "was still there, but": "逻辑线索·转折",
           "when the villagers were tired": "情感线索·情感一致",
-          "as you expect, don't lose": "情感线索·情感一致"
+          "don't happen as you expect, don't lose": "情感线索·情感一致"
         },
         "explanation": "原题20。圈出空格附近的“was still there, but；knew him”，结合句意、语法和上下文逻辑，可确定选 nobody；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -112945,10 +113037,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "hope",
         "clues": [
-          "you expect, don't lose"
+          "don't happen as you expect, don't lose"
         ],
         "clueTypes": {
-          "you expect, don't lose": "语境线索·邻近取证"
+          "don't happen as you expect, don't lose": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“you expect, don't lose”，结合句意、语法和上下文逻辑，可确定选 hope；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -113652,10 +113744,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "them",
         "clues": [
-          "to take it with"
+          "didn't want to take it with"
         ],
         "clueTypes": {
-          "to take it with": "语境线索·邻近取证"
+          "didn't want to take it with": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“to take it with”，结合句意、语法和上下文逻辑，可确定选 them；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -114016,12 +114108,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "was still there, but",
           "when the villagers were tired",
-          "as you expect, don't lose"
+          "don't happen as you expect, don't lose"
         ],
         "clueTypes": {
           "was still there, but": "逻辑线索·转折",
           "when the villagers were tired": "情感线索·情感一致",
-          "as you expect, don't lose": "情感线索·情感一致"
+          "don't happen as you expect, don't lose": "情感线索·情感一致"
         },
         "explanation": "原题5。圈出空格附近的“was still there, but；knew him”，结合句意、语法和上下文逻辑，可确定选 nobody；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -114133,10 +114225,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "hope",
         "clues": [
-          "you expect, don't lose"
+          "don't happen as you expect, don't lose"
         ],
         "clueTypes": {
-          "you expect, don't lose": "语境线索·邻近取证"
+          "don't happen as you expect, don't lose": "语境线索·邻近取证"
         },
         "explanation": "原题10。圈出空格附近的“you expect, don't lose”，结合句意、语法和上下文逻辑，可确定选 hope；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -114216,12 +114308,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "learning to play",
           "When playing",
-          "everybody is talented in"
+          "not everybody is talented in"
         ],
         "clueTypes": {
           "learning to play": "复现线索·派生词复现",
           "When playing": "复现线索·原词复现",
-          "everybody is talented in": "语境线索·邻近取证"
+          "not everybody is talented in": "语境线索·邻近取证"
         },
         "explanation": "原题16。圈出空格附近的“everybody is talented in；the piano”，结合句意、语法和上下文逻辑，可确定选 playing；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -114831,11 +114923,11 @@ window.BUILTIN_LESSONS = [
         "answer": "always",
         "clues": [
           "made trouble with his",
-          "good student and he"
+          "not a good student and he"
         ],
         "clueTypes": {
           "made trouble with his": "语境线索·邻近取证",
-          "good student and he": "语境线索·邻近取证"
+          "not a good student and he": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“good student and he；made trouble with his”，结合句意、语法和上下文逻辑，可确定选 always；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -115126,11 +115218,11 @@ window.BUILTIN_LESSONS = [
         "answer": "always",
         "clues": [
           "made trouble with his",
-          "good student and he"
+          "not a good student and he"
         ],
         "clueTypes": {
           "made trouble with his": "语境线索·邻近取证",
-          "good student and he": "语境线索·邻近取证"
+          "not a good student and he": "语境线索·邻近取证"
         },
         "explanation": "原题12。圈出空格附近的“good student and he；made trouble with his”，结合句意、语法和上下文逻辑，可确定选 always；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -116290,14 +116382,16 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "paintings",
         "clues": [
-          "very good painter",
-          "give up painting",
-          "used oil paints"
+          "not a very good painter",
+          "not give up painting",
+          "used oil paints",
+          "not like his"
         ],
         "clueTypes": {
-          "very good painter": "复现线索·派生词复现",
-          "give up painting": "复现线索·派生词复现",
-          "used oil paints": "复现线索·派生词复现"
+          "used oil paints": "复现线索·派生词复现",
+          "not a very good painter": "复现线索·派生词复现",
+          "not give up painting": "复现线索·派生词复现",
+          "not like his": "语境线索·否定限定"
         },
         "explanation": "原题16。圈出空格附近的“did not like his”，结合句意、语法和上下文逻辑，可确定选 paintings；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -116579,10 +116673,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "happy",
         "clues": [
-          "with his leaving, but"
+          "with his leaving, but",
+          "wasn't"
         ],
         "clueTypes": {
-          "with his leaving, but": "逻辑线索·转折"
+          "with his leaving, but": "逻辑线索·转折",
+          "wasn't": "语境线索·否定限定"
         },
         "explanation": "原题16。圈出空格附近的“His child wasn't；with his leaving, but”，结合句意、语法和上下文逻辑，可确定选 happy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -116870,14 +116966,16 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "paintings",
         "clues": [
-          "very good painter",
-          "give up painting",
-          "He also painted"
+          "not a very good painter",
+          "not give up painting",
+          "He also painted",
+          "not like his"
         ],
         "clueTypes": {
-          "very good painter": "复现线索·派生词复现",
-          "give up painting": "复现线索·派生词复现",
-          "He also painted": "复现线索·派生词复现"
+          "He also painted": "复现线索·派生词复现",
+          "not a very good painter": "复现线索·派生词复现",
+          "not give up painting": "复现线索·派生词复现",
+          "not like his": "语境线索·否定限定"
         },
         "explanation": "原题16。圈出空格附近的“did not like his”，结合句意、语法和上下文逻辑，可确定选 paintings；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -120466,12 +120564,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "so foolish",
           "but I am not",
-          "going to work at"
+          "not going to work at"
         ],
         "clueTypes": {
           "so foolish": "逻辑线索·因果",
           "but I am not": "逻辑线索·转折",
-          "going to work at": "语境线索·邻近取证"
+          "not going to work at": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“going to work at；so foolish”，结合句意、语法和上下文逻辑，可确定选 anything；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -120511,11 +120609,11 @@ window.BUILTIN_LESSONS = [
         "answer": "water",
         "clues": [
           "bucket of water",
-          "and kept on carrying"
+          "no word and kept on carrying"
         ],
         "clueTypes": {
           "bucket of water": "复现线索·原词复现",
-          "and kept on carrying": "语境线索·邻近取证"
+          "no word and kept on carrying": "语境线索·邻近取证"
         },
         "explanation": "原题21。圈出空格附近的“and kept on carrying”，结合句意、语法和上下文逻辑，可确定选 water；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -121066,12 +121164,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "or",
         "clues": [
-          "to clean the tables",
+          "don't want to clean the tables",
           "wash dishes every day"
         ],
         "clueTypes": {
-          "to clean the tables": "逻辑线索·并列",
-          "wash dishes every day": "语境线索·邻近取证"
+          "wash dishes every day": "语境线索·邻近取证",
+          "don't want to clean the tables": "逻辑线索·并列"
         },
         "explanation": "原题35。圈出空格附近的“to clean the tables；wash dishes every day”，结合句意、语法和上下文逻辑，可确定选 or；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -121357,14 +121455,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "studies",
         "clues": [
-          "children to study",
+          "cannot help children to study",
           "them improve their children's",
           "in school"
         ],
         "clueTypes": {
-          "children to study": "复现线索·派生词复现",
           "them improve their children's": "语境线索·邻近取证",
-          "in school": "语境线索·邻近取证"
+          "in school": "语境线索·邻近取证",
+          "cannot help children to study": "复现线索·派生词复现"
         },
         "explanation": "原题5。圈出空格附近的“them improve their children's；in school”，结合句意、语法和上下文逻辑，可确定选 studies；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -121403,14 +121501,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "complain (抱怨)",
         "clues": [
-          "help children to study but",
+          "cannot help children to study but",
           "So many teachers and",
           "us work out many problems"
         ],
         "clueTypes": {
-          "help children to study but": "情感线索·情感变化",
           "So many teachers and": "逻辑线索·因果",
-          "us work out many problems": "情感线索·情感一致"
+          "us work out many problems": "情感线索·情感一致",
+          "cannot help children to study but": "情感线索·情感变化"
         },
         "explanation": "原题7。圈出空格附近的“many teachers and parents；that computers cannot help”，结合句意、语法和上下文逻辑，可确定选 complain (抱怨)；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -121698,10 +121796,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "rest",
         "clues": [
-          "because it never feels"
+          "because it never feels",
+          "doesn't need to have a"
         ],
         "clueTypes": {
-          "because it never feels": "逻辑线索·因果"
+          "because it never feels": "逻辑线索·因果",
+          "doesn't need to have a": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“need to have a；because it never feels”，结合句意、语法和上下文逻辑，可确定选 rest；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -121944,11 +122044,11 @@ window.BUILTIN_LESSONS = [
         "answer": "until",
         "clues": [
           "he was pulled out of the",
-          "he was the king"
+          "didn't know he was the king"
         ],
         "clueTypes": {
           "he was pulled out of the": "逻辑线索·时间",
-          "he was the king": "语境线索·邻近取证"
+          "didn't know he was the king": "语境线索·邻近取证"
         },
         "explanation": "原题45。圈出空格附近的“he was the king；he was pulled out”，结合句意、语法和上下文逻辑，可确定选 until；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -121966,14 +122066,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "saved",
         "clues": [
-          "that we saved",
+          "don't tell others that we saved",
           "to the farmers, \"You",
           "my life"
         ],
         "clueTypes": {
-          "that we saved": "复现线索·原词复现",
           "to the farmers, \"You": "语境线索·邻近取证",
-          "my life": "语境线索·邻近取证"
+          "my life": "语境线索·邻近取证",
+          "don't tell others that we saved": "复现线索·原词复现"
         },
         "explanation": "原题46。圈出空格附近的“to the farmers, \"You；my life”，结合句意、语法和上下文逻辑，可确定选 saved；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -122425,14 +122525,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "comes",
         "clues": [
-          "until it dies",
+          "never lies down until it dies",
           "to this world, it",
           "When it"
         ],
         "clueTypes": {
-          "until it dies": "逻辑线索·时间",
           "to this world, it": "语境线索·邻近取证",
-          "When it": "语境线索·邻近取证"
+          "When it": "语境线索·邻近取证",
+          "never lies down until it dies": "逻辑线索·时间"
         },
         "explanation": "原题16。圈出空格附近的“When it；to this world, it”，结合句意、语法和上下文逻辑，可确定选 comes；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -122723,14 +122823,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "comes",
         "clues": [
-          "until it dies",
+          "never lies down until it dies",
           "to this world it",
           "When it"
         ],
         "clueTypes": {
-          "until it dies": "逻辑线索·时间",
           "to this world it": "语境线索·邻近取证",
-          "When it": "语境线索·邻近取证"
+          "When it": "语境线索·邻近取证",
+          "never lies down until it dies": "逻辑线索·时间"
         },
         "explanation": "原题1。圈出空格附近的“When it；to this world it”，结合句意、语法和上下文逻辑，可确定选 comes；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -123446,14 +123546,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "enjoy",
         "clues": [
-          "like working because we",
+          "doesn't feel like working because we",
           "this job so much",
           "But it doesn't feel"
         ],
         "clueTypes": {
-          "like working because we": "逻辑线索·因果",
           "this job so much": "逻辑线索·因果",
-          "But it doesn't feel": "逻辑线索·转折"
+          "But it doesn't feel": "逻辑线索·转折",
+          "doesn't feel like working because we": "逻辑线索·因果"
         },
         "explanation": "原题22。圈出空格附近的“like working because we；this job so much”，结合句意、语法和上下文逻辑，可确定选 enjoy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -123734,12 +123834,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "face",
         "clues": [
-          "change your face",
+          "can't change your face",
           "collect data about their"
         ],
         "clueTypes": {
-          "change your face": "复现线索·原词复现",
-          "collect data about their": "语境线索·邻近取证"
+          "collect data about their": "语境线索·邻近取证",
+          "can't change your face": "复现线索·原词复现"
         },
         "explanation": "原题7。圈出空格附近的“collect data about their；and what the data”，结合句意、语法和上下文逻辑，可确定选 face；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -124338,12 +124438,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "to weigh it, but",
           "I am so",
-          "enough money to buy"
+          "not have enough money to buy"
         ],
         "clueTypes": {
           "to weigh it, but": "逻辑线索·转折",
           "I am so": "逻辑线索·因果",
-          "enough money to buy": "语境线索·邻近取证"
+          "not have enough money to buy": "语境线索·邻近取证"
         },
         "explanation": "原题33。圈出空格附近的“enough money to buy；to weigh it, but”，结合句意、语法和上下文逻辑，可确定选 anything；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -124982,13 +125082,13 @@ window.BUILTIN_LESSONS = [
         "answer": "lose",
         "clues": [
           "I lost",
-          "hesitation or we may",
+          "without any hesitation or we may",
           "the chance"
         ],
         "clueTypes": {
           "I lost": "复现线索·同场复现",
-          "hesitation or we may": "语境线索·邻近取证",
-          "the chance": "语境线索·邻近取证"
+          "the chance": "语境线索·邻近取证",
+          "without any hesitation or we may": "语境线索·邻近取证"
         },
         "explanation": "原题30。圈出空格附近的“hesitation or we may；the chance”，结合句意、语法和上下文逻辑，可确定选 lose；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -126011,12 +126111,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "threw his baseball",
           "Even if Dad came",
-          "if Dad came back"
+          "if Dad came back",
+          "wouldn't be much fun playing"
         ],
         "clueTypes": {
           "threw his baseball": "复现线索·原词复现",
           "Even if Dad came": "逻辑线索·让步",
-          "if Dad came back": "逻辑线索·条件"
+          "if Dad came back": "逻辑线索·条件",
+          "wouldn't be much fun playing": "语境线索·否定限定"
         },
         "explanation": "原题26。圈出空格附近的“be much fun playing；in the dark”，结合句意、语法和上下文逻辑，可确定选 baseball；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -126059,10 +126161,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "busy",
         "clues": [
-          "why Dad was so"
+          "couldn't understand why Dad was so"
         ],
         "clueTypes": {
-          "why Dad was so": "逻辑线索·因果"
+          "couldn't understand why Dad was so": "逻辑线索·因果"
         },
         "explanation": "原题28。圈出空格附近的“why Dad was so”，结合句意、语法和上下文逻辑，可确定选 busy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -126450,12 +126552,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "expressing",
         "clues": [
-          "a perfect picture, but",
+          "isn't creating a perfect picture, but",
           "what you see in"
         ],
         "clueTypes": {
-          "a perfect picture, but": "逻辑线索·转折",
-          "what you see in": "语境线索·邻近取证"
+          "what you see in": "语境线索·邻近取证",
+          "isn't creating a perfect picture, but": "逻辑线索·转折"
         },
         "explanation": "原题22。圈出空格附近的“a perfect picture, but；what you see in”，结合句意、语法和上下文逻辑，可确定选 expressing；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -126518,13 +126620,13 @@ window.BUILTIN_LESSONS = [
         "answer": "anybody",
         "clues": [
           "but because I discovered",
-          "because I learned to",
+          "not because I learned to",
           "that artists can be"
         ],
         "clueTypes": {
           "but because I discovered": "逻辑线索·转折",
-          "because I learned to": "逻辑线索·因果",
-          "that artists can be": "语境线索·邻近取证"
+          "that artists can be": "语境线索·邻近取证",
+          "not because I learned to": "逻辑线索·因果"
         },
         "explanation": "原题25。圈出空格附近的“that artists can be；and art can be”，结合句意、语法和上下文逻辑，可确定选 anybody；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -126976,11 +127078,11 @@ window.BUILTIN_LESSONS = [
         "answer": "difference",
         "clues": [
           "in someone's life",
-          "enough to make a"
+          "wasn't enough to make a"
         ],
         "clueTypes": {
           "in someone's life": "语境线索·邻近取证",
-          "enough to make a": "语境线索·邻近取证"
+          "wasn't enough to make a": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“enough to make a；in someone's life”，结合句意、语法和上下文逻辑，可确定选 difference；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -127119,14 +127221,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "counts",
         "clues": [
-          "you have, but",
+          "not how much you have, but",
           "is not how much",
           "What truly"
         ],
         "clueTypes": {
-          "you have, but": "逻辑线索·转折",
           "is not how much": "语境线索·邻近取证",
-          "What truly": "语境线索·邻近取证"
+          "What truly": "语境线索·邻近取证",
+          "not how much you have, but": "逻辑线索·转折"
         },
         "explanation": "原题25。圈出空格附近的“What truly；is not how much”，结合句意、语法和上下文逻辑，可确定选 counts；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -127224,11 +127326,11 @@ window.BUILTIN_LESSONS = [
         "answer": "survive",
         "clues": [
           "because of human activities",
-          "for these animals to"
+          "not easy for these animals to"
         ],
         "clueTypes": {
           "because of human activities": "逻辑线索·因果",
-          "for these animals to": "语境线索·邻近取证"
+          "not easy for these animals to": "语境线索·邻近取证"
         },
         "explanation": "原题16。圈出空格附近的“for these animals to；because of human activities”，结合句意、语法和上下文逻辑，可确定选 survive；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -127294,12 +127396,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "are old enough",
           "so we had to",
-          "to feed themselves, so"
+          "to feed themselves, so",
+          "not big"
         ],
         "clueTypes": {
           "are old enough": "复现线索·原词复现",
           "so we had to": "逻辑线索·因果",
-          "to feed themselves, so": "语境线索·邻近取证"
+          "to feed themselves, so": "语境线索·邻近取证",
+          "not big": "语境线索·否定限定"
         },
         "explanation": "原题19。圈出空格附近的“pandas were not big；to feed themselves, so”，结合句意、语法和上下文逻辑，可确定选 enough；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -127836,12 +127940,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "die out",
         "clues": [
-          "until about 30 years ago",
+          "not until about 30 years ago",
           "the shoes began to"
         ],
         "clueTypes": {
-          "until about 30 years ago": "逻辑线索·时间",
-          "the shoes began to": "语境线索·邻近取证"
+          "the shoes began to": "语境线索·邻近取证",
+          "not until about 30 years ago": "逻辑线索·时间"
         },
         "explanation": "原题21。圈出空格附近的“the shoes began to”，结合句意、语法和上下文逻辑，可确定选 die out；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -127975,13 +128079,13 @@ window.BUILTIN_LESSONS = [
         "answer": "beautiful",
         "clues": [
           "But her hobby for",
-          "until 2000, when she found",
+          "not begin until 2000, when she found",
           "pair at a Spring"
         ],
         "clueTypes": {
           "But her hobby for": "逻辑线索·转折",
-          "until 2000, when she found": "逻辑线索·时间",
-          "pair at a Spring": "语境线索·邻近取证"
+          "pair at a Spring": "语境线索·邻近取证",
+          "not begin until 2000, when she found": "逻辑线索·时间"
         },
         "explanation": "原题27。圈出空格附近的“when she found a；pair at a Spring”，结合句意、语法和上下文逻辑，可确定选 beautiful；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -129188,12 +129292,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "the screen at first",
           "painted the puppet to look",
-          "shadow that drew his eyes"
+          "shadow that drew his eyes",
+          "not even"
         ],
         "clueTypes": {
           "the screen at first": "逻辑线索·时间",
           "painted the puppet to look": "复现线索·同场复现",
-          "shadow that drew his eyes": "复现线索·同场复现"
+          "shadow that drew his eyes": "复现线索·同场复现",
+          "not even": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“king did not even；the screen at first”，结合句意、语法和上下文逻辑，可确定选 notice；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -130176,11 +130282,11 @@ window.BUILTIN_LESSONS = [
         "answer": "person",
         "clues": [
           "who holds the needle",
-          "just cloth, but the"
+          "not just cloth, but the"
         ],
         "clueTypes": {
           "who holds the needle": "语境线索·邻近取证",
-          "just cloth, but the": "语境线索·邻近取证"
+          "not just cloth, but the": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“just cloth, but the；who holds the needle”，结合句意、语法和上下文逻辑，可确定选 person；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -130885,13 +130991,13 @@ window.BUILTIN_LESSONS = [
         "answer": "recorded",
         "clues": [
           "But it was not",
-          "until the Northern Song",
+          "not until the Northern Song",
           "that shadow play was"
         ],
         "clueTypes": {
           "But it was not": "逻辑线索·转折",
-          "until the Northern Song": "逻辑线索·时间",
-          "that shadow play was": "语境线索·邻近取证"
+          "that shadow play was": "语境线索·邻近取证",
+          "not until the Northern Song": "逻辑线索·时间"
         },
         "explanation": "原题17。圈出空格附近的“that shadow play was；in books”，结合句意、语法和上下文逻辑，可确定选 recorded；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -131818,13 +131924,13 @@ window.BUILTIN_LESSONS = [
         "answer": "disappeared",
         "clues": [
           "no one",
-          "notice those words suddenly",
+          "no one would notice those words suddenly",
           "few days, everyone was angry"
         ],
         "clueTypes": {
           "no one": "情感线索·情感一致",
-          "notice those words suddenly": "逻辑线索·时间",
-          "few days, everyone was angry": "情感线索·情感一致"
+          "few days, everyone was angry": "情感线索·情感一致",
+          "no one would notice those words suddenly": "逻辑线索·时间"
         },
         "explanation": "原题18。圈出空格附近的“notice those words suddenly”，结合句意、语法和上下文逻辑，可确定选 disappeared；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -132263,11 +132369,11 @@ window.BUILTIN_LESSONS = [
         "answer": "sad",
         "clues": [
           "goodbye, I was so",
-          "been away from home alone"
+          "never been away from home alone"
         ],
         "clueTypes": {
           "goodbye, I was so": "逻辑线索·因果",
-          "been away from home alone": "复现线索·同场复现"
+          "never been away from home alone": "复现线索·同场复现"
         },
         "explanation": "原题24。圈出空格附近的“goodbye, I was so；to leave that I”，结合句意、语法和上下文逻辑，可确定选 sad；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -132492,12 +132598,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "no one",
           "the bad things you've gone",
-          "Our problems"
+          "Our problems",
+          "Don't"
         ],
         "clueTypes": {
           "no one": "情感线索·情感一致",
           "the bad things you've gone": "情感线索·情感一致",
-          "Our problems": "情感线索·情感一致"
+          "Our problems": "情感线索·情感一致",
+          "Don't": "语境线索·否定限定"
         },
         "explanation": "原题21。圈出空格附近的“Don't”，结合句意、语法和上下文逻辑，可确定选 worry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -133999,13 +134107,13 @@ window.BUILTIN_LESSONS = [
         "answer": "Internet",
         "clues": [
           "using the Internet",
-          "idea about life without",
+          "no idea about life without",
           "or a mobile phone"
         ],
         "clueTypes": {
           "using the Internet": "复现线索·原词复现",
-          "idea about life without": "语境线索·邻近取证",
-          "or a mobile phone": "语境线索·邻近取证"
+          "or a mobile phone": "语境线索·邻近取证",
+          "no idea about life without": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“idea about life without；or a mobile phone”，结合句意、语法和上下文逻辑，可确定选 Internet；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -135078,12 +135186,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "But no matter what",
           "encourage students to be",
-          "they look like, they"
+          "no matter what they look like, they"
         ],
         "clueTypes": {
           "But no matter what": "逻辑线索·转折",
           "encourage students to be": "语境线索·邻近取证",
-          "they look like, they": "语境线索·邻近取证"
+          "no matter what they look like, they": "逻辑线索·让步"
         },
         "explanation": "原题35。圈出空格附近的“they look like, they；encourage students to be”，结合句意、语法和上下文逻辑，可确定选 should；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -136178,14 +136286,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "know more about",
         "clues": [
-          "students to know",
+          "not encourage students to know",
           "After that, feeling",
           "feeling the need to"
         ],
         "clueTypes": {
-          "students to know": "复现线索·原词复现",
           "After that, feeling": "逻辑线索·时间",
-          "feeling the need to": "语境线索·邻近取证"
+          "feeling the need to": "语境线索·邻近取证",
+          "not encourage students to know": "复现线索·原词复现"
         },
         "explanation": "原题20。圈出空格附近的“feeling the need to；it, I decided to”，结合句意、语法和上下文逻辑，可确定选 know more about；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -136408,10 +136516,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "believe",
         "clues": [
-          "so surprised that he"
+          "so surprised that he",
+          "couldn't"
         ],
         "clueTypes": {
-          "so surprised that he": "逻辑线索·因果"
+          "so surprised that he": "逻辑线索·因果",
+          "couldn't": "语境线索·否定限定"
         },
         "explanation": "原题32。圈出空格附近的“surprised that he couldn't；what he heard”，结合句意、语法和上下文逻辑，可确定选 believe；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -136594,14 +136704,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "fruit",
         "clues": [
-          "grow any fruit",
+          "won't grow any fruit",
           "would we harvest the",
           "of life"
         ],
         "clueTypes": {
-          "grow any fruit": "复现线索·原词复现",
           "would we harvest the": "语境线索·邻近取证",
-          "of life": "语境线索·邻近取证"
+          "of life": "语境线索·邻近取证",
+          "won't grow any fruit": "复现线索·原词复现"
         },
         "explanation": "原题40。圈出空格附近的“would we harvest the；of life”，结合句意、语法和上下文逻辑，可确定选 fruit；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -137075,12 +137185,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "cute",
         "clues": [
-          "any other puppies as",
+          "hardly see any other puppies as",
           "as this dog, shaking"
         ],
         "clueTypes": {
-          "any other puppies as": "语境线索·邻近取证",
-          "as this dog, shaking": "语境线索·邻近取证"
+          "as this dog, shaking": "语境线索·邻近取证",
+          "hardly see any other puppies as": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“any other puppies as；as this dog, shaking”，结合句意、语法和上下文逻辑，可确定选 cute；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -137329,10 +137439,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "agree",
         "clues": [
-          "at first"
+          "at first",
+          "didn't"
         ],
         "clueTypes": {
-          "at first": "逻辑线索·时间"
+          "at first": "逻辑线索·时间",
+          "didn't": "语境线索·否定限定"
         },
         "explanation": "原题18。圈出空格附近的“about it, they didn't；at first”，结合句意、语法和上下文逻辑，可确定选 agree；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -138829,12 +138941,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "wished she could easily talk",
           "now,\" all her friends told",
-          "Nicole's mum asked"
+          "Nicole's mum asked",
+          "didn't like her"
         ],
         "clueTypes": {
           "wished she could easily talk": "复现线索·同场复现",
           "now,\" all her friends told": "复现线索·同场复现",
-          "Nicole's mum asked": "复现线索·同场复现"
+          "Nicole's mum asked": "复现线索·同场复现",
+          "didn't like her": "语境线索·否定限定"
         },
         "explanation": "原题23。圈出空格附近的“Nicole didn't like her”，结合句意、语法和上下文逻辑，可确定选 voice；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -138896,14 +139010,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "looked at",
         "clues": [
-          "how she looked",
+          "didn't like how she looked",
           "to the playground, she",
           "all the people around"
         ],
         "clueTypes": {
-          "how she looked": "复现线索·原词复现",
           "to the playground, she": "语境线索·邻近取证",
-          "all the people around": "语境线索·邻近取证"
+          "all the people around": "语境线索·邻近取证",
+          "didn't like how she looked": "复现线索·原词复现"
         },
         "explanation": "原题26。圈出空格附近的“to the playground, she；all the people around”，结合句意、语法和上下文逻辑，可确定选 looked at；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -139573,11 +139687,13 @@ window.BUILTIN_LESSONS = [
         "answer": "patient",
         "clues": [
           "he was now abandoned, waiting",
-          "living-room door would calm"
+          "living-room door would calm",
+          "not being"
         ],
         "clueTypes": {
           "he was now abandoned, waiting": "复现线索·同场复现",
-          "living-room door would calm": "复现线索·同场复现"
+          "living-room door would calm": "复现线索·同场复现",
+          "not being": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“For not being；enough, he was now”，结合句意、语法和上下文逻辑，可确定选 patient；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -139595,10 +139711,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "care",
         "clues": [
-          "so good-looking bathroom"
+          "not so good-looking bathroom"
         ],
         "clueTypes": {
-          "so good-looking bathroom": "逻辑线索·因果"
+          "not so good-looking bathroom": "逻辑线索·因果"
         },
         "explanation": "原题25。圈出空格附近的“treating him with greater；than before”，结合句意、语法和上下文逻辑，可确定选 care；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -140043,10 +140159,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "hurt",
         "clues": [
-          "believe the lion will"
+          "don't believe the lion will"
         ],
         "clueTypes": {
-          "believe the lion will": "语境线索·邻近取证"
+          "don't believe the lion will": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“believe the lion will”，结合句意、语法和上下文逻辑，可确定选 hurt；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -141376,12 +141492,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "connects",
         "clues": [
-          "young people, so he",
+          "couldn't attract young people, so he",
           "new stories with the"
         ],
         "clueTypes": {
-          "young people, so he": "逻辑线索·因果",
-          "new stories with the": "语境线索·邻近取证"
+          "new stories with the": "语境线索·邻近取证",
+          "couldn't attract young people, so he": "逻辑线索·因果"
         },
         "explanation": "原题21。圈出空格附近的“young people, so he；new stories with the”，结合句意、语法和上下文逻辑，可确定选 connects；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -141422,14 +141538,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "characters",
         "clues": [
-          "the cartoon characters",
+          "not show them the cartoon characters",
           "together with the modern",
           "Popular Chinese cartoon"
         ],
         "clueTypes": {
-          "the cartoon characters": "复现线索·原词复现",
           "together with the modern": "语境线索·邻近取证",
-          "Popular Chinese cartoon": "语境线索·邻近取证"
+          "Popular Chinese cartoon": "语境线索·邻近取证",
+          "not show them the cartoon characters": "复现线索·原词复现"
         },
         "explanation": "原题23。圈出空格附近的“Popular Chinese cartoon；together with the modern”，结合句意、语法和上下文逻辑，可确定选 characters；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -141616,12 +141732,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "pictures and talked",
           "afraid to speak,\" Emma said",
-          "Mia asked"
+          "Mia asked",
+          "seldom"
         ],
         "clueTypes": {
           "pictures and talked": "复现线索·原词复现",
           "afraid to speak,\" Emma said": "复现线索·同场复现",
-          "Mia asked": "复现线索·同场复现"
+          "Mia asked": "复现线索·同场复现",
+          "seldom": "语境线索·否定限定"
         },
         "explanation": "原题18。圈出空格附近的“learned that Emma seldom；in class”，结合句意、语法和上下文逻辑，可确定选 talked；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -142017,12 +142135,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "been much of a problem",
           "my head of how painful",
-          "get much better"
+          "didn't get much better"
         ],
         "clueTypes": {
           "been much of a problem": "复现线索·同场复现",
           "my head of how painful": "复现线索·同场复现",
-          "get much better": "复现线索·反义词复现"
+          "didn't get much better": "复现线索·反义词复现"
         },
         "explanation": "原题22。圈出空格附近的“in college, things got”，结合句意、语法和上下文逻辑，可确定选 worse；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -142177,12 +142295,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "handsome",
         "clues": [
-          "only gentle but also",
+          "not only gentle but also",
           "the Western Han"
         ],
         "clueTypes": {
-          "only gentle but also": "逻辑线索·转折",
-          "the Western Han": "复现线索·派生词复现"
+          "the Western Han": "复现线索·派生词复现",
+          "not only gentle but also": "逻辑线索·并列"
         },
         "explanation": "原题16。圈出空格附近的“only gentle but also”，结合句意、语法和上下文逻辑，可确定选 handsome；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -142799,11 +142917,13 @@ window.BUILTIN_LESSONS = [
         "answer": "exciting",
         "clues": [
           "get so excited",
-          "challenges, it was an amazing"
+          "challenges, it was an amazing",
+          "aren't always"
         ],
         "clueTypes": {
           "get so excited": "复现线索·派生词复现",
-          "challenges, it was an amazing": "复现线索·同场复现"
+          "challenges, it was an amazing": "复现线索·同场复现",
+          "aren't always": "语境线索·否定限定"
         },
         "explanation": "原题12。圈出空格附近的“animal center aren't always”，结合句意、语法和上下文逻辑，可确定选 exciting；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -143265,13 +143385,13 @@ window.BUILTIN_LESSONS = [
         "answer": "safe",
         "clues": [
           "but simply because Lisa's",
-          "because anything fun had",
+          "wasn't because anything fun had",
           "made her feel"
         ],
         "clueTypes": {
           "but simply because Lisa's": "逻辑线索·转折",
-          "because anything fun had": "逻辑线索·因果",
-          "made her feel": "语境线索·邻近取证"
+          "made her feel": "语境线索·邻近取证",
+          "wasn't because anything fun had": "逻辑线索·因果"
         },
         "explanation": "原题19。圈出空格附近的“made her feel”，结合句意、语法和上下文逻辑，可确定选 safe；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -143724,12 +143844,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "quickly",
         "clues": [
-          "themselves after they got free",
+          "didn't leave by themselves after they got free",
           "Those dolphins needed help"
         ],
         "clueTypes": {
-          "themselves after they got free": "复现线索·同场复现",
-          "Those dolphins needed help": "语境线索·邻近取证"
+          "Those dolphins needed help": "语境线索·邻近取证",
+          "didn't leave by themselves after they got free": "复现线索·同场复现"
         },
         "explanation": "原题18。圈出空格附近的“Those dolphins needed help”，结合句意、语法和上下文逻辑，可确定选 quickly；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -146567,14 +146687,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "quiet",
         "clues": [
-          "good things or just care",
+          "Don't ignore (忽视) the good things or just care",
           "Each student tried",
           "reading, the class was"
         ],
         "clueTypes": {
-          "good things or just care": "情感线索·情感一致",
           "Each student tried": "情感线索·情感一致",
-          "reading, the class was": "语境线索·邻近取证"
+          "reading, the class was": "语境线索·邻近取证",
+          "Don't ignore (忽视) the good things or just care": "情感线索·情感一致"
         },
         "explanation": "原题20。圈出空格附近的“reading, the class was”，结合句意、语法和上下文逻辑，可确定选 quiet；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -146815,11 +146935,11 @@ window.BUILTIN_LESSONS = [
         "answer": "when",
         "clues": [
           "I was in middle school",
-          "but remember what happened"
+          "can't help but remember what happened"
         ],
         "clueTypes": {
           "I was in middle school": "逻辑线索·时间",
-          "but remember what happened": "逻辑线索·转折"
+          "can't help but remember what happened": "逻辑线索·转折"
         },
         "explanation": "原题18。圈出空格附近的“but remember what happened；I was in middle”，结合句意、语法和上下文逻辑，可确定选 when；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -147215,10 +147335,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "humour",
         "clues": [
-          "the same sense of"
+          "Not everyone has the same sense of"
         ],
         "clueTypes": {
-          "the same sense of": "语境线索·邻近取证"
+          "Not everyone has the same sense of": "语境线索·邻近取证"
         },
         "explanation": "原题22。圈出空格附近的“the same sense of”，结合句意、语法和上下文逻辑，可确定选 humour；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -147780,14 +147900,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "ill",
         "clues": [
-          "so sure what to",
+          "not so sure what to",
           "Well, my mom was",
           "and I'm not so"
         ],
         "clueTypes": {
-          "so sure what to": "逻辑线索·因果",
           "Well, my mom was": "语境线索·邻近取证",
-          "and I'm not so": "语境线索·邻近取证"
+          "and I'm not so": "语境线索·邻近取证",
+          "not so sure what to": "逻辑线索·因果"
         },
         "explanation": "原题21。圈出空格附近的“Well, my mom was；and I'm not so”，结合句意、语法和上下文逻辑，可确定选 ill；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -148018,14 +148138,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "money",
         "clues": [
-          "them for money",
+          "shouldn't ask them for money",
           "said, \"It's too much",
           "for me"
         ],
         "clueTypes": {
-          "them for money": "复现线索·原词复现",
           "said, \"It's too much": "语境线索·邻近取证",
-          "for me": "语境线索·邻近取证"
+          "for me": "语境线索·邻近取证",
+          "shouldn't ask them for money": "复现线索·原词复现"
         },
         "explanation": "原题18。圈出空格附近的“said, \"It's too much；for me”，结合句意、语法和上下文逻辑，可确定选 money；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -149189,14 +149309,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "treasure",
         "clues": [
-          "toys, but also a",
+          "not only fun toys, but also a",
           "ancient times, it was believed",
           "kite-flying is an important"
         ],
         "clueTypes": {
-          "toys, but also a": "逻辑线索·转折",
           "ancient times, it was believed": "情感线索·情感一致",
-          "kite-flying is an important": "复现线索·同场复现"
+          "kite-flying is an important": "复现线索·同场复现",
+          "not only fun toys, but also a": "逻辑线索·并列"
         },
         "explanation": "原题11。圈出空格附近的“toys, but also a；of Chinese traditional culture”，结合句意、语法和上下文逻辑，可确定选 treasure；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -150544,12 +150664,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "body language",
         "clues": [
-          "the same language",
+          "not speak the same language",
           "the musicians through his"
         ],
         "clueTypes": {
-          "the same language": "复现线索·原词复现",
-          "the musicians through his": "语境线索·邻近取证"
+          "the musicians through his": "语境线索·邻近取证",
+          "not speak the same language": "复现线索·原词复现"
         },
         "explanation": "原题18。圈出空格附近的“the musicians through his”，结合句意、语法和上下文逻辑，可确定选 body language；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -150757,13 +150877,13 @@ window.BUILTIN_LESSONS = [
         "answer": "encouraged",
         "clues": [
           "But my coach",
-          "until you try",
+          "never know until you try",
           "me, \"You never know"
         ],
         "clueTypes": {
           "But my coach": "逻辑线索·转折",
-          "until you try": "逻辑线索·时间",
-          "me, \"You never know": "语境线索·邻近取证"
+          "me, \"You never know": "语境线索·邻近取证",
+          "never know until you try": "逻辑线索·时间"
         },
         "explanation": "原题19。圈出空格附近的“But my coach；me, \"You never know”，结合句意、语法和上下文逻辑，可确定选 encouraged；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -155902,11 +156022,11 @@ window.BUILTIN_LESSONS = [
         "answer": "wet",
         "clues": [
           "But we were unable",
-          "fire, as everything was"
+          "unable to light the fire, as everything was"
         ],
         "clueTypes": {
           "But we were unable": "逻辑线索·转折",
-          "fire, as everything was": "语境线索·邻近取证"
+          "unable to light the fire, as everything was": "语境线索·邻近取证"
         },
         "explanation": "原题23。圈出空格附近的“fire, as everything was”，结合句意、语法和上下文逻辑，可确定选 wet；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -155949,10 +156069,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "successful",
         "clues": [
-          "but we know each"
+          "but we know each",
+          "not be very"
         ],
         "clueTypes": {
-          "but we know each": "逻辑线索·转折"
+          "but we know each": "逻辑线索·转折",
+          "not be very": "语境线索·否定限定"
         },
         "explanation": "原题25。圈出空格附近的“may not be very；but we know each”，结合句意、语法和上下文逻辑，可确定选 successful；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -156080,13 +156202,13 @@ window.BUILTIN_LESSONS = [
         "answer": "policeman",
         "clues": [
           "However, one popular online",
-          "only the police",
+          "not only the police",
           "taken away by the"
         ],
         "clueTypes": {
           "However, one popular online": "逻辑线索·转折",
-          "only the police": "复现线索·派生词复现",
-          "taken away by the": "语境线索·邻近取证"
+          "taken away by the": "语境线索·邻近取证",
+          "not only the police": "逻辑线索·并列"
         },
         "explanation": "原题18。圈出空格附近的“taken away by the”，结合句意、语法和上下文逻辑，可确定选 policeman；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -156175,10 +156297,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "find out",
         "clues": [
-          "if you have posted"
+          "if you have posted",
+          "not only the police may"
         ],
         "clueTypes": {
-          "if you have posted": "逻辑线索·条件"
+          "if you have posted": "逻辑线索·条件",
+          "not only the police may": "逻辑线索·并列"
         },
         "explanation": "原题22。圈出空格附近的“only the police may”，结合句意、语法和上下文逻辑，可确定选 find out；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -156492,11 +156616,11 @@ window.BUILTIN_LESSONS = [
         "answer": "cold",
         "clues": [
           "in winter or hot",
-          "up no matter how"
+          "never gave up no matter how"
         ],
         "clueTypes": {
           "in winter or hot": "复现线索·反义词复现",
-          "up no matter how": "语境线索·邻近取证"
+          "never gave up no matter how": "语境线索·邻近取证"
         },
         "explanation": "原题23。圈出空格附近的“up no matter how；in winter or hot”，结合句意、语法和上下文逻辑，可确定选 cold；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -156668,14 +156792,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "loved",
         "clues": [
-          "in China, but also",
+          "not only popular in China, but also",
           "He loved",
           "by many foreigners"
         ],
         "clueTypes": {
-          "in China, but also": "逻辑线索·转折",
           "He loved": "复现线索·原词复现",
-          "by many foreigners": "语境线索·邻近取证"
+          "by many foreigners": "语境线索·邻近取证",
+          "not only popular in China, but also": "逻辑线索·并列"
         },
         "explanation": "原题18。圈出空格附近的“in China, but also；by many foreigners”，结合句意、语法和上下文逻辑，可确定选 loved；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -157516,11 +157640,11 @@ window.BUILTIN_LESSONS = [
         "answer": "language",
         "clues": [
           "but he does his",
-          "much about the Indian"
+          "doesn't know much about the Indian"
         ],
         "clueTypes": {
           "but he does his": "逻辑线索·转折",
-          "much about the Indian": "语境线索·邻近取证"
+          "doesn't know much about the Indian": "语境线索·邻近取证"
         },
         "explanation": "原题16。圈出空格附近的“much about the Indian；but he does his”，结合句意、语法和上下文逻辑，可确定选 language；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -158138,12 +158262,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "I was worried",
           "when you saw him",
-          "know he had a"
+          "wouldn't know he had a"
         ],
         "clueTypes": {
           "I was worried": "情感线索·情感一致",
           "when you saw him": "语境线索·邻近取证",
-          "know he had a": "语境线索·邻近取证"
+          "wouldn't know he had a": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“know he had a；when you saw him”，结合句意、语法和上下文逻辑，可确定选 problem；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -160322,13 +160446,13 @@ window.BUILTIN_LESSONS = [
         "answer": "trouble",
         "clues": [
           "hard work",
-          "any money for their hard",
+          "didn't ask for any money for their hard",
           "Rita often got tired"
         ],
         "clueTypes": {
           "hard work": "情感线索·情感一致",
-          "any money for their hard": "复现线索·同场复现",
-          "Rita often got tired": "情感线索·情感一致"
+          "Rita often got tired": "情感线索·情感一致",
+          "didn't ask for any money for their hard": "复现线索·同场复现"
         },
         "explanation": "原题17。圈出空格附近的“money and got into”，结合句意、语法和上下文逻辑，可确定选 trouble；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -160597,12 +160721,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "improvement",
         "clues": [
-          "give up, he can achieve",
+          "doesn't give up, he can achieve",
           "and I smile with pride"
         ],
         "clueTypes": {
-          "give up, he can achieve": "复现线索·同场复现",
-          "and I smile with pride": "复现线索·同场复现"
+          "and I smile with pride": "复现线索·同场复现",
+          "doesn't give up, he can achieve": "复现线索·同场复现"
         },
         "explanation": "原题26。圈出空格附近的“always be room for”，结合句意、语法和上下文逻辑，可确定选 improvement；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -160622,12 +160746,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "again and again",
           "was the hard",
-          "give up"
+          "doesn't give up"
         ],
         "clueTypes": {
           "again and again": "情感线索·情感一致",
           "was the hard": "复现线索·原词复现",
-          "give up": "情感线索·情感一致"
+          "doesn't give up": "情感线索·情感一致"
         },
         "explanation": "原题27。圈出空格附近的“to take or how；it was going to”，结合句意、语法和上下文逻辑，可确定选 hard；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -160646,13 +160770,13 @@ window.BUILTIN_LESSONS = [
         "answer": "successful",
         "clues": [
           "the two years, I learned",
-          "give up, he can achieve",
+          "doesn't give up, he can achieve",
           "and I smile with pride"
         ],
         "clueTypes": {
           "the two years, I learned": "情感线索·情感一致",
-          "give up, he can achieve": "复现线索·同场复现",
-          "and I smile with pride": "复现线索·同场复现"
+          "and I smile with pride": "复现线索·同场复现",
+          "doesn't give up, he can achieve": "复现线索·同场复现"
         },
         "explanation": "原题28。圈出空格附近的“book was the hard”，结合句意、语法和上下文逻辑，可确定选 successful；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -161067,14 +161191,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "shoes",
         "clues": [
-          "this, selling shoes",
+          "wasn't born like this, selling shoes",
           "and I just smiled",
           "man came to sell"
         ],
         "clueTypes": {
-          "this, selling shoes": "复现线索·原词复现",
           "and I just smiled": "语境线索·邻近取证",
-          "man came to sell": "语境线索·邻近取证"
+          "man came to sell": "语境线索·邻近取证",
+          "wasn't born like this, selling shoes": "复现线索·原词复现"
         },
         "explanation": "原题26。圈出空格附近的“man came to sell；and I just smiled”，结合句意、语法和上下文逻辑，可确定选 shoes；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -161093,13 +161217,13 @@ window.BUILTIN_LESSONS = [
         "answer": "over",
         "clues": [
           "because of my smile",
-          "if it was because",
+          "didn't know if it was because",
           "stood beside me and"
         ],
         "clueTypes": {
           "because of my smile": "逻辑线索·因果",
-          "if it was because": "逻辑线索·条件",
-          "stood beside me and": "语境线索·邻近取证"
+          "stood beside me and": "语境线索·邻近取证",
+          "didn't know if it was because": "逻辑线索·条件"
         },
         "explanation": "原题27。圈出空格附近的“the young man came；stood beside me and”，结合句意、语法和上下文逻辑，可确定选 over；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -161265,14 +161389,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "listen",
         "clues": [
-          "anybody to listen",
+          "isn't anybody to listen",
           "him and listened",
           "one who listens"
         ],
         "clueTypes": {
-          "anybody to listen": "复现线索·原词复现",
           "him and listened": "复现线索·派生词复现",
-          "one who listens": "复现线索·派生词复现"
+          "one who listens": "复现线索·派生词复现",
+          "isn't anybody to listen": "复现线索·原词复现"
         },
         "explanation": "原题34。圈出空格附近的“spare my time to；to them”，结合句意、语法和上下文逻辑，可确定选 listen；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -161428,13 +161552,13 @@ window.BUILTIN_LESSONS = [
         "answer": "busy",
         "clues": [
           "Because she was",
-          "took a bus",
+          "never took a bus",
           "she had no time"
         ],
         "clueTypes": {
           "Because she was": "逻辑线索·因果",
-          "took a bus": "复现线索·派生词复现",
-          "she had no time": "语境线索·邻近取证"
+          "she had no time": "语境线索·邻近取证",
+          "never took a bus": "复现线索·派生词复现"
         },
         "explanation": "原题18。圈出空格附近的“Because she was；she had no time”，结合句意、语法和上下文逻辑，可确定选 busy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -161594,12 +161718,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "opposite",
         "clues": [
-          "one sat opposite",
-          "seats with the man"
+          "No one sat opposite",
+          "didn't you exchange seats with the man"
         ],
         "clueTypes": {
-          "one sat opposite": "复现线索·原词复现",
-          "seats with the man": "语境线索·邻近取证"
+          "No one sat opposite": "复现线索·原词复现",
+          "didn't you exchange seats with the man": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“seats with the man”，结合句意、语法和上下文逻辑，可确定选 opposite；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -161732,13 +161856,13 @@ window.BUILTIN_LESSONS = [
         "answer": "save",
         "clues": [
           "and she saved",
-          "one knew how to",
+          "No one knew how to",
           "the girl"
         ],
         "clueTypes": {
           "and she saved": "复现线索·派生词复现",
-          "one knew how to": "语境线索·邻近取证",
-          "the girl": "语境线索·邻近取证"
+          "the girl": "语境线索·邻近取证",
+          "No one knew how to": "语境线索·邻近取证"
         },
         "explanation": "原题18。圈出空格附近的“one knew how to；the girl”，结合句意、语法和上下文逻辑，可确定选 save；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -163008,12 +163132,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "because of your weight",
           "you ever thought about losing",
-          "about getting illnesses because"
+          "about getting illnesses because",
+          "Aren't you"
         ],
         "clueTypes": {
           "because of your weight": "逻辑线索·因果",
           "you ever thought about losing": "情感线索·情感一致",
-          "about getting illnesses because": "语境线索·邻近取证"
+          "about getting illnesses because": "语境线索·邻近取证",
+          "Aren't you": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“Aren't you；about getting illnesses because”，结合句意、语法和上下文逻辑，可确定选 worried；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -164410,14 +164536,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "tree",
         "clues": [
-          "up the tree",
+          "never climb up the tree",
           "Finally, the hippo",
           "the river, climb the"
         ],
         "clueTypes": {
-          "up the tree": "复现线索·原词复现",
           "Finally, the hippo": "逻辑线索·时间",
-          "the river, climb the": "语境线索·邻近取证"
+          "the river, climb the": "语境线索·邻近取证",
+          "never climb up the tree": "复现线索·原词复现"
         },
         "explanation": "原题19。圈出空格附近的“the river, climb the；and start singing”，结合句意、语法和上下文逻辑，可确定选 tree；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -164820,11 +164946,11 @@ window.BUILTIN_LESSONS = [
         "answer": "send",
         "clues": [
           "messages through Beidou satellites",
-          "mobile networks, people can"
+          "without mobile networks, people can"
         ],
         "clueTypes": {
           "messages through Beidou satellites": "语境线索·邻近取证",
-          "mobile networks, people can": "语境线索·邻近取证"
+          "without mobile networks, people can": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“mobile networks, people can；messages through Beidou satellites”，结合句意、语法和上下文逻辑，可确定选 send；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -165115,13 +165241,13 @@ window.BUILTIN_LESSONS = [
         "answer": "loved",
         "clues": [
           "mother also loved",
-          "that both my parents",
+          "No wonder (怪不得) that both my parents",
           "it even more than"
         ],
         "clueTypes": {
           "mother also loved": "复现线索·原词复现",
-          "that both my parents": "语境线索·邻近取证",
-          "it even more than": "语境线索·邻近取证"
+          "it even more than": "语境线索·邻近取证",
+          "No wonder (怪不得) that both my parents": "语境线索·邻近取证"
         },
         "explanation": "原题24。圈出空格附近的“that both my parents；it even more than”，结合句意、语法和上下文逻辑，可确定选 loved；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -166297,10 +166423,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "home",
         "clues": [
-          "computer or network at"
+          "not have a computer or network at"
         ],
         "clueTypes": {
-          "computer or network at": "语境线索·邻近取证"
+          "not have a computer or network at": "语境线索·邻近取证"
         },
         "explanation": "原题24。圈出空格附近的“computer or network at”，结合句意、语法和上下文逻辑，可确定选 home；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -167752,12 +167878,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "donkey a lesson",
           "The donkey learned a",
-          "it again after"
+          "didn't do it again after"
         ],
         "clueTypes": {
           "donkey a lesson": "复现线索·原词复现",
           "The donkey learned a": "复现线索·同场复现",
-          "it again after": "逻辑线索·时间"
+          "didn't do it again after": "逻辑线索·时间"
         },
         "explanation": "原题23。圈出空格附近的“The donkey learned a；and he didn't do”，结合句意、语法和上下文逻辑，可确定选 lesson；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -167931,12 +168057,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "the difficult words, but",
           "I could understand",
-          "improved quickly, and I became"
+          "improved quickly, and I became",
+          "hardly"
         ],
         "clueTypes": {
           "the difficult words, but": "逻辑线索·转折",
           "I could understand": "复现线索·原词复现",
-          "improved quickly, and I became": "复现线索·同场复现"
+          "improved quickly, and I became": "复现线索·同场复现",
+          "hardly": "语境线索·否定限定"
         },
         "explanation": "原题13。圈出空格附近的“first, I could hardly；the difficult words, but”，结合句意、语法和上下文逻辑，可确定选 understand；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -168205,14 +168333,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "cat",
         "clues": [
-          "that this cat",
+          "no idea that this cat",
           "as soon as you",
           "talking about this lovely"
         ],
         "clueTypes": {
-          "that this cat": "复现线索·原词复现",
           "as soon as you": "逻辑线索·时间",
-          "talking about this lovely": "语境线索·邻近取证"
+          "talking about this lovely": "语境线索·邻近取证",
+          "no idea that this cat": "复现线索·原词复现"
         },
         "explanation": "原题12。圈出空格附近的“talking about this lovely；as soon as you”，结合句意、语法和上下文逻辑，可确定选 cat；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -168574,12 +168702,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "care home first",
           "first, they usually feel",
-          "well or feels"
+          "can't sleep well or feels"
         ],
         "clueTypes": {
           "care home first": "逻辑线索·时间",
           "first, they usually feel": "语境线索·邻近取证",
-          "well or feels": "复现线索·上下义词复现"
+          "can't sleep well or feels": "复现线索·上下义词复现"
         },
         "explanation": "原题20。圈出空格附近的“first, they usually feel”，结合句意、语法和上下文逻辑，可确定选 lonely；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -169854,13 +169982,13 @@ window.BUILTIN_LESSONS = [
         "answer": "loved",
         "clues": [
           "mother also loved",
-          "that both my parents",
+          "No wonder (怪不得) that both my parents",
           "it even more than"
         ],
         "clueTypes": {
           "mother also loved": "复现线索·原词复现",
-          "that both my parents": "语境线索·邻近取证",
-          "it even more than": "语境线索·邻近取证"
+          "it even more than": "语境线索·邻近取证",
+          "No wonder (怪不得) that both my parents": "语境线索·邻近取证"
         },
         "explanation": "原题24。圈出空格附近的“that both my parents；it even more than”，结合句意、语法和上下文逻辑，可确定选 loved；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -170871,14 +170999,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "longer",
         "clues": [
-          "for a long",
+          "can't run fast for a long",
           "than 2,000 years",
           "They can live"
         ],
         "clueTypes": {
-          "for a long": "复现线索·派生词复现",
           "than 2,000 years": "语境线索·邻近取证",
-          "They can live": "语境线索·邻近取证"
+          "They can live": "语境线索·邻近取证",
+          "can't run fast for a long": "复现线索·派生词复现"
         },
         "explanation": "原题17。圈出空格附近的“They can live；than 2,000 years”，结合句意、语法和上下文逻辑，可确定选 longer；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -171054,13 +171182,13 @@ window.BUILTIN_LESSONS = [
         "answer": "without",
         "clues": [
           "these amazing plants and",
-          "have a healthy planet",
+          "can't have a healthy planet",
           "plants and animals"
         ],
         "clueTypes": {
           "these amazing plants and": "语境线索·邻近取证",
-          "have a healthy planet": "语境线索·邻近取证",
-          "plants and animals": "逻辑线索·并列"
+          "plants and animals": "逻辑线索·并列",
+          "can't have a healthy planet": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“have a healthy planet；these amazing plants and”，结合句意、语法和上下文逻辑，可确定选 without；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -172421,11 +172549,11 @@ window.BUILTIN_LESSONS = [
         "answer": "web",
         "clues": [
           "to its web",
-          "get back to your"
+          "never get back to your"
         ],
         "clueTypes": {
           "to its web": "复现线索·原词复现",
-          "get back to your": "语境线索·邻近取证"
+          "never get back to your": "语境线索·邻近取证"
         },
         "explanation": "原题21。圈出空格附近的“get back to your”，结合句意、语法和上下文逻辑，可确定选 web；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -172470,12 +172598,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "won't let the English win",
           "If you can keep trying",
-          "But the spider tried"
+          "But the spider tried",
+          "never"
         ],
         "clueTypes": {
           "won't let the English win": "情感线索·情感一致",
           "If you can keep trying": "情感线索·情感一致",
-          "But the spider tried": "情感线索·情感一致"
+          "But the spider tried": "情感线索·情感一致",
+          "never": "语境线索·否定限定"
         },
         "explanation": "原题23。圈出空格附近的“I should never；just like you”，结合句意、语法和上下文逻辑，可确定选 give up；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -172674,12 +172804,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "because a flower may",
           "Yellow roses mean",
-          "the true meanings"
+          "can't agree on the true meanings"
         ],
         "clueTypes": {
           "because a flower may": "逻辑线索·因果",
           "Yellow roses mean": "复现线索·派生词复现",
-          "the true meanings": "复现线索·原词复现"
+          "can't agree on the true meanings": "复现线索·原词复现"
         },
         "explanation": "原题19。圈出空格附近的“flower may have different；for different people”，结合句意、语法和上下文逻辑，可确定选 meanings；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -173035,12 +173165,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "place",
         "clues": [
-          "forest, tigers have no",
+          "Without enough forest, tigers have no",
           "to hide or raise"
         ],
         "clueTypes": {
-          "forest, tigers have no": "熟词生义",
-          "to hide or raise": "语境线索·邻近取证"
+          "to hide or raise": "语境线索·邻近取证",
+          "Without enough forest, tigers have no": "熟词生义"
         },
         "explanation": "原题22。圈出空格附近的“forest, tigers have no；to hide or raise”，结合句意、语法和上下文逻辑，可确定选 place；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -173311,12 +173441,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "fixing",
         "clues": [
-          "the boat, but for",
+          "not for painting the boat, but for",
           "the hole in the"
         ],
         "clueTypes": {
-          "the boat, but for": "语境线索·邻近取证",
-          "the hole in the": "语境线索·邻近取证"
+          "the hole in the": "语境线索·邻近取证",
+          "not for painting the boat, but for": "语境线索·邻近取证"
         },
         "explanation": "原题16。圈出空格附近的“the boat, but for；the hole in the”，结合句意、语法和上下文逻辑，可确定选 fixing；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -174682,12 +174812,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "wins",
         "clues": [
-          "popular, but Mickey Mouse",
+          "not popular, but Mickey Mouse",
           "many people's hearts"
         ],
         "clueTypes": {
-          "popular, but Mickey Mouse": "逻辑线索·转折",
-          "many people's hearts": "语境线索·邻近取证"
+          "many people's hearts": "语境线索·邻近取证",
+          "not popular, but Mickey Mouse": "逻辑线索·转折"
         },
         "explanation": "原题12。圈出空格附近的“popular, but Mickey Mouse；many people's hearts”，结合句意、语法和上下文逻辑，可确定选 wins；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -177064,12 +177194,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "saved",
         "clues": [
-          "mermaid had saved",
+          "not knowing the mermaid had saved",
           "girl he believed had"
         ],
         "clueTypes": {
-          "mermaid had saved": "复现线索·原词复现",
-          "girl he believed had": "语境线索·邻近取证"
+          "girl he believed had": "语境线索·邻近取证",
+          "not knowing the mermaid had saved": "复现线索·原词复现"
         },
         "explanation": "原题23。圈出空格附近的“girl he believed had”，结合句意、语法和上下文逻辑，可确定选 saved；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -177298,11 +177428,11 @@ window.BUILTIN_LESSONS = [
         "answer": "excited",
         "clues": [
           "But before I could",
-          "surprise — his version was wonderful"
+          "No surprise — his version was wonderful"
         ],
         "clueTypes": {
           "But before I could": "逻辑线索·转折",
-          "surprise — his version was wonderful": "复现线索·同场复现"
+          "No surprise — his version was wonderful": "复现线索·同场复现"
         },
         "explanation": "原题20。圈出空格附近的“before I could be；about the news, he”，结合句意、语法和上下文逻辑，可确定选 excited；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -177507,14 +177637,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "lucky",
         "clues": [
-          "in me, but",
+          "not only believed in me, but",
           "my high-school coach was",
           "I was also"
         ],
         "clueTypes": {
-          "in me, but": "逻辑线索·转折",
           "my high-school coach was": "语境线索·邻近取证",
-          "I was also": "语境线索·邻近取证"
+          "I was also": "语境线索·邻近取证",
+          "not only believed in me, but": "逻辑线索·并列"
         },
         "explanation": "原题16。圈出空格附近的“I was also；my high-school coach was”，结合句意、语法和上下文逻辑，可确定选 lucky；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -178127,14 +178257,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "lucky",
         "clues": [
-          "in me, but",
+          "not only believed in me, but",
           "my high-school coach was",
           "I was also"
         ],
         "clueTypes": {
-          "in me, but": "逻辑线索·转折",
           "my high-school coach was": "语境线索·邻近取证",
-          "I was also": "语境线索·邻近取证"
+          "I was also": "语境线索·邻近取证",
+          "not only believed in me, but": "逻辑线索·并列"
         },
         "explanation": "原题16。圈出空格附近的“I was also；my high-school coach was”，结合句意、语法和上下文逻辑，可确定选 lucky；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -178619,12 +178749,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "but it taught me",
           "One thing I learned quickly",
-          "focused on simple"
+          "focused on simple",
+          "not"
         ],
         "clueTypes": {
           "but it taught me": "逻辑线索·转折",
           "One thing I learned quickly": "复现线索·同场复现",
-          "focused on simple": "复现线索·近义词复现"
+          "focused on simple": "复现线索·近义词复现",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题19。圈出空格附近的“the term was not；but it taught me”，结合句意、语法和上下文逻辑，可确定选 easy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -179057,14 +179189,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "breakfast",
         "clues": [
-          "wait for my wonderful",
+          "can't wait for my wonderful",
           "the sparrow said to",
           "poor bird's food"
         ],
         "clueTypes": {
-          "wait for my wonderful": "语境线索·邻近取证",
           "the sparrow said to": "语境线索·邻近取证",
-          "poor bird's food": "复现线索·上下义词复现"
+          "poor bird's food": "复现线索·上下义词复现",
+          "can't wait for my wonderful": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“wait for my wonderful；the sparrow said to”，结合句意、语法和上下文逻辑，可确定选 breakfast；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -180006,14 +180138,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "cheaper",
         "clues": [
-          "anything just because it's",
+          "don't buy anything just because it's",
           "products are cheaper",
           "than usual"
         ],
         "clueTypes": {
-          "anything just because it's": "逻辑线索·因果",
           "products are cheaper": "复现线索·原词复现",
-          "than usual": "语境线索·邻近取证"
+          "than usual": "语境线索·邻近取证",
+          "don't buy anything just because it's": "逻辑线索·因果"
         },
         "explanation": "原题18。圈出空格附近的“anything just because it's；than usual”，结合句意、语法和上下文逻辑，可确定选 cheaper；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -181021,14 +181153,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "changed",
         "clues": [
-          "enough to change",
+          "not long enough to change",
           "never forget",
           "here with my best friend"
         ],
         "clueTypes": {
-          "enough to change": "复现线索·派生词复现",
           "never forget": "情感线索·情感一致",
-          "here with my best friend": "情感线索·情感一致"
+          "here with my best friend": "情感线索·情感一致",
+          "not long enough to change": "复现线索·派生词复现"
         },
         "explanation": "原题22。圈出空格附近的“a lot, Jimmy”，结合句意、语法和上下文逻辑，可确定选 changed；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -181095,13 +181227,13 @@ window.BUILTIN_LESSONS = [
         "answer": "pretended",
         "clues": [
           "on time but I",
-          "because when you lighted",
+          "didn't know you because when you lighted",
           "that I didn't know"
         ],
         "clueTypes": {
           "on time but I": "逻辑线索·转折",
-          "because when you lighted": "逻辑线索·因果",
-          "that I didn't know": "语境线索·邻近取证"
+          "that I didn't know": "语境线索·邻近取证",
+          "didn't know you because when you lighted": "逻辑线索·因果"
         },
         "explanation": "原题25。圈出空格附近的“on time but I；that I didn't know”，结合句意、语法和上下文逻辑，可确定选 pretended；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -181341,11 +181473,13 @@ window.BUILTIN_LESSONS = [
         "answer": "hesitation",
         "clues": [
           "Lila flew down and",
-          "down and said"
+          "down and said",
+          "Without"
         ],
         "clueTypes": {
           "Lila flew down and": "语境线索·邻近取证",
-          "down and said": "逻辑线索·并列"
+          "down and said": "逻辑线索·并列",
+          "Without": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“Lila flew down and”，结合句意、语法和上下文逻辑，可确定选 hesitation；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -181840,10 +181974,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "care about",
         "clues": [
-          "But in order to win"
+          "But in order to win",
+          "shouldn't just"
         ],
         "clueTypes": {
-          "But in order to win": "逻辑线索·转折"
+          "But in order to win": "逻辑线索·转折",
+          "shouldn't just": "语境线索·否定限定"
         },
         "explanation": "原题18。圈出空格附近的“win, kids shouldn't just；what they want for”，结合句意、语法和上下文逻辑，可确定选 care about；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -182108,12 +182244,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "with the highest",
           "even if we fail",
-          "go to high"
+          "didn't go to high"
         ],
         "clueTypes": {
           "with the highest": "复现线索·派生词复现",
           "even if we fail": "逻辑线索·让步",
-          "go to high": "复现线索·派生词复现"
+          "didn't go to high": "复现线索·派生词复现"
         },
         "explanation": "原题17。圈出空格附近的“can stay in a；place than where we”，结合句意、语法和上下文逻辑，可确定选 higher；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -182791,12 +182927,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "per kilogram instead",
           "of 1 dollar, but",
-          "Then he found"
+          "Then he found",
+          "not only offered a"
         ],
         "clueTypes": {
           "per kilogram instead": "逻辑线索·转折",
           "of 1 dollar, but": "逻辑线索·转折",
-          "Then he found": "逻辑线索·时间"
+          "Then he found": "逻辑线索·时间",
+          "not only offered a": "逻辑线索·并列"
         },
         "explanation": "原题21。圈出空格附近的“not only offered a；price—80 cents per kilogram”，结合句意、语法和上下文逻辑，可确定选 lower；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -183376,12 +183514,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "efforts in describing",
           "her students, but",
-          "Zhang as a great"
+          "Zhang as a great",
+          "not only"
         ],
         "clueTypes": {
           "efforts in describing": "复现线索·派生词复现",
           "her students, but": "逻辑线索·转折",
-          "Zhang as a great": "语境线索·邻近取证"
+          "Zhang as a great": "语境线索·邻近取证",
+          "not only": "逻辑线索·并列"
         },
         "explanation": "原题16。圈出空格附近的“It not only；Zhang as a great”，结合句意、语法和上下文逻辑，可确定选 describes；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -183652,10 +183792,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "worry",
         "clues": [
-          "but Zhuge told them"
+          "but Zhuge told them",
+          "not to"
         ],
         "clueTypes": {
-          "but Zhuge told them": "逻辑线索·转折"
+          "but Zhuge told them": "逻辑线索·转折",
+          "not to": "语境线索·否定限定"
         },
         "explanation": "原题20。圈出空格附近的“told them not to；and he had secretly”，结合句意、语法和上下文逻辑，可确定选 worry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -184883,13 +185025,13 @@ window.BUILTIN_LESSONS = [
         "answer": "golden",
         "clues": [
           "about the golden",
-          "to have gold",
+          "not likely to have gold",
           "hair like the windows"
         ],
         "clueTypes": {
           "about the golden": "复现线索·原词复现",
-          "to have gold": "复现线索·派生词复现",
-          "hair like the windows": "语境线索·邻近取证"
+          "hair like the windows": "语境线索·邻近取证",
+          "not likely to have gold": "复现线索·派生词复现"
         },
         "explanation": "原题21。圈出空格附近的“The little girl had；hair like the windows”，结合句意、语法和上下文逻辑，可确定选 golden；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -185540,13 +185682,13 @@ window.BUILTIN_LESSONS = [
         "answer": "raising",
         "clues": [
           "so there's plenty of",
-          "until the end of",
+          "not until the end of",
           "of time for money"
         ],
         "clueTypes": {
           "so there's plenty of": "逻辑线索·因果",
-          "until the end of": "逻辑线索·时间",
-          "of time for money": "语境线索·邻近取证"
+          "of time for money": "语境线索·邻近取证",
+          "not until the end of": "逻辑线索·时间"
         },
         "explanation": "原题23。圈出空格附近的“of time for money”，结合句意、语法和上下文逻辑，可确定选 raising；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -186096,13 +186238,13 @@ window.BUILTIN_LESSONS = [
         "answer": "invented",
         "clues": [
           "have his inventions",
-          "only an inventor",
+          "not only an inventor",
           "At last, he"
         ],
         "clueTypes": {
           "have his inventions": "复现线索·派生词复现",
-          "only an inventor": "复现线索·派生词复现",
-          "At last, he": "逻辑线索·时间"
+          "At last, he": "逻辑线索·时间",
+          "not only an inventor": "逻辑线索·并列"
         },
         "explanation": "原题21。圈出空格附近的“At last, he；the flippers for swimming”，结合句意、语法和上下文逻辑，可确定选 invented；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -187003,13 +187145,13 @@ window.BUILTIN_LESSONS = [
         "answer": "invented",
         "clues": [
           "have his inventions",
-          "only an inventor",
+          "not only an inventor",
           "At last, he"
         ],
         "clueTypes": {
           "have his inventions": "复现线索·派生词复现",
-          "only an inventor": "复现线索·派生词复现",
-          "At last, he": "逻辑线索·时间"
+          "At last, he": "逻辑线索·时间",
+          "not only an inventor": "逻辑线索·并列"
         },
         "explanation": "原题21。圈出空格附近的“At last, he；the flippers for swimming”，结合句意、语法和上下文逻辑，可确定选 invented；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -187029,12 +187171,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "picture of swimming shoes grew",
           "ways to help people enjoy",
-          "too heavy nor too light"
+          "neither too heavy nor too light"
         ],
         "clueTypes": {
           "picture of swimming shoes grew": "复现线索·同场复现",
           "ways to help people enjoy": "情感线索·情感一致",
-          "too heavy nor too light": "情感线索·情感一致"
+          "neither too heavy nor too light": "情感线索·情感一致"
         },
         "explanation": "原题22。圈出空格附近的“invention that we still”，结合句意、语法和上下文逻辑，可确定选 important；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -188235,12 +188377,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "But remember how you",
           "boat that caught",
-          "fish and then we"
+          "without fish and then we"
         ],
         "clueTypes": {
           "But remember how you": "逻辑线索·转折",
           "boat that caught": "复现线索·原词复现",
-          "fish and then we": "逻辑线索·时间"
+          "without fish and then we": "逻辑线索·时间"
         },
         "explanation": "原题22。圈出空格附近的“fish and then we；big ones every day”，结合句意、语法和上下文逻辑，可确定选 caught；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -190121,13 +190263,13 @@ window.BUILTIN_LESSONS = [
         "answer": "wrong",
         "clues": [
           "she thought they were useless",
-          "showed any moments of regret",
+          "never showed any moments of regret",
           "However, after an argument"
         ],
         "clueTypes": {
           "she thought they were useless": "情感线索·情感一致",
-          "showed any moments of regret": "情感线索·情感一致",
-          "However, after an argument": "情感线索·情感一致"
+          "However, after an argument": "情感线索·情感一致",
+          "never showed any moments of regret": "情感线索·情感一致"
         },
         "explanation": "原题24。圈出空格附近的“Am I”，结合句意、语法和上下文逻辑，可确定选 wrong；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -190354,10 +190496,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "remember",
         "clues": [
-          "However, when she got"
+          "However, when she got",
+          "not"
         ],
         "clueTypes": {
-          "However, when she got": "逻辑线索·转折"
+          "However, when she got": "逻辑线索·转折",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题21。圈出空格附近的“she could not；a whole line of”，结合句意、语法和上下文逻辑，可确定选 remember；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -190828,10 +190972,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "nervous",
         "clues": [
-          "because she had got"
+          "because she had got",
+          "no longer felt"
         ],
         "clueTypes": {
-          "because she had got": "逻辑线索·因果"
+          "because she had got": "逻辑线索·因果",
+          "no longer felt": "语境线索·否定限定"
         },
         "explanation": "原题16。圈出空格附近的“Abby no longer felt；at all when singing”，结合句意、语法和上下文逻辑，可确定选 nervous；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -191016,14 +191162,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "prize",
         "clues": [
-          "about the prize",
+          "wasn't too worried about the prize",
           "ran offstage, the headmaster smiled",
           "already got something even better"
         ],
         "clueTypes": {
-          "about the prize": "复现线索·原词复现",
           "ran offstage, the headmaster smiled": "情感线索·情感一致",
-          "already got something even better": "情感线索·情感一致"
+          "already got something even better": "情感线索·情感一致",
+          "wasn't too worried about the prize": "复现线索·原词复现"
         },
         "explanation": "原题24。圈出空格附近的“going to win the；for Audience Favorite this”，结合句意、语法和上下文逻辑，可确定选 prize；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -191043,12 +191189,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "ran offstage, the headmaster smiled",
           "already got something even better",
-          "different than being at practice"
+          "no different than being at practice"
         ],
         "clueTypes": {
           "ran offstage, the headmaster smiled": "情感线索·情感一致",
           "already got something even better": "情感线索·情感一致",
-          "different than being at practice": "情感线索·情感一致"
+          "no different than being at practice": "情感线索·情感一致"
         },
         "explanation": "原题25。圈出空格附近的“something even better: the；to perform on the”，结合句意、语法和上下文逻辑，可确定选 confidence；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -191724,14 +191870,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "difficult",
         "clues": [
-          "matter how difficult",
+          "No matter how difficult",
           "hard work",
-          "gave up"
+          "never gave up"
         ],
         "clueTypes": {
-          "matter how difficult": "复现线索·原词复现",
           "hard work": "情感线索·情感一致",
-          "gave up": "情感线索·情感一致"
+          "No matter how difficult": "逻辑线索·让步",
+          "never gave up": "情感线索·情感一致"
         },
         "explanation": "原题16。圈出空格附近的“making life even more”，结合句意、语法和上下文逻辑，可确定选 difficult；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -192507,10 +192653,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "live",
         "clues": [
-          "matter how long you"
+          "no matter how long you"
         ],
         "clueTypes": {
-          "matter how long you": "语境线索·邻近取证"
+          "no matter how long you": "逻辑线索·让步"
         },
         "explanation": "原题24。圈出空格附近的“matter how long you”，结合句意、语法和上下文逻辑，可确定选 live；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -192936,11 +193082,13 @@ window.BUILTIN_LESSONS = [
         "answer": "understand",
         "clues": [
           "The day became",
-          "They realized"
+          "They realized",
+          "unable to"
         ],
         "clueTypes": {
           "The day became": "复现线索·同场复现",
-          "They realized": "复现线索·同场复现"
+          "They realized": "复现线索·同场复现",
+          "unable to": "语境线索·否定限定"
         },
         "explanation": "原题17。圈出空格附近的“Reggie was unable to；them as if he”，结合句意、语法和上下文逻辑，可确定选 understand；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -193532,11 +193680,13 @@ window.BUILTIN_LESSONS = [
         "answer": "understand",
         "clues": [
           "The day became",
-          "They realized"
+          "They realized",
+          "unable to"
         ],
         "clueTypes": {
           "The day became": "复现线索·同场复现",
-          "They realized": "复现线索·同场复现"
+          "They realized": "复现线索·同场复现",
+          "unable to": "语境线索·否定限定"
         },
         "explanation": "原题17。圈出空格附近的“Reggie was unable to；them as if he”，结合句意、语法和上下文逻辑，可确定选 understand；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -195023,14 +195173,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "cheer",
         "clues": [
-          "sitting in her chair waiting",
+          "not like sitting in her chair waiting",
           "this way, Grandma can enjoy",
           "Grandma likes caring"
         ],
         "clueTypes": {
-          "sitting in her chair waiting": "情感线索·情感一致",
           "this way, Grandma can enjoy": "复现线索·同场复现",
-          "Grandma likes caring": "情感线索·情感一致"
+          "Grandma likes caring": "情感线索·情感一致",
+          "not like sitting in her chair waiting": "情感线索·情感一致"
         },
         "explanation": "原题1。圈出空格附近的“could do something to；her up”，结合句意、语法和上下文逻辑，可确定选 cheer；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -195820,13 +195970,13 @@ window.BUILTIN_LESSONS = [
         "answer": "important",
         "clues": [
           "because it has brought",
-          "that made the man successful",
+          "not the brick that made the man successful",
           "brought me luck and success"
         ],
         "clueTypes": {
           "because it has brought": "逻辑线索·因果",
-          "that made the man successful": "情感线索·情感一致",
-          "brought me luck and success": "情感线索·情感一致"
+          "brought me luck and success": "情感线索·情感一致",
+          "not the brick that made the man successful": "情感线索·情感一致"
         },
         "explanation": "原题24。圈出空格附近的“it as the most；thing I have because”，结合句意、语法和上下文逻辑，可确定选 important；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -195929,13 +196079,13 @@ window.BUILTIN_LESSONS = [
         "answer": "words",
         "clues": [
           "but because I noticed",
-          "because I was hurt",
+          "not because I was hurt",
           "three-year-old daughter said"
         ],
         "clueTypes": {
           "but because I noticed": "逻辑线索·转折",
-          "because I was hurt": "逻辑线索·因果",
-          "three-year-old daughter said": "复现线索·同场复现"
+          "three-year-old daughter said": "复现线索·同场复现",
+          "not because I was hurt": "逻辑线索·因果"
         },
         "explanation": "原题16。圈出空格附近的“hurt by my daughter's；but because I noticed”，结合句意、语法和上下文逻辑，可确定选 words；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -196330,12 +196480,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "so I had to",
           "me whether I could help",
-          "brought anything to keep"
+          "hadn't brought anything to keep"
         ],
         "clueTypes": {
           "so I had to": "逻辑线索·因果",
           "me whether I could help": "复现线索·同场复现",
-          "brought anything to keep": "语境线索·邻近取证"
+          "hadn't brought anything to keep": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“brought anything to keep；so I had to”，结合句意、语法和上下文逻辑，可确定选 warm；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -196719,11 +196869,13 @@ window.BUILTIN_LESSONS = [
         "answer": "remember",
         "clues": [
           "but its very opposite",
-          "to see that his precious"
+          "to see that his precious",
+          "Not the power to"
         ],
         "clueTypes": {
           "but its very opposite": "逻辑线索·转折",
-          "to see that his precious": "复现线索·同场复现"
+          "to see that his precious": "复现线索·同场复现",
+          "Not the power to": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“Not the power to；but its very opposite”，结合句意、语法和上下文逻辑，可确定选 remember；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -198969,12 +199121,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "never forget",
           "we've had countless great memories",
-          "thought they wouldn't be friendly"
+          "thought they wouldn't be friendly",
+          "didn't feel"
         ],
         "clueTypes": {
           "never forget": "情感线索·情感一致",
           "we've had countless great memories": "情感线索·情感一致",
-          "thought they wouldn't be friendly": "情感线索·情感一致"
+          "thought they wouldn't be friendly": "情感线索·情感一致",
+          "didn't feel": "语境线索·否定限定"
         },
         "explanation": "原题18。圈出空格附近的“morning I didn't feel”，结合句意、语法和上下文逻辑，可确定选 excited；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -200194,11 +200348,11 @@ window.BUILTIN_LESSONS = [
         "answer": "achievements",
         "clues": [
           "but haven't seen any",
-          "seen any of your"
+          "haven't seen any of your"
         ],
         "clueTypes": {
           "but haven't seen any": "逻辑线索·转折",
-          "seen any of your": "语境线索·邻近取证"
+          "haven't seen any of your": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“seen any of your”，结合句意、语法和上下文逻辑，可确定选 achievements；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -200425,10 +200579,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "believe",
         "clues": [
-          "so surprised that he"
+          "so surprised that he",
+          "couldn't"
         ],
         "clueTypes": {
-          "so surprised that he": "逻辑线索·因果"
+          "so surprised that he": "逻辑线索·因果",
+          "couldn't": "语境线索·否定限定"
         },
         "explanation": "原题17。圈出空格附近的“surprised that he couldn't；what he heard”，结合句意、语法和上下文逻辑，可确定选 believe；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -200564,13 +200720,13 @@ window.BUILTIN_LESSONS = [
         "answer": "snow",
         "clues": [
           "because you never asked",
-          "asked for wind, rainstorm",
+          "never asked for wind, rainstorm",
           "or anything that could"
         ],
         "clueTypes": {
           "because you never asked": "逻辑线索·因果",
-          "asked for wind, rainstorm": "语境线索·邻近取证",
-          "or anything that could": "语境线索·邻近取证"
+          "or anything that could": "语境线索·邻近取证",
+          "never asked for wind, rainstorm": "语境线索·邻近取证"
         },
         "explanation": "原题23。圈出空格附近的“asked for wind, rainstorm；or anything that could”，结合句意、语法和上下文逻辑，可确定选 snow；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -200613,14 +200769,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "fruit",
         "clues": [
-          "grow any fruit",
+          "won't grow any fruit",
           "would we harvest the",
           "of life"
         ],
         "clueTypes": {
-          "grow any fruit": "复现线索·原词复现",
           "would we harvest the": "语境线索·邻近取证",
-          "of life": "语境线索·邻近取证"
+          "of life": "语境线索·邻近取证",
+          "won't grow any fruit": "复现线索·原词复现"
         },
         "explanation": "原题25。圈出空格附近的“would we harvest the；of life”，结合句意、语法和上下文逻辑，可确定选 fruit；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -200778,13 +200934,13 @@ window.BUILTIN_LESSONS = [
         "answer": "hide",
         "clues": [
           "camp leader said, \"Don't worry",
-          "scared, you know, I suffer",
+          "not scared, you know, I suffer",
           "I was still very nervous"
         ],
         "clueTypes": {
           "camp leader said, \"Don't worry": "情感线索·情感一致",
-          "scared, you know, I suffer": "情感线索·情感一致",
-          "I was still very nervous": "情感线索·情感一致"
+          "I was still very nervous": "情感线索·情感一致",
+          "not scared, you know, I suffer": "情感线索·情感一致"
         },
         "explanation": "原题19。圈出空格附近的“wall and tried to”，结合句意、语法和上下文逻辑，可确定选 hide；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -200823,10 +200979,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "laughed",
         "clues": [
-          "would all laugh"
+          "would all laugh",
+          "No one"
         ],
         "clueTypes": {
-          "would all laugh": "复现线索·派生词复现"
+          "would all laugh": "复现线索·派生词复现",
+          "No one": "语境线索·否定限定"
         },
         "explanation": "原题21。圈出空格附近的“No one”，结合句意、语法和上下文逻辑，可确定选 laughed；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -201053,12 +201211,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "but to my surprise",
           "themselves into winners",
-          "born a winner"
+          "No one is born a winner"
         ],
         "clueTypes": {
           "but to my surprise": "逻辑线索·转折",
           "themselves into winners": "复现线索·派生词复现",
-          "born a winner": "复现线索·派生词复现"
+          "No one is born a winner": "复现线索·派生词复现"
         },
         "explanation": "原题18。圈出空格附近的“we were sure to；but to my surprise”，结合句意、语法和上下文逻辑，可确定选 win；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -201969,12 +202127,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "joy",
         "clues": [
-          "anyone to share the",
+          "didn't know anyone to share the",
           "of the event with"
         ],
         "clueTypes": {
-          "anyone to share the": "语境线索·邻近取证",
-          "of the event with": "语境线索·邻近取证"
+          "of the event with": "语境线索·邻近取证",
+          "didn't know anyone to share the": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“anyone to share the；of the event with”，结合句意、语法和上下文逻辑，可确定选 joy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -202327,12 +202485,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "life",
         "clues": [
-          "quality of life",
+          "doesn't decide the quality of life",
           "is the coffee"
         ],
         "clueTypes": {
-          "quality of life": "复现线索·原词复现",
-          "is the coffee": "语境线索·邻近取证"
+          "is the coffee": "语境线索·邻近取证",
+          "doesn't decide the quality of life": "复现线索·原词复现"
         },
         "explanation": "原题22。圈出空格附近的“is the coffee”，结合句意、语法和上下文逻辑，可确定选 life；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -202559,12 +202717,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "joy",
         "clues": [
-          "anyone to share the",
+          "didn't know anyone to share the",
           "with, either"
         ],
         "clueTypes": {
-          "anyone to share the": "语境线索·邻近取证",
-          "with, either": "语境线索·邻近取证"
+          "with, either": "语境线索·邻近取证",
+          "didn't know anyone to share the": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“anyone to share the；with, either”，结合句意、语法和上下文逻辑，可确定选 joy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -202782,13 +202940,13 @@ window.BUILTIN_LESSONS = [
         "answer": "looks",
         "clues": [
           "outside, Amy looked",
-          "the tiredness, but the",
+          "didn't mind the tiredness, but the",
           "others gave her"
         ],
         "clueTypes": {
           "outside, Amy looked": "复现线索·派生词复现",
-          "the tiredness, but the": "语境线索·邻近取证",
-          "others gave her": "语境线索·邻近取证"
+          "others gave her": "语境线索·邻近取证",
+          "didn't mind the tiredness, but the": "语境线索·邻近取证"
         },
         "explanation": "原题16。圈出空格附近的“the tiredness, but the；others gave her”，结合句意、语法和上下文逻辑，可确定选 looks；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -202898,10 +203056,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "introduction",
         "clues": [
-          "Becky for a personal"
+          "didn't ask Becky for a personal"
         ],
         "clueTypes": {
-          "Becky for a personal": "语境线索·邻近取证"
+          "didn't ask Becky for a personal": "语境线索·邻近取证"
         },
         "explanation": "原题21。圈出空格附近的“Becky for a personal”，结合句意、语法和上下文逻辑，可确定选 introduction；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -203099,14 +203257,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "careful",
         "clues": [
-          "before, so he was",
+          "never got drunk before, so he was",
           "though his friends asked",
           "not to drink too"
         ],
         "clueTypes": {
-          "before, so he was": "逻辑线索·因果",
           "though his friends asked": "逻辑线索·让步",
-          "not to drink too": "语境线索·邻近取证"
+          "not to drink too": "语境线索·邻近取证",
+          "never got drunk before, so he was": "逻辑线索·因果"
         },
         "explanation": "原题22。圈出空格附近的“before, so he was；not to drink too”，结合句意、语法和上下文逻辑，可确定选 careful；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -203261,13 +203419,13 @@ window.BUILTIN_LESSONS = [
         "answer": "strange",
         "clues": [
           "Richards later",
-          "think there was anything",
+          "not seem to think there was anything",
           "about that"
         ],
         "clueTypes": {
           "Richards later": "逻辑线索·时间",
-          "think there was anything": "语境线索·邻近取证",
-          "about that": "语境线索·邻近取证"
+          "about that": "语境线索·邻近取证",
+          "not seem to think there was anything": "语境线索·邻近取证"
         },
         "explanation": "原题29。圈出空格附近的“think there was anything；about that”，结合句意、语法和上下文逻辑，可确定选 strange；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -203673,12 +203831,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "safer",
         "clues": [
-          "so the snow is",
+          "no sunlight so the snow is",
           "to start winter climbs"
         ],
         "clueTypes": {
-          "so the snow is": "逻辑线索·因果",
-          "to start winter climbs": "语境线索·邻近取证"
+          "to start winter climbs": "语境线索·邻近取证",
+          "no sunlight so the snow is": "逻辑线索·因果"
         },
         "explanation": "原题16。圈出空格附近的“to start winter climbs”，结合句意、语法和上下文逻辑，可确定选 safer；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -203811,12 +203969,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "helped me realize that nothing",
           "her way down, I shouted",
-          "the snow is frozen hard"
+          "no sunlight so the snow is frozen hard"
         ],
         "clueTypes": {
           "helped me realize that nothing": "情感线索·情感一致",
           "her way down, I shouted": "情感线索·情感一致",
-          "the snow is frozen hard": "复现线索·同场复现"
+          "no sunlight so the snow is frozen hard": "复现线索·同场复现"
         },
         "explanation": "原题22。圈出空格附近的“except for a bad；in my left leg”，结合句意、语法和上下文逻辑，可确定选 pain；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -204056,11 +204214,11 @@ window.BUILTIN_LESSONS = [
         "answer": "achievements",
         "clues": [
           "but haven't seen any",
-          "seen any of your"
+          "haven't seen any of your"
         ],
         "clueTypes": {
           "but haven't seen any": "逻辑线索·转折",
-          "seen any of your": "语境线索·邻近取证"
+          "haven't seen any of your": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“seen any of your”，结合句意、语法和上下文逻辑，可确定选 achievements；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -204323,14 +204481,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "countries",
         "clues": [
-          "German-speaking countries",
+          "not only from German-speaking countries",
           "from the country's",
           "Russia and other European"
         ],
         "clueTypes": {
-          "German-speaking countries": "复现线索·原词复现",
           "from the country's": "复现线索·派生词复现",
-          "Russia and other European": "语境线索·邻近取证"
+          "Russia and other European": "语境线索·邻近取证",
+          "not only from German-speaking countries": "逻辑线索·并列"
         },
         "explanation": "原题19。圈出空格附近的“Russia and other European”，结合句意、语法和上下文逻辑，可确定选 countries；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -204695,12 +204853,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "math problems, because I worry",
           "world, but they still fight",
-          "drop, no matter how hard"
+          "never drop, no matter how hard"
         ],
         "clueTypes": {
           "math problems, because I worry": "情感线索·情感一致",
           "world, but they still fight": "情感线索·情感一致",
-          "drop, no matter how hard": "情感线索·情感一致"
+          "never drop, no matter how hard": "情感线索·情感一致"
         },
         "explanation": "原题22。圈出空格附近的“remember each other, they；turn back into their”，结合句意、语法和上下文逻辑，可确定选 sadly；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -204919,14 +205077,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "reach",
         "clues": [
-          "because they didn't have",
+          "not easy because they didn't have",
           "But it was not",
           "instead of letting them run"
         ],
         "clueTypes": {
-          "because they didn't have": "逻辑线索·因果",
           "But it was not": "逻辑线索·转折",
-          "instead of letting them run": "复现线索·同场复现"
+          "instead of letting them run": "复现线索·同场复现",
+          "not easy because they didn't have": "逻辑线索·因果"
         },
         "explanation": "原题19。圈出空格附近的“the cat”，结合句意、语法和上下文逻辑，可确定选 reach；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -206424,11 +206582,13 @@ window.BUILTIN_LESSONS = [
         "answer": "problem",
         "clues": [
           "because most sellers provide",
-          "avoid these problems"
+          "avoid these problems",
+          "no longer a"
         ],
         "clueTypes": {
           "because most sellers provide": "逻辑线索·因果",
-          "avoid these problems": "复现线索·派生词复现"
+          "avoid these problems": "复现线索·派生词复现",
+          "no longer a": "语境线索·否定限定"
         },
         "explanation": "原题19。圈出空格附近的“is no longer a；because most sellers provide”，结合句意、语法和上下文逻辑，可确定选 problem；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -207530,14 +207690,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "including",
         "clues": [
-          "talking about English, but",
+          "not talking about English, but",
           "two languages: your local",
           "two languages"
         ],
         "clueTypes": {
-          "talking about English, but": "逻辑线索·转折",
           "two languages: your local": "语境线索·邻近取证",
-          "two languages": "语境线索·搭配骨架"
+          "two languages": "语境线索·搭配骨架",
+          "not talking about English, but": "逻辑线索·转折"
         },
         "explanation": "原题16。圈出空格附近的“talking about English, but；two languages: your local”，结合句意、语法和上下文逻辑，可确定选 including；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -207555,14 +207715,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "widely",
         "clues": [
-          "about English, but",
+          "not talking about English, but",
           "Putonghua—ones you've used",
           "since childhood"
         ],
         "clueTypes": {
-          "about English, but": "逻辑线索·转折",
           "Putonghua—ones you've used": "语境线索·邻近取证",
-          "since childhood": "语境线索·邻近取证"
+          "since childhood": "语境线索·邻近取证",
+          "not talking about English, but": "逻辑线索·转折"
         },
         "explanation": "原题17。圈出空格附近的“Putonghua—ones you've used；since childhood”，结合句意、语法和上下文逻辑，可确定选 widely；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -210923,13 +211083,13 @@ window.BUILTIN_LESSONS = [
         "answer": "hungry",
         "clues": [
           "The hungry",
-          "nearby the next",
+          "not be nearby the next",
           "time a spider gets"
         ],
         "clueTypes": {
           "The hungry": "复现线索·原词复现",
-          "nearby the next": "逻辑线索·时间",
-          "time a spider gets": "语境线索·邻近取证"
+          "time a spider gets": "语境线索·邻近取证",
+          "not be nearby the next": "逻辑线索·时间"
         },
         "explanation": "原题21。圈出空格附近的“time a spider gets”，结合句意、语法和上下文逻辑，可确定选 hungry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -213079,10 +213239,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "hopeful",
         "clues": [
-          "If you want to"
+          "If you want to",
+          "not"
         ],
         "clueTypes": {
-          "If you want to": "逻辑线索·条件"
+          "If you want to": "逻辑线索·条件",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题25。圈出空格附近的“people who are not”，结合句意、语法和上下文逻辑，可确定选 hopeful；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -213943,10 +214105,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "realize",
         "clues": [
-          "so many difficult times"
+          "so many difficult times",
+          "don't"
         ],
         "clueTypes": {
-          "so many difficult times": "逻辑线索·因果"
+          "so many difficult times": "逻辑线索·因果",
+          "don't": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“difficult times, we don't；what a success these”，结合句意、语法和上下文逻辑，可确定选 realize；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -214046,14 +214210,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "serious",
         "clues": [
-          "developed countries, but",
+          "not only in developed countries, but",
           "public health problem in",
           "has become a"
         ],
         "clueTypes": {
-          "developed countries, but": "逻辑线索·转折",
           "public health problem in": "语境线索·邻近取证",
-          "has become a": "语境线索·邻近取证"
+          "has become a": "语境线索·邻近取证",
+          "not only in developed countries, but": "逻辑线索·并列"
         },
         "explanation": "原题16。圈出空格附近的“has become a；public health problem in”，结合句意、语法和上下文逻辑，可确定选 serious；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -214254,11 +214418,11 @@ window.BUILTIN_LESSONS = [
         "answer": "full",
         "clues": [
           "until 20 minutes later",
-          "you that you are"
+          "won't tell you that you are"
         ],
         "clueTypes": {
           "until 20 minutes later": "逻辑线索·时间",
-          "you that you are": "语境线索·邻近取证"
+          "won't tell you that you are": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“you that you are；until 20 minutes later”，结合句意、语法和上下文逻辑，可确定选 full；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -214647,12 +214811,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "I've been given",
           "new solutions, I liked learning",
-          "very beginning until I tried"
+          "very beginning until I tried",
+          "not allowed to"
         ],
         "clueTypes": {
           "I've been given": "复现线索·派生词复现",
           "new solutions, I liked learning": "情感线索·情感一致",
-          "very beginning until I tried": "情感线索·情感一致"
+          "very beginning until I tried": "情感线索·情感一致",
+          "not allowed to": "语境线索·否定限定"
         },
         "explanation": "原题16。圈出空格附近的“was not allowed to；at the very beginning”，结合句意、语法和上下文逻辑，可确定选 give up；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -215724,14 +215890,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "loss",
         "clues": [
-          "gave up",
+          "never gave up",
           "and encourage them to fight",
           "to the whole nation"
         ],
         "clueTypes": {
-          "gave up": "情感线索·情感一致",
           "and encourage them to fight": "情感线索·情感一致",
-          "to the whole nation": "语境线索·邻近取证"
+          "to the whole nation": "语境线索·邻近取证",
+          "never gave up": "情感线索·情感一致"
         },
         "explanation": "原题24。圈出空格附近的“it is a great；to the whole nation”，结合句意、语法和上下文逻辑，可确定选 loss；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -216024,14 +216190,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "loss",
         "clues": [
-          "gave up",
+          "never gave up",
           "and encourage them to fight",
           "to the whole nation"
         ],
         "clueTypes": {
-          "gave up": "情感线索·情感一致",
           "and encourage them to fight": "情感线索·情感一致",
-          "to the whole nation": "语境线索·邻近取证"
+          "to the whole nation": "语境线索·邻近取证",
+          "never gave up": "情感线索·情感一致"
         },
         "explanation": "原题24。圈出空格附近的“it is a great；to the whole nation”，结合句意、语法和上下文逻辑，可确定选 loss；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -218707,12 +218873,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "kindness",
         "clues": [
-          "helps others, but may help",
+          "not only helps others, but may help",
           "you are, you should thank"
         ],
         "clueTypes": {
-          "helps others, but may help": "复现线索·同场复现",
-          "you are, you should thank": "复现线索·同场复现"
+          "you are, you should thank": "复现线索·同场复现",
+          "not only helps others, but may help": "逻辑线索·并列"
         },
         "explanation": "原题25。圈出空格附近的“for the act of”，结合句意、语法和上下文逻辑，可确定选 kindness；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -218926,12 +219092,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "As a result, many",
           "activities during breaks, fearing",
-          "let students join in"
+          "not let students join in"
         ],
         "clueTypes": {
           "As a result, many": "逻辑线索·因果",
           "activities during breaks, fearing": "语境线索·邻近取证",
-          "let students join in": "语境线索·邻近取证"
+          "not let students join in": "语境线索·邻近取证"
         },
         "explanation": "原题22。圈出空格附近的“let students join in；activities during breaks, fearing”，结合句意、语法和上下文逻辑，可确定选 outdoor；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -220018,12 +220184,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "disappeared",
         "clues": [
-          "new clothes and I missed",
+          "didn't like those new clothes and I missed",
           "a kind old lady"
         ],
         "clueTypes": {
-          "new clothes and I missed": "复现线索·同场复现",
-          "a kind old lady": "语境线索·邻近取证"
+          "a kind old lady": "语境线索·邻近取证",
+          "didn't like those new clothes and I missed": "复现线索·同场复现"
         },
         "explanation": "原题18。圈出空格附近的“After Pap；a kind old lady”，结合句意、语法和上下文逻辑，可确定选 disappeared；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -220041,14 +220207,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "clothes",
         "clues": [
-          "those new clothes",
+          "didn't like those new clothes",
           "in and bought new",
           "for me"
         ],
         "clueTypes": {
-          "those new clothes": "复现线索·原词复现",
           "in and bought new": "语境线索·邻近取证",
-          "for me": "语境线索·邻近取证"
+          "for me": "语境线索·邻近取证",
+          "didn't like those new clothes": "复现线索·原词复现"
         },
         "explanation": "原题19。圈出空格附近的“in and bought new；for me”，结合句意、语法和上下文逻辑，可确定选 clothes；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -220180,13 +220346,13 @@ window.BUILTIN_LESSONS = [
         "answer": "afraid",
         "clues": [
           "the moment, but",
-          "new clothes and I missed",
+          "didn't like those new clothes and I missed",
           "thought I would be"
         ],
         "clueTypes": {
           "the moment, but": "逻辑线索·转折",
-          "new clothes and I missed": "情感线索·情感一致",
-          "thought I would be": "语境线索·邻近取证"
+          "thought I would be": "语境线索·邻近取证",
+          "didn't like those new clothes and I missed": "情感线索·情感一致"
         },
         "explanation": "原题25。圈出空格附近的“thought I would be；of him at the”，结合句意、语法和上下文逻辑，可确定选 afraid；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -221169,14 +221335,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "moved",
         "clues": [
-          "contributions of those who came",
+          "never forget the contributions of those who came",
           "In March 1950, Hua left",
           "many people and showed"
         ],
         "clueTypes": {
-          "contributions of those who came": "复现线索·同场复现",
           "In March 1950, Hua left": "复现线索·同场复现",
-          "many people and showed": "语境线索·邻近取证"
+          "many people and showed": "语境线索·邻近取证",
+          "never forget the contributions of those who came": "复现线索·同场复现"
         },
         "explanation": "原题12。圈出空格附近的“The letter；many people and showed”，结合句意、语法和上下文逻辑，可确定选 moved；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -221221,12 +221387,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "never forget",
           "about computers, Hua already understood",
-          "people and showed the strong"
+          "people and showed the strong",
+          "don't know how"
         ],
         "clueTypes": {
           "never forget": "情感线索·情感一致",
           "about computers, Hua already understood": "复现线索·同场复现",
-          "people and showed the strong": "情感线索·情感一致"
+          "people and showed the strong": "情感线索·情感一致",
+          "don't know how": "语境线索·否定限定"
         },
         "explanation": "原题14。圈出空格附近的“many don't know how；his work was in”，结合句意、语法和上下文逻辑，可确定选 important；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -221578,12 +221746,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "that really needs more courage",
           "conditions and made a brave",
-          "But she didn't care"
+          "But she didn't care",
+          "couldn't"
         ],
         "clueTypes": {
           "that really needs more courage": "情感线索·情感一致",
           "conditions and made a brave": "情感线索·情感一致",
-          "But she didn't care": "情感线索·情感一致"
+          "But she didn't care": "情感线索·情感一致",
+          "couldn't": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“And she couldn't；delicious food or wear”，结合句意、语法和上下文逻辑，可确定选 enjoy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -221871,12 +222041,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "to your town couldn't come",
           "me and a woman walked",
-          "Last month, I joined"
+          "Last month, I joined",
+          "can't"
         ],
         "clueTypes": {
           "to your town couldn't come": "复现线索·同场复现",
           "me and a woman walked": "复现线索·同场复现",
-          "Last month, I joined": "复现线索·同场复现"
+          "Last month, I joined": "复现线索·同场复现",
+          "can't": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“I just can't；you here,\" she said”，结合句意、语法和上下文逻辑，可确定选 leave；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -222076,11 +222248,13 @@ window.BUILTIN_LESSONS = [
         "answer": "helpful",
         "clues": [
           "so she asked him",
-          "piece of paper and gave"
+          "piece of paper and gave",
+          "not be"
         ],
         "clueTypes": {
           "so she asked him": "逻辑线索·因果",
-          "piece of paper and gave": "复现线索·同场复现"
+          "piece of paper and gave": "复现线索·同场复现",
+          "not be": "语境线索·否定限定"
         },
         "explanation": "原题18。圈出空格附近的“he would not be；in moving, so she”，结合句意、语法和上下文逻辑，可确定选 helpful；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -223708,12 +223882,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "They gave me a lesson",
           "Do remember, a gift",
-          "When you give"
+          "When you give",
+          "isn't any less"
         ],
         "clueTypes": {
           "They gave me a lesson": "情感线索·情感一致",
           "Do remember, a gift": "情感线索·情感一致",
-          "When you give": "情感线索·情感一致"
+          "When you give": "情感线索·情感一致",
+          "isn't any less": "语境线索·否定限定"
         },
         "explanation": "原题25。圈出空格附近的“dollars isn't any less；than one that costs”，结合句意、语法和上下文逻辑，可确定选 valuable；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -224513,10 +224689,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "worry",
         "clues": [
-          "he said to me"
+          "he said to me",
+          "Don't"
         ],
         "clueTypes": {
-          "he said to me": "语境线索·邻近取证"
+          "he said to me": "语境线索·邻近取证",
+          "Don't": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“he said to me”，结合句意、语法和上下文逻辑，可确定选 worry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -224708,11 +224886,11 @@ window.BUILTIN_LESSONS = [
         "answer": "as long as",
         "clues": [
           "you have passion, you can do",
-          "late to learn, and"
+          "never too late to learn, and"
         ],
         "clueTypes": {
           "you have passion, you can do": "逻辑线索·条件",
-          "late to learn, and": "语境线索·邻近取证"
+          "never too late to learn, and": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“late to learn, and；you have passion, you”，结合句意、语法和上下文逻辑，可确定选 as long as；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -224872,14 +225050,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "joy",
         "clues": [
-          "brings us joy",
+          "not only brings us joy",
           "never give up",
           "build a stronger cultural confidence"
         ],
         "clueTypes": {
-          "brings us joy": "复现线索·原词复现",
           "never give up": "情感线索·情感一致",
-          "build a stronger cultural confidence": "情感线索·情感一致"
+          "build a stronger cultural confidence": "情感线索·情感一致",
+          "not only brings us joy": "逻辑线索·并列"
         },
         "explanation": "原题24。圈出空格附近的“After all, the greatest；comes from stepping out”，结合句意、语法和上下文逻辑，可确定选 joy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -225148,13 +225326,13 @@ window.BUILTIN_LESSONS = [
         "answer": "speaking",
         "clues": [
           "activities and speak",
-          "good at speaking",
+          "not very good at speaking",
           "She also learned that"
         ],
         "clueTypes": {
           "activities and speak": "复现线索·派生词复现",
-          "good at speaking": "复现线索·原词复现",
-          "She also learned that": "语境线索·邻近取证"
+          "She also learned that": "语境线索·邻近取证",
+          "not very good at speaking": "复现线索·原词复现"
         },
         "explanation": "原题22。圈出空格附近的“She also learned that；is the best way”，结合句意、语法和上下文逻辑，可确定选 speaking；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -225520,11 +225698,13 @@ window.BUILTIN_LESSONS = [
         "answer": "try out",
         "clues": [
           "shows that trying",
-          "it a try"
+          "it a try",
+          "never be afraid to"
         ],
         "clueTypes": {
           "shows that trying": "复现线索·派生词复现",
-          "it a try": "复现线索·原词复现"
+          "it a try": "复现线索·原词复现",
+          "never be afraid to": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“never be afraid to；After all, growth comes”，结合句意、语法和上下文逻辑，可确定选 try out；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -226398,12 +226578,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "but also",
         "clues": [
-          "the school more beautiful",
+          "not only made the school more beautiful",
           "also provided a peaceful"
         ],
         "clueTypes": {
-          "the school more beautiful": "语境线索·邻近取证",
-          "also provided a peaceful": "语境线索·邻近取证"
+          "also provided a peaceful": "语境线索·邻近取证",
+          "not only made the school more beautiful": "逻辑线索·并列"
         },
         "explanation": "原题22。圈出空格附近的“the school more beautiful；also provided a peaceful”，结合句意、语法和上下文逻辑，可确定选 but also；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -226562,14 +226742,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "talent",
         "clues": [
-          "matter how talented",
+          "no matter how talented",
           "his own talent",
           "boy, he showed great"
         ],
         "clueTypes": {
-          "matter how talented": "复现线索·派生词复现",
           "his own talent": "复现线索·原词复现",
-          "boy, he showed great": "语境线索·邻近取证"
+          "boy, he showed great": "语境线索·邻近取证",
+          "no matter how talented": "逻辑线索·让步"
         },
         "explanation": "原题16。圈出空格附近的“boy, he showed great；in writing with a”，结合句意、语法和上下文逻辑，可确定选 talent；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -227264,11 +227444,11 @@ window.BUILTIN_LESSONS = [
         "answer": "complaint",
         "clues": [
           "even though his coat",
-          "a single word of"
+          "never said a single word of"
         ],
         "clueTypes": {
           "even though his coat": "逻辑线索·让步",
-          "a single word of": "语境线索·邻近取证"
+          "never said a single word of": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“a single word of；even though his coat”，结合句意、语法和上下文逻辑，可确定选 complaint；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -227474,13 +227654,13 @@ window.BUILTIN_LESSONS = [
         "answer": "fun",
         "clues": [
           "But for me, the train",
-          "of great fun",
+          "not only of great fun",
           "me feel peaceful and joyful"
         ],
         "clueTypes": {
           "But for me, the train": "逻辑线索·转折",
-          "of great fun": "复现线索·原词复现",
-          "me feel peaceful and joyful": "复现线索·同场复现"
+          "me feel peaceful and joyful": "复现线索·同场复现",
+          "not only of great fun": "逻辑线索·并列"
         },
         "explanation": "原题16。圈出空格附近的“be part of the”，结合句意、语法和上下文逻辑，可确定选 fun；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -227636,12 +227816,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "me feel peaceful and joyful",
           "me most was its comfortable",
-          "make such a new friend"
+          "make such a new friend",
+          "never"
         ],
         "clueTypes": {
           "me feel peaceful and joyful": "情感线索·情感一致",
           "me most was its comfortable": "情感线索·情感一致",
-          "make such a new friend": "情感线索·情感一致"
+          "make such a new friend": "情感线索·情感一致",
+          "never": "语境线索·否定限定"
         },
         "explanation": "原题23。圈出空格附近的“I have never；to make such a”，结合句意、语法和上下文逻辑，可确定选 expected；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -227870,11 +228052,11 @@ window.BUILTIN_LESSONS = [
         "answer": "our",
         "clues": [
           "but we also need",
-          "only need to introduce"
+          "not only need to introduce"
         ],
         "clueTypes": {
           "but we also need": "逻辑线索·转折",
-          "only need to introduce": "语境线索·邻近取证"
+          "not only need to introduce": "逻辑线索·并列"
         },
         "explanation": "原题6。圈出空格附近的“only need to introduce；tea，but we also”，结合句意、语法和上下文逻辑，可确定选 our；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -229262,11 +229444,13 @@ window.BUILTIN_LESSONS = [
         "answer": "doubt",
         "clues": [
           "because I've always wanted",
-          "that would be China"
+          "that would be China",
+          "Without (a / an)"
         ],
         "clueTypes": {
           "because I've always wanted": "逻辑线索·因果",
-          "that would be China": "语境线索·邻近取证"
+          "that would be China": "语境线索·邻近取证",
+          "Without (a / an)": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“that would be China”，结合句意、语法和上下文逻辑，可确定选 doubt；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -230041,12 +230225,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "eater",
         "clues": [
-          "very brave or open-minded",
+          "never been a very brave or open-minded",
           "and I wouldn't put"
         ],
         "clueTypes": {
-          "very brave or open-minded": "语境线索·邻近取证",
-          "and I wouldn't put": "语境线索·邻近取证"
+          "and I wouldn't put": "语境线索·邻近取证",
+          "never been a very brave or open-minded": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“very brave or open-minded；and I wouldn't put”，结合句意、语法和上下文逻辑，可确定选 eater；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -230066,12 +230250,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "experience to enjoy",
           "end up enjoying",
-          "I enjoyed"
+          "I enjoyed",
+          "not"
         ],
         "clueTypes": {
           "experience to enjoy": "复现线索·原词复现",
           "end up enjoying": "复现线索·派生词复现",
-          "I enjoyed": "复现线索·派生词复现"
+          "I enjoyed": "复现线索·派生词复现",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题20。圈出空格附近的“Beijing, I did not；everything that I tried”，结合句意、语法和上下文逻辑，可确定选 enjoy；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -230188,13 +230374,13 @@ window.BUILTIN_LESSONS = [
         "answer": "new",
         "clues": [
           "Yet more importantly, this",
-          "put anything new",
+          "wouldn't put anything new",
           "an open mind to"
         ],
         "clueTypes": {
           "Yet more importantly, this": "逻辑线索·转折",
-          "put anything new": "复现线索·原词复现",
-          "an open mind to": "语境线索·邻近取证"
+          "an open mind to": "语境线索·邻近取证",
+          "wouldn't put anything new": "复现线索·原词复现"
         },
         "explanation": "原题25。圈出空格附近的“an open mind to”，结合句意、语法和上下文逻辑，可确定选 new；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -231230,12 +231416,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "But they weren't the",
           "the noises came from",
-          "I was used to"
+          "weren't the ones I was used to"
         ],
         "clueTypes": {
           "But they weren't the": "逻辑线索·转折",
           "the noises came from": "语境线索·邻近取证",
-          "I was used to": "语境线索·邻近取证"
+          "weren't the ones I was used to": "语境线索·邻近取证"
         },
         "explanation": "原题18。圈出空格附近的“I was used to；the noises came from”，结合句意、语法和上下文逻辑，可确定选 hearing；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -231482,13 +231668,13 @@ window.BUILTIN_LESSONS = [
         "answer": "important",
         "clues": [
           "made it",
-          "these sometimes, but this became",
+          "don't just do these sometimes, but this became",
           "But the biggest change"
         ],
         "clueTypes": {
           "made it": "情感线索·情感一致",
-          "these sometimes, but this became": "复现线索·同场复现",
-          "But the biggest change": "复现线索·同场复现"
+          "But the biggest change": "复现线索·同场复现",
+          "don't just do these sometimes, but this became": "复现线索·同场复现"
         },
         "explanation": "原题16。圈出空格附近的“Earth has always been；to me in my”，结合句意、语法和上下文逻辑，可确定选 important；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -231529,12 +231715,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "But the biggest change",
           "made it",
-          "these sometimes, but this became"
+          "don't just do these sometimes, but this became"
         ],
         "clueTypes": {
           "But the biggest change": "逻辑线索·转折",
           "made it": "情感线索·情感一致",
-          "these sometimes, but this became": "情感线索·情感一致"
+          "don't just do these sometimes, but this became": "情感线索·情感一致"
         },
         "explanation": "原题18。圈出空格附近的“made was setting a；of Zero Waste”，结合句意、语法和上下文逻辑，可确定选 goal；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -233210,11 +233396,11 @@ window.BUILTIN_LESSONS = [
         "answer": "whenever",
         "clues": [
           "the children are in",
-          "child of his own"
+          "no child of his own"
         ],
         "clueTypes": {
           "the children are in": "语境线索·邻近取证",
-          "child of his own": "语境线索·邻近取证"
+          "no child of his own": "语境线索·邻近取证"
         },
         "explanation": "原题21。圈出空格附近的“child of his own；the children are in”，结合句意、语法和上下文逻辑，可确定选 whenever；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -234126,10 +234312,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "others",
         "clues": [
-          "get on well with"
+          "didn't get on well with"
         ],
         "clueTypes": {
-          "get on well with": "语境线索·邻近取证"
+          "didn't get on well with": "语境线索·邻近取证"
         },
         "explanation": "原题1。圈出空格附近的“get on well with”，结合句意、语法和上下文逻辑，可确定选 others；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -234553,14 +234739,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "model",
         "clues": [
-          "your ordinary model",
+          "not just your ordinary model",
           "from China, grew up",
           "Lu, 23, a fashion"
         ],
         "clueTypes": {
-          "your ordinary model": "复现线索·原词复现",
           "from China, grew up": "语境线索·邻近取证",
-          "Lu, 23, a fashion": "语境线索·邻近取证"
+          "Lu, 23, a fashion": "语境线索·邻近取证",
+          "not just your ordinary model": "复现线索·原词复现"
         },
         "explanation": "原题17。圈出空格附近的“Lu, 23, a fashion；from China, grew up”，结合句意、语法和上下文逻辑，可确定选 model；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -235559,11 +235745,13 @@ window.BUILTIN_LESSONS = [
         "answer": "pain",
         "clues": [
           "so the craftsman was",
-          "would feel pain"
+          "would feel pain",
+          "didn't complained about"
         ],
         "clueTypes": {
           "so the craftsman was": "逻辑线索·因果",
-          "would feel pain": "复现线索·原词复现"
+          "would feel pain": "复现线索·原词复现",
+          "didn't complained about": "语境线索·否定限定"
         },
         "explanation": "原题21。圈出空格附近的“stone didn't complained about；so the craftsman was”，结合句意、语法和上下文逻辑，可确定选 pain；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -237173,13 +237361,13 @@ window.BUILTIN_LESSONS = [
         "answer": "holds",
         "clues": [
           "Years later",
-          "perfection, is what truly",
+          "not perfection, is what truly",
           "a family together"
         ],
         "clueTypes": {
           "Years later": "逻辑线索·时间",
-          "perfection, is what truly": "语境线索·邻近取证",
-          "a family together": "语境线索·邻近取证"
+          "a family together": "语境线索·邻近取证",
+          "not perfection, is what truly": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“perfection, is what truly；a family together”，结合句意、语法和上下文逻辑，可确定选 holds；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -237263,11 +237451,11 @@ window.BUILTIN_LESSONS = [
         "answer": "experiences",
         "clues": [
           "Unluckily, they do",
-          "always have the best"
+          "not always have the best"
         ],
         "clueTypes": {
           "Unluckily, they do": "逻辑线索·时间",
-          "always have the best": "语境线索·邻近取证"
+          "not always have the best": "语境线索·邻近取证"
         },
         "explanation": "原题16。圈出空格附近的“always have the best”，结合句意、语法和上下文逻辑，可确定选 experiences；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -237286,11 +237474,11 @@ window.BUILTIN_LESSONS = [
         "answer": "worry about",
         "clues": [
           "so people don't have",
-          "have to worry"
+          "didn't have to worry"
         ],
         "clueTypes": {
           "so people don't have": "逻辑线索·因果",
-          "have to worry": "复现线索·原词复现"
+          "didn't have to worry": "复现线索·原词复现"
         },
         "explanation": "原题17。圈出空格附近的“people don't have to；where they are going”，结合句意、语法和上下文逻辑，可确定选 worry about；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -237472,13 +237660,13 @@ window.BUILTIN_LESSONS = [
         "answer": "best",
         "clues": [
           "Therefore, group tours are",
-          "have the best",
+          "not always have the best",
           "group tours are the"
         ],
         "clueTypes": {
           "Therefore, group tours are": "逻辑线索·因果",
-          "have the best": "复现线索·原词复现",
-          "group tours are the": "语境线索·邻近取证"
+          "group tours are the": "语境线索·邻近取证",
+          "not always have the best": "复现线索·原词复现"
         },
         "explanation": "原题25。圈出空格附近的“group tours are the；way to travel when”，结合句意、语法和上下文逻辑，可确定选 best；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -237626,14 +237814,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "bravely",
         "clues": [
-          "advanced equipment or foreign help",
+          "no advanced equipment or foreign help",
           "In 1970, China's first",
           "submarine, Long March-1, he"
         ],
         "clueTypes": {
-          "advanced equipment or foreign help": "情感线索·情感一致",
           "In 1970, China's first": "逻辑线索·时间",
-          "submarine, Long March-1, he": "语境线索·邻近取证"
+          "submarine, Long March-1, he": "语境线索·邻近取证",
+          "no advanced equipment or foreign help": "情感线索·情感一致"
         },
         "explanation": "原题19。圈出空格附近的“submarine, Long March-1, he；became the oldest crew”，结合句意、语法和上下文逻辑，可确定选 bravely；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -237726,12 +237914,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "protect",
         "clues": [
-          "seek fame, they silently",
+          "don't seek fame, they silently",
           "their nation's future"
         ],
         "clueTypes": {
-          "seek fame, they silently": "语境线索·邻近取证",
-          "their nation's future": "语境线索·邻近取证"
+          "their nation's future": "语境线索·邻近取证",
+          "don't seek fame, they silently": "语境线索·邻近取证"
         },
         "explanation": "原题23。圈出空格附近的“seek fame, they silently；their nation's future”，结合句意、语法和上下文逻辑，可确定选 protect；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -238378,11 +238566,11 @@ window.BUILTIN_LESSONS = [
         "answer": "chance",
         "clues": [
           "to understand the world",
-          "a difficulty, but a"
+          "not a difficulty, but a"
         ],
         "clueTypes": {
           "to understand the world": "语境线索·邻近取证",
-          "a difficulty, but a": "语境线索·邻近取证"
+          "not a difficulty, but a": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“a difficulty, but a；to understand the world”，结合句意、语法和上下文逻辑，可确定选 chance；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -238459,14 +238647,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "pleased",
         "clues": [
-          "communicate, but he seemed",
-          "able to communicate, but",
+          "wasn't able to communicate, but he seemed",
+          "wasn't able to communicate, but",
           "what a pleasure"
         ],
         "clueTypes": {
-          "communicate, but he seemed": "逻辑线索·转折",
-          "able to communicate, but": "情感线索·情感变化",
-          "what a pleasure": "复现线索·派生词复现"
+          "what a pleasure": "复现线索·派生词复现",
+          "wasn't able to communicate, but he seemed": "逻辑线索·转折",
+          "wasn't able to communicate, but": "情感线索·情感变化"
         },
         "explanation": "原题16。圈出空格附近的“communicate, but he seemed；sitting in the sand”，结合句意、语法和上下文逻辑，可确定选 pleased；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -238978,12 +239166,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "but the rock in",
           "Jack and his father saw",
-          "the rock in the"
+          "not the rock in the"
         ],
         "clueTypes": {
           "but the rock in": "逻辑线索·转折",
           "Jack and his father saw": "复现线索·同场复现",
-          "the rock in the": "语境线索·邻近取证"
+          "not the rock in the": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“the rock in the；but the rock in”，结合句意、语法和上下文逻辑，可确定选 eyes；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -239394,12 +239582,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "a better rider",
           "but we need to",
-          "wait to ride"
+          "can't wait to ride"
         ],
         "clueTypes": {
           "a better rider": "复现线索·派生词复现",
           "but we need to": "逻辑线索·转折",
-          "wait to ride": "复现线索·派生词复现"
+          "can't wait to ride": "复现线索·派生词复现"
         },
         "explanation": "原题17。圈出空格附近的“Piper for our newer；this year”，结合句意、语法和上下文逻辑，可确定选 riders；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -239680,13 +239868,13 @@ window.BUILTIN_LESSONS = [
         "answer": "impolite",
         "clues": [
           "He was so",
-          "matter how impolite",
-          "knew his first"
+          "No matter how impolite",
+          "no one even knew his first"
         ],
         "clueTypes": {
           "He was so": "逻辑线索·因果",
-          "matter how impolite": "复现线索·原词复现",
-          "knew his first": "逻辑线索·时间"
+          "No matter how impolite": "逻辑线索·让步",
+          "no one even knew his first": "逻辑线索·时间"
         },
         "explanation": "原题16。圈出空格附近的“He was so；to his neighbors that”，结合句意、语法和上下文逻辑，可确定选 impolite；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -239752,14 +239940,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "gone",
         "clues": [
-          "to anyone, and he left",
+          "never said hello to anyone, and he left",
           "But as time went",
           "that his rubbish was"
         ],
         "clueTypes": {
-          "to anyone, and he left": "复现线索·同场复现",
           "But as time went": "复现线索·同场复现",
-          "that his rubbish was": "语境线索·邻近取证"
+          "that his rubbish was": "语境线索·邻近取证",
+          "never said hello to anyone, and he left": "复现线索·同场复现"
         },
         "explanation": "原题19。圈出空格附近的“that his rubbish was；In its place, he”，结合句意、语法和上下文逻辑，可确定选 gone；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -240091,13 +240279,13 @@ window.BUILTIN_LESSONS = [
         "answer": "hard",
         "clues": [
           "but Ms",
-          "to start,\" I replied sadly",
+          "don't know where to start,\" I replied sadly",
           "my bedroom, I felt upset"
         ],
         "clueTypes": {
           "but Ms": "逻辑线索·转折",
-          "to start,\" I replied sadly": "情感线索·情感一致",
-          "my bedroom, I felt upset": "情感线索·情感一致"
+          "my bedroom, I felt upset": "情感线索·情感一致",
+          "don't know where to start,\" I replied sadly": "情感线索·情感一致"
         },
         "explanation": "原题20。圈出空格附近的“It was；but Ms”，结合句意、语法和上下文逻辑，可确定选 hard；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -241106,10 +241294,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "speed",
         "clues": [
-          "keep up with his"
+          "couldn't keep up with his"
         ],
         "clueTypes": {
-          "keep up with his": "语境线索·邻近取证"
+          "couldn't keep up with his": "语境线索·邻近取证"
         },
         "explanation": "原题24。圈出空格附近的“keep up with his”，结合句意、语法和上下文逻辑，可确定选 speed；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -242315,11 +242503,11 @@ window.BUILTIN_LESSONS = [
         "answer": "exploring",
         "clues": [
           "the secrets of nature",
-          "lost his interest in"
+          "never lost his interest in"
         ],
         "clueTypes": {
           "the secrets of nature": "语境线索·邻近取证",
-          "lost his interest in": "语境线索·邻近取证"
+          "never lost his interest in": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“lost his interest in；the secrets of nature”，结合句意、语法和上下文逻辑，可确定选 exploring；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -242908,10 +243096,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "necessity",
         "clues": [
-          "an option—it's a"
+          "not an option—it's a"
         ],
         "clueTypes": {
-          "an option—it's a": "语境线索·邻近取证"
+          "not an option—it's a": "语境线索·邻近取证"
         },
         "explanation": "原题25。圈出空格附近的“an option—it's a”，结合句意、语法和上下文逻辑，可确定选 necessity；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -243485,14 +243673,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "realized",
         "clues": [
-          "the money, real",
+          "wasn't the money, real",
           "he realized",
           "Suddenly, he"
         ],
         "clueTypes": {
-          "the money, real": "复现线索·派生词复现",
           "he realized": "复现线索·原词复现",
-          "Suddenly, he": "逻辑线索·时间"
+          "Suddenly, he": "逻辑线索·时间",
+          "wasn't the money, real": "复现线索·派生词复现"
         },
         "explanation": "原题24。圈出空格附近的“Suddenly, he；that it wasn't the”，结合句意、语法和上下文逻辑，可确定选 realized；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -243626,12 +243814,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "my vacation",
           "However, I'd made the",
-          "any of the languages"
+          "not learning any of the languages"
         ],
         "clueTypes": {
           "my vacation": "逻辑线索·关系词",
           "However, I'd made the": "逻辑线索·转折",
-          "any of the languages": "语境线索·邻近取证"
+          "not learning any of the languages": "语境线索·邻近取证"
         },
         "explanation": "原题17。圈出空格附近的“any of the languages；my vacation”，结合句意、语法和上下文逻辑，可确定选 before；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -245537,13 +245725,13 @@ window.BUILTIN_LESSONS = [
         "answer": "patiently",
         "clues": [
           "with the message and hoped",
-          "phone at hand, Sun tried",
+          "Without a cell phone at hand, Sun tried",
           "to do his homework"
         ],
         "clueTypes": {
           "with the message and hoped": "情感线索·情感一致",
-          "phone at hand, Sun tried": "情感线索·情感一致",
-          "to do his homework": "语境线索·邻近取证"
+          "to do his homework": "语境线索·邻近取证",
+          "Without a cell phone at hand, Sun tried": "情感线索·情感一致"
         },
         "explanation": "原题23。圈出空格附近的“to do his homework”，结合句意、语法和上下文逻辑，可确定选 patiently；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -245806,14 +245994,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "give up",
         "clues": [
-          "but none of us",
+          "not easy but none of us",
           "in donations from her friends",
           "money to offer some help"
         ],
         "clueTypes": {
-          "but none of us": "逻辑线索·转折",
           "in donations from her friends": "复现线索·同场复现",
-          "money to offer some help": "复现线索·同场复现"
+          "money to offer some help": "复现线索·同场复现",
+          "not easy but none of us": "逻辑线索·转折"
         },
         "explanation": "原题22。圈出空格附近的“but none of us”，结合句意、语法和上下文逻辑，可确定选 give up；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -246552,12 +246740,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "I couldn't believe",
           "final exams ended, I dreamed",
-          "wanted to leave his comfort"
+          "wanted to leave his comfort",
+          "couldn't"
         ],
         "clueTypes": {
           "I couldn't believe": "复现线索·原词复现",
           "final exams ended, I dreamed": "复现线索·同场复现",
-          "wanted to leave his comfort": "情感线索·情感一致"
+          "wanted to leave his comfort": "情感线索·情感一致",
+          "couldn't": "语境线索·否定限定"
         },
         "explanation": "原题17。圈出空格附近的“I couldn't；my ears”，结合句意、语法和上下文逻辑，可确定选 believe；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -246833,12 +247023,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "I needed windows",
           "a big window",
-          "of the wind"
+          "of the wind",
+          "not even a"
         ],
         "clueTypes": {
           "I needed windows": "复现线索·派生词复现",
           "a big window": "复现线索·原词复现",
-          "of the wind": "复现线索·派生词复现"
+          "of the wind": "复现线索·派生词复现",
+          "not even a": "语境线索·否定限定"
         },
         "explanation": "原题16。圈出空格附近的“door, not even a；and the temperature inside”，结合句意、语法和上下文逻辑，可确定选 window；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -246856,14 +247048,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "comfortable",
         "clues": [
-          "make me comfortable",
+          "not make me comfortable",
           "gathered a group of friends",
           "I rented from my friend"
         ],
         "clueTypes": {
-          "make me comfortable": "复现线索·原词复现",
           "gathered a group of friends": "情感线索·情感一致",
-          "I rented from my friend": "情感线索·情感一致"
+          "I rented from my friend": "情感线索·情感一致",
+          "not make me comfortable": "复现线索·原词复现"
         },
         "explanation": "原题17。圈出空格附近的“house, a house close”，结合句意、语法和上下文逻辑，可确定选 comfortable；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -247202,12 +247394,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "but Wang Li never",
           "hard work",
-          "gave up"
+          "never gave up"
         ],
         "clueTypes": {
           "but Wang Li never": "逻辑线索·转折",
           "hard work": "情感线索·情感一致",
-          "gave up": "情感线索·情感一致"
+          "never gave up": "情感线索·情感一致"
         },
         "explanation": "原题19。圈出空格附近的“The journey was definitely；but Wang Li never”，结合句意、语法和上下文逻辑，可确定选 difficult；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -247496,13 +247688,13 @@ window.BUILTIN_LESSONS = [
         "answer": "fear",
         "clues": [
           "because they were afraid",
-          "to be feared",
+          "not to be feared",
           "they were afraid of losing"
         ],
         "clueTypes": {
           "because they were afraid": "逻辑线索·因果",
-          "to be feared": "复现线索·派生词复现",
-          "they were afraid of losing": "情感线索·情感一致"
+          "they were afraid of losing": "情感线索·情感一致",
+          "not to be feared": "复现线索·派生词复现"
         },
         "explanation": "原题19。圈出空格附近的“larks were in great；because they were afraid”，结合句意、语法和上下文逻辑，可确定选 fear；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -247545,10 +247737,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "worry",
         "clues": [
-          "now, my children,\" said"
+          "now, my children,\" said",
+          "no need to"
         ],
         "clueTypes": {
-          "now, my children,\" said": "语境线索·邻近取证"
+          "now, my children,\" said": "语境线索·邻近取证",
+          "no need to": "语境线索·否定限定"
         },
         "explanation": "原题21。圈出空格附近的“is no need to；now, my children,\" said”，结合句意、语法和上下文逻辑，可确定选 worry；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -247729,14 +247923,14 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "played",
         "clues": [
-          "allowed to play",
+          "not allowed to play",
           "cold, she plays",
           "by an 80-year-old woman"
         ],
         "clueTypes": {
-          "allowed to play": "复现线索·派生词复现",
           "cold, she plays": "复现线索·派生词复现",
-          "by an 80-year-old woman": "语境线索·邻近取证"
+          "by an 80-year-old woman": "语境线索·邻近取证",
+          "not allowed to play": "复现线索·派生词复现"
         },
         "explanation": "原题16。圈出空格附近的“by an 80-year-old woman”，结合句意、语法和上下文逻辑，可确定选 played；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -247923,12 +248117,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "Even though Qu got",
           "She gives",
-          "life as a wonderful dream"
+          "life as a wonderful dream",
+          "didn't"
         ],
         "clueTypes": {
           "Even though Qu got": "逻辑线索·让步",
           "She gives": "复现线索·派生词复现",
-          "life as a wonderful dream": "情感线索·情感一致"
+          "life as a wonderful dream": "情感线索·情感一致",
+          "didn't": "语境线索·否定限定"
         },
         "explanation": "原题24。圈出空格附近的“illness in 2017, she didn't”，结合句意、语法和上下文逻辑，可确定选 give up；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -248475,12 +248671,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "people like you to help",
           "way of doing something meaningful",
-          "turtles in the cage, slowly"
+          "turtles in the cage, slowly",
+          "don't have"
         ],
         "clueTypes": {
           "people like you to help": "复现线索·同场复现",
           "way of doing something meaningful": "情感线索·情感一致",
-          "turtles in the cage, slowly": "情感线索·情感一致"
+          "turtles in the cage, slowly": "情感线索·情感一致",
+          "don't have": "语境线索·否定限定"
         },
         "explanation": "原题22。圈出空格附近的“these turtles don't have；people like you to”，结合句意、语法和上下文逻辑，可确定选 kind；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -248500,12 +248698,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "So how exactly are",
           "way of doing something meaningful",
-          "your time could be better"
+          "don't you think your time could be better"
         ],
         "clueTypes": {
           "So how exactly are": "逻辑线索·因果",
           "way of doing something meaningful": "情感线索·情感一致",
-          "your time could be better": "情感线索·情感一致"
+          "don't you think your time could be better": "情感线索·情感一致"
         },
         "explanation": "原题23。圈出空格附近的“how exactly are your；here making a difference”，结合句意、语法和上下文逻辑，可确定选 efforts；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -248754,12 +248952,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "chance",
         "clues": [
-          "have the chance",
+          "didn't have the chance",
           "decided to take the"
         ],
         "clueTypes": {
-          "have the chance": "复现线索·原词复现",
-          "decided to take the": "语境线索·邻近取证"
+          "decided to take the": "语境线索·邻近取证",
+          "didn't have the chance": "复现线索·原词复现"
         },
         "explanation": "原题21。圈出空格附近的“decided to take the”，结合句意、语法和上下文逻辑，可确定选 chance；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -249229,13 +249427,13 @@ window.BUILTIN_LESSONS = [
         "answer": "yards",
         "clues": [
           "make their yards",
-          "a front yard",
+          "without a front yard",
           "usually have their own"
         ],
         "clueTypes": {
           "make their yards": "复现线索·原词复现",
-          "a front yard": "复现线索·派生词复现",
-          "usually have their own": "语境线索·邻近取证"
+          "usually have their own": "语境线索·邻近取证",
+          "without a front yard": "复现线索·派生词复现"
         },
         "explanation": "原题16。圈出空格附近的“usually have their own”，结合句意、语法和上下文逻辑，可确定选 yards；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -250799,12 +250997,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "improve",
         "clues": [
-          "and I had to",
+          "didn't like it and I had to",
           "my story"
         ],
         "clueTypes": {
-          "and I had to": "语境线索·邻近取证",
-          "my story": "语境线索·邻近取证"
+          "my story": "语境线索·邻近取证",
+          "didn't like it and I had to": "语境线索·邻近取证"
         },
         "explanation": "原题19。圈出空格附近的“and I had to；my story”，结合句意、语法和上下文逻辑，可确定选 improve；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -251357,12 +251555,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "because of its history",
           "More importantly",
-          "as an important"
+          "not only as an important"
         ],
         "clueTypes": {
           "because of its history": "逻辑线索·因果",
           "More importantly": "复现线索·派生词复现",
-          "as an important": "复现线索·原词复现"
+          "not only as an important": "逻辑线索·并列"
         },
         "explanation": "原题17。圈出空格附近的“Plum flower is very；to us Chinese because”，结合句意、语法和上下文逻辑，可确定选 important；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -252579,12 +252777,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "never give up",
           "to open another two training",
-          "up, you will be successful"
+          "never give up, you will be successful"
         ],
         "clueTypes": {
           "never give up": "情感线索·情感一致",
           "to open another two training": "情感线索·情感一致",
-          "up, you will be successful": "情感线索·情感一致"
+          "never give up, you will be successful": "情感线索·情感一致"
         },
         "explanation": "原题19。圈出空格附近的“his shop and was；at his talent”，结合句意、语法和上下文逻辑，可确定选 amazed；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -252676,13 +252874,13 @@ window.BUILTIN_LESSONS = [
         "answer": "problem",
         "clues": [
           "isn't blindness, but losing",
-          "give up",
+          "never give up",
           "poor eyesight, he completely lost"
         ],
         "clueTypes": {
           "isn't blindness, but losing": "逻辑线索·转折",
-          "give up": "情感线索·情感一致",
-          "poor eyesight, he completely lost": "复现线索·同场复现"
+          "poor eyesight, he completely lost": "复现线索·同场复现",
+          "never give up": "情感线索·情感一致"
         },
         "explanation": "原题23。圈出空格附近的“The real；isn't blindness, but losing”，结合句意、语法和上下文逻辑，可确定选 problem；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -254131,12 +254329,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "but",
         "clues": [
-          "only learn from books",
+          "not only learn from books",
           "also learn from daily"
         ],
         "clueTypes": {
-          "only learn from books": "逻辑线索·转折",
-          "also learn from daily": "语境线索·邻近取证"
+          "also learn from daily": "语境线索·邻近取证",
+          "not only learn from books": "逻辑线索·并列"
         },
         "explanation": "原题22。圈出空格附近的“only learn from books；also learn from daily”，结合句意、语法和上下文逻辑，可确定选 but；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -254988,10 +255186,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "take care of",
         "clues": [
-          "will now take"
+          "will now take",
+          "not have the money to"
         ],
         "clueTypes": {
-          "will now take": "复现线索·原词复现"
+          "will now take": "复现线索·原词复现",
+          "not have the money to": "语境线索·否定限定"
         },
         "explanation": "原题15。圈出空格附近的“have the money to；poor people”，结合句意、语法和上下文逻辑，可确定选 take care of；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -255055,10 +255255,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "hunger",
         "clues": [
-          "see children die from"
+          "not want to see children die from"
         ],
         "clueTypes": {
-          "see children die from": "语境线索·邻近取证"
+          "not want to see children die from": "语境线索·邻近取证"
         },
         "explanation": "原题18。圈出空格附近的“see children die from”，结合句意、语法和上下文逻辑，可确定选 hunger；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -255840,12 +256040,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "because the year is",
           "But the mother-of",
-          "I won't stop"
+          "I won't stop",
+          "no plan to"
         ],
         "clueTypes": {
           "because the year is": "逻辑线索·因果",
           "But the mother-of": "逻辑线索·转折",
-          "I won't stop": "复现线索·原词复现"
+          "I won't stop": "复现线索·原词复现",
+          "no plan to": "语境线索·否定限定"
         },
         "explanation": "原题19。圈出空格附近的“has no plan to；just because the year”，结合句意、语法和上下文逻辑，可确定选 stop；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -256151,13 +256353,13 @@ window.BUILTIN_LESSONS = [
         "answer": "providing",
         "clues": [
           "However, the plants don't",
-          "the obvious, but",
-          "extra water he is"
+          "not seeing the obvious, but",
+          "don't need the extra water he is"
         ],
         "clueTypes": {
           "However, the plants don't": "逻辑线索·转折",
-          "the obvious, but": "逻辑线索·转折",
-          "extra water he is": "语境线索·邻近取证"
+          "not seeing the obvious, but": "逻辑线索·转折",
+          "don't need the extra water he is": "语境线索·邻近取证"
         },
         "explanation": "原题20。圈出空格附近的“extra water he is；He is not seeing”，结合句意、语法和上下文逻辑，可确定选 providing；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -256858,10 +257060,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "impossible",
         "clues": [
-          "these dreams may sound"
+          "these dreams may sound",
+          "no matter how"
         ],
         "clueTypes": {
-          "these dreams may sound": "语境线索·邻近取证"
+          "these dreams may sound": "语境线索·邻近取证",
+          "no matter how": "逻辑线索·让步"
         },
         "explanation": "原题25。圈出空格附近的“dreams, no matter how；these dreams may sound”，结合句意、语法和上下文逻辑，可确定选 impossible；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -259313,10 +259517,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "practised",
         "clues": [
-          "gave up practising"
+          "never gave up practising"
         ],
         "clueTypes": {
-          "gave up practising": "复现线索·派生词复现"
+          "never gave up practising": "复现线索·派生词复现"
         },
         "explanation": "原题2。圈出空格附近的“The nightingale；day and night”，结合句意、语法和上下文逻辑，可确定选 practised；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -259451,10 +259655,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "tiring",
         "clues": [
-          "practising even though it's"
+          "never gave up practising even though it's"
         ],
         "clueTypes": {
-          "practising even though it's": "逻辑线索·让步"
+          "never gave up practising even though it's": "逻辑线索·让步"
         },
         "explanation": "原题8。圈出空格附近的“practising even though it's；and gave him a”，结合句意、语法和上下文逻辑，可确定选 tiring；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -259919,12 +260123,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "especially",
         "clues": [
-          "to touch her treasures",
+          "not like anyone to touch her treasures",
           "her cup for skating"
         ],
         "clueTypes": {
-          "to touch her treasures": "语境线索·邻近取证",
-          "her cup for skating": "语境线索·邻近取证"
+          "her cup for skating": "语境线索·邻近取证",
+          "not like anyone to touch her treasures": "语境线索·邻近取证"
         },
         "explanation": "原题2。圈出空格附近的“to touch her treasures；her cup for skating”，结合句意、语法和上下文逻辑，可确定选 especially；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -260283,12 +260487,14 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "success but also encouraged",
           "and make great",
-          "From his first"
+          "From his first",
+          "not only made"
         ],
         "clueTypes": {
           "success but also encouraged": "逻辑线索·转折",
           "and make great": "复现线索·原词复现",
-          "From his first": "逻辑线索·时间"
+          "From his first": "逻辑线索·时间",
+          "not only made": "逻辑线索·并列"
         },
         "explanation": "原题5。圈出空格附近的“has not only made；success but also encouraged”，结合句意、语法和上下文逻辑，可确定选 great；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -260600,12 +260806,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "Though the fox couldn't believe",
           "of shouting angrily, he smiled",
-          "he heard, he agreed happily"
+          "couldn't believe what he heard, he agreed happily"
         ],
         "clueTypes": {
           "Though the fox couldn't believe": "情感线索·情感一致",
           "of shouting angrily, he smiled": "情感线索·情感一致",
-          "he heard, he agreed happily": "情感线索·情感一致"
+          "couldn't believe what he heard, he agreed happily": "情感线索·情感一致"
         },
         "explanation": "原题5。圈出空格附近的“to the chicken shed；without making any sound”，结合句意、语法和上下文逻辑，可确定选 quietly；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -260994,12 +261200,12 @@ window.BUILTIN_LESSONS = [
         "clues": [
           "already inside me, just waiting",
           "he relaxed, feeling the warmth",
-          "make me angry,\" he realized"
+          "didn't make me angry,\" he realized"
         ],
         "clueTypes": {
           "already inside me, just waiting": "情感线索·情感一致",
           "he relaxed, feeling the warmth": "复现线索·同场复现",
-          "make me angry,\" he realized": "情感线索·情感一致"
+          "didn't make me angry,\" he realized": "情感线索·情感一致"
         },
         "explanation": "原题9。圈出空格附近的“troubled him, he would；and remind himself, \"It's”，结合句意、语法和上下文逻辑，可确定选 smile；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -261468,13 +261674,13 @@ window.BUILTIN_LESSONS = [
         "answer": "difficult",
         "clues": [
           "others made him feel unhappy",
-          "agree, but he was afraid",
+          "didn't agree, but he was afraid",
           "It's too"
         ],
         "clueTypes": {
           "others made him feel unhappy": "情感线索·情感一致",
-          "agree, but he was afraid": "情感线索·情感一致",
-          "It's too": "语境线索·邻近取证"
+          "It's too": "语境线索·邻近取证",
+          "didn't agree, but he was afraid": "情感线索·情感一致"
         },
         "explanation": "原题4。圈出空格附近的“It's too；for me”，结合句意、语法和上下文逻辑，可确定选 difficult；其余选项与该处语境或搭配不符。",
         "collocation": null
@@ -261655,7 +261861,11 @@ window.BUILTIN_LESSONS = [
       "reason": "首句交代老师在中学上课；尾句用 We need to 和 only then can we solve it 提出解决问题的启示。首尾支持预判文章从课堂故事引出道理，中间具体发生什么仍需读正文，不能据此推断拉绳情节或情绪转折。尾句第10空暂不补答案。",
       "kind": "structure",
       "shape": "课堂故事—道理启示",
-      "options": ["课堂故事—道理启示", "旅行经历—风景介绍", "实验过程—操作说明"],
+      "options": [
+        "课堂故事—道理启示",
+        "旅行经历—风景介绍",
+        "实验过程—操作说明"
+      ],
       "retry_hint": "只看已展示的首尾句：开头是谁在做什么？结尾是在介绍风景、说明操作，还是提出解决问题的启示？",
       "shape_reason": "首句交代老师在中学上课；尾句用 We need to 和 only then can we solve it 提出解决问题的启示。可先预判文章从课堂故事引出道理，中间情节仍需阅读确认。知道大致方向，有助于后面选词时检查是否符合上下文，但每一空仍须找到具体证据；第10空暂不补答案。"
     },
@@ -261746,10 +261956,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "easy",
         "clues": [
-          "The rope seems to have __4__ from the outside, but from the inside it is still the same rope"
+          "The rope seems to have __4__ from the outside, but from the inside it is still the same rope",
+          "not"
         ],
         "clueTypes": {
-          "The rope seems to have __4__ from the outside, but from the inside it is still the same rope": "逻辑线索·转折"
+          "The rope seems to have __4__ from the outside, but from the inside it is still the same rope": "逻辑线索·转折",
+          "not": "语境线索·否定限定"
         },
         "explanation": "原题13。but 把外观变化和绳子本身不变并列对照，因此这个问题不容易回答。注意空前有 not，选 easy；not hard 会变成「不难」，与下文解释相反。",
         "collocation": null
@@ -261897,10 +262109,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "cause",
         "clues": [
-          "the reasons that cause the problems"
+          "don't even know the reasons that cause the problems"
         ],
         "clueTypes": {
-          "the reasons that cause the problems": "复现线索·同义复现"
+          "don't even know the reasons that cause the problems": "复现线索·同义复现"
         },
         "explanation": "原题20。前文说许多人连引起问题的原因都不知道。尾句要求先弄清问题的成因，the cause of a problem 与上文呼应，选 cause；result 是结果，plan 是计划，secret 是秘密。",
         "collocation": null
@@ -262528,10 +262740,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "have",
         "clues": [
-          "people didn’t have such a comfortable life either"
+          "people didn’t have such a comfortable life either",
+          "didn’t"
         ],
         "clueTypes": {
-          "people didn’t have such a comfortable life either": "复现线索·原词复现"
+          "people didn’t have such a comfortable life either": "复现线索·原词复现",
+          "didn’t": "语境线索·否定限定"
         },
         "explanation": "原题16。前后两句用 didn’t have 和 either 并列说明过去所缺少的事物：没有现代机器，也过不上那样舒适的生活。选 have。buy 只说明买不买，不能表达当时是否具备现代机器。",
         "collocation": null
@@ -263262,10 +263476,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "eyes",
         "clues": [
-          "I stared at the numbers"
+          "I stared at the numbers",
+          "couldn’t believe my"
         ],
         "clueTypes": {
-          "I stared at the numbers": "语境线索·邻近取证"
+          "I stared at the numbers": "语境线索·邻近取证",
+          "couldn’t believe my": "语境线索·否定限定"
         },
         "explanation": "原题19。stared at 表明作者亲眼看到数字规律。couldn’t believe my eyes 表示简直不敢相信眼前所见。ears 对应听觉，hands 和 feet 不符合搭配。",
         "collocation": null
@@ -263390,10 +263606,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "completely",
         "clues": [
-          "removed part of it"
+          "removed part of it",
+          "not be taken out"
         ],
         "clueTypes": {
-          "removed part of it": "逻辑线索·转折"
+          "removed part of it": "逻辑线索·转折",
+          "not be taken out": "语境线索·否定限定"
         },
         "explanation": "原题12。前面说已切除一部分，后面用 However 补充因位置危险无法全部切除，选 A completely。partly 与前文已切除一部分矛盾。",
         "collocation": null
@@ -263731,10 +263949,12 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "large",
         "clues": [
-          "money is not a problem for most schools"
+          "money is not a problem for most schools",
+          "doesn’t have to be very"
         ],
         "clueTypes": {
-          "money is not a problem for most schools": "语境线索·邻近取证"
+          "money is not a problem for most schools": "语境线索·邻近取证",
+          "doesn’t have to be very": "语境线索·否定限定"
         },
         "explanation": "原题31。so 引出费用不成问题，前面说明花园无需很大。large 描述整体规模。",
         "collocation": null
@@ -264122,637 +264342,643 @@ window.BUILTIN_LESSONS = [
     "update_tag": "2026年11月更新",
     "update_seq": 194
   },
-{
-  "id": "cloze-guangzhou-huafu-2026-grade9-midterm",
-  "freezeClues": true,
-  "title_cn": "2026年华南师范大学附属中学九年级上学期期中考试",
-  "title_en": "Cathy and her swimming journey",
-  "level": "九上",
-  "difficulty": "较难",
-  "article_type": "记叙文",
-  "lesson_type": "校内真题",
-  "source_kind": "期中真题",
-  "region": "广州",
-  "source": "2026年华南师范大学附属中学九年级上学期期中考试",
-  "exam_year": 2026,
-  "tags": [
-    "九上",
-    "期中真题",
-    "完形填空",
-    "华附",
-    "坚持与成长"
-  ],
-  "first_sentence": "The journey my daughter Cathy has had with her swimming is as long as it is beautiful.",
-  "last_sentence": "After all she had been through in her ten years, this was truly her __20__ hour.",
-  "article_text_with_blanks": "The journey my daughter Cathy has had with her swimming is as long as it is beautiful. Cathy suffered from a terrible __11__ in her early childhood. After years of regular treatment, she __12__ became healthy.\nTwo years ago, while Cathy was watching the Olympics, a dream came into her sweet little head — to be a swimmer. Last summer, she wanted to __13__ our local swim team. She practiced hard and finally made it.\nThe team practice turned out to be much __14__ than expected. She coughed a lot and could hardly survive her first few weeks. Hearing her coughing badly one night, I decided to pull her from it all. But Cathy woke me up early next morning, wearing her swimsuit and ready to go! I told her she shouldn't swim after a whole night's coughing, but she refused to __15__ and still wanted to go.\nFrom that day on, Cathy kept swimming and didn't __16__ a single practice. She had a strong wish to be the best she could be. She was growing and changing right before my eyes, into this __17__ human being. There were sad moments, of course: often she would be the last swimmer in the race. It was hard for Cathy to accept that she wasn't a winner — ever. But that didn't stop her trying.\nThen came the final awards event at the end of the year. Cathy didn't __18__ any award but was still there to cheer on her friends and praise their good performance. As the event was ending, I suddenly heard the teacher call out, “The highest honor goes to Cathy!” Looking around, he continued, “Cathy has inspired us with her will. Skills and talents can bring success, but the heart is the greatest __19__ one can hold.”\nIt was the greatest moment of my daughter's life. After all she had been through in her ten years, this was truly her __20__ hour.",
-  "reading_sentences": [
-    "The journey my daughter Cathy has had with her swimming is as long as it is beautiful.",
-    "Cathy suffered from a terrible __11__ in her early childhood.",
-    "After years of regular treatment, she __12__ became healthy.",
-    "Two years ago, while Cathy was watching the Olympics, a dream came into her sweet little head — to be a swimmer.",
-    "Last summer, she wanted to __13__ our local swim team.",
-    "She practiced hard and finally made it.",
-    "The team practice turned out to be much __14__ than expected.",
-    "She coughed a lot and could hardly survive her first few weeks.",
-    "Hearing her coughing badly one night, I decided to pull her from it all.",
-    "But Cathy woke me up early next morning, wearing her swimsuit and ready to go!",
-    "I told her she shouldn't swim after a whole night's coughing, but she refused to __15__ and still wanted to go.",
-    "From that day on, Cathy kept swimming and didn't __16__ a single practice.",
-    "She had a strong wish to be the best she could be.",
-    "She was growing and changing right before my eyes, into this __17__ human being.",
-    "There were sad moments, of course: often she would be the last swimmer in the race.",
-    "It was hard for Cathy to accept that she wasn't a winner — ever.",
-    "But that didn't stop her trying.",
-    "Then came the final awards event at the end of the year.",
-    "Cathy didn't __18__ any award but was still there to cheer on her friends and praise their good performance.",
-    "As the event was ending, I suddenly heard the teacher call out, “The highest honor goes to Cathy!”",
-    "Looking around, he continued, “Cathy has inspired us with her will.",
-    "Skills and talents can bring success, but the heart is the greatest __19__ one can hold.”",
-    "It was the greatest moment of my daughter's life.",
-    "After all she had been through in her ten years, this was truly her __20__ hour."
-  ],
-  "reading_sentence_count": 24,
-  "questions": [
-    {
-      "q": 11,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "failure",
-        "stress",
-        "illness",
-        "loss"
-      ],
-      "answer": "illness",
-      "clues": [
-        "years of regular treatment",
-        "became healthy"
-      ],
-      "clueTypes": {
-        "years of regular treatment": "语境线索·邻近取证",
-        "became healthy": "语境线索·邻近取证"
+  {
+    "id": "cloze-guangzhou-huafu-2026-grade9-midterm",
+    "freezeClues": true,
+    "title_cn": "2026年华南师范大学附属中学九年级上学期期中考试",
+    "title_en": "Cathy and her swimming journey",
+    "level": "九上",
+    "difficulty": "较难",
+    "article_type": "记叙文",
+    "lesson_type": "校内真题",
+    "source_kind": "期中真题",
+    "region": "广州",
+    "source": "2026年华南师范大学附属中学九年级上学期期中考试",
+    "exam_year": 2026,
+    "tags": [
+      "九上",
+      "期中真题",
+      "完形填空",
+      "华附",
+      "坚持与成长"
+    ],
+    "first_sentence": "The journey my daughter Cathy has had with her swimming is as long as it is beautiful.",
+    "last_sentence": "After all she had been through in her ten years, this was truly her __20__ hour.",
+    "article_text_with_blanks": "The journey my daughter Cathy has had with her swimming is as long as it is beautiful. Cathy suffered from a terrible __11__ in her early childhood. After years of regular treatment, she __12__ became healthy.\nTwo years ago, while Cathy was watching the Olympics, a dream came into her sweet little head — to be a swimmer. Last summer, she wanted to __13__ our local swim team. She practiced hard and finally made it.\nThe team practice turned out to be much __14__ than expected. She coughed a lot and could hardly survive her first few weeks. Hearing her coughing badly one night, I decided to pull her from it all. But Cathy woke me up early next morning, wearing her swimsuit and ready to go! I told her she shouldn't swim after a whole night's coughing, but she refused to __15__ and still wanted to go.\nFrom that day on, Cathy kept swimming and didn't __16__ a single practice. She had a strong wish to be the best she could be. She was growing and changing right before my eyes, into this __17__ human being. There were sad moments, of course: often she would be the last swimmer in the race. It was hard for Cathy to accept that she wasn't a winner — ever. But that didn't stop her trying.\nThen came the final awards event at the end of the year. Cathy didn't __18__ any award but was still there to cheer on her friends and praise their good performance. As the event was ending, I suddenly heard the teacher call out, “The highest honor goes to Cathy!” Looking around, he continued, “Cathy has inspired us with her will. Skills and talents can bring success, but the heart is the greatest __19__ one can hold.”\nIt was the greatest moment of my daughter's life. After all she had been through in her ten years, this was truly her __20__ hour.",
+    "reading_sentences": [
+      "The journey my daughter Cathy has had with her swimming is as long as it is beautiful.",
+      "Cathy suffered from a terrible __11__ in her early childhood.",
+      "After years of regular treatment, she __12__ became healthy.",
+      "Two years ago, while Cathy was watching the Olympics, a dream came into her sweet little head — to be a swimmer.",
+      "Last summer, she wanted to __13__ our local swim team.",
+      "She practiced hard and finally made it.",
+      "The team practice turned out to be much __14__ than expected.",
+      "She coughed a lot and could hardly survive her first few weeks.",
+      "Hearing her coughing badly one night, I decided to pull her from it all.",
+      "But Cathy woke me up early next morning, wearing her swimsuit and ready to go!",
+      "I told her she shouldn't swim after a whole night's coughing, but she refused to __15__ and still wanted to go.",
+      "From that day on, Cathy kept swimming and didn't __16__ a single practice.",
+      "She had a strong wish to be the best she could be.",
+      "She was growing and changing right before my eyes, into this __17__ human being.",
+      "There were sad moments, of course: often she would be the last swimmer in the race.",
+      "It was hard for Cathy to accept that she wasn't a winner — ever.",
+      "But that didn't stop her trying.",
+      "Then came the final awards event at the end of the year.",
+      "Cathy didn't __18__ any award but was still there to cheer on her friends and praise their good performance.",
+      "As the event was ending, I suddenly heard the teacher call out, “The highest honor goes to Cathy!”",
+      "Looking around, he continued, “Cathy has inspired us with her will.",
+      "Skills and talents can bring success, but the heart is the greatest __19__ one can hold.”",
+      "It was the greatest moment of my daughter's life.",
+      "After all she had been through in her ten years, this was truly her __20__ hour."
+    ],
+    "reading_sentence_count": 24,
+    "questions": [
+      {
+        "q": 11,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "failure",
+          "stress",
+          "illness",
+          "loss"
+        ],
+        "answer": "illness",
+        "clues": [
+          "years of regular treatment",
+          "became healthy"
+        ],
+        "clueTypes": {
+          "years of regular treatment": "语境线索·邻近取证",
+          "became healthy": "语境线索·邻近取证"
+        },
+        "explanation": "原题11。先看后文：多年定期治疗后恢复健康，可反推幼年遭遇的是疾病。failure 是失败，stress 是压力，loss 是损失，都不能像 illness 一样与治疗、康复构成完整事件链。suffer from a terrible illness 意为患上严重疾病。",
+        "collocation": null
       },
-      "explanation": "原题11。先看后文：多年定期治疗后恢复健康，可反推幼年遭遇的是疾病。failure 是失败，stress 是压力，loss 是损失，都不能像 illness 一样与治疗、康复构成完整事件链。suffer from a terrible illness 意为患上严重疾病。",
-      "collocation": null
+      {
+        "q": 12,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "eventually",
+          "usually",
+          "firstly",
+          "hardly"
+        ],
+        "answer": "eventually",
+        "clues": [
+          "After years of regular treatment"
+        ],
+        "clueTypes": {
+          "After years of regular treatment": "逻辑线索·时间"
+        },
+        "explanation": "原题12。先抓 After years of regular treatment：治疗持续多年，随后才恢复健康，空格强调长期过程的最终结果，选 eventually（终于）。usually 表示通常，firstly 表示首先，hardly 表示几乎不，都不符合这条时间线。",
+        "collocation": null
+      },
+      {
+        "q": 13,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "leave",
+          "enter",
+          "support",
+          "join"
+        ],
+        "answer": "join",
+        "clues": [
+          "to be a swimmer",
+          "our local swim team",
+          "finally made it"
+        ],
+        "clueTypes": {
+          "to be a swimmer": "逻辑线索·因果",
+          "our local swim team": "语境线索·邻近取证",
+          "finally made it": "语境线索·邻近取证"
+        },
+        "explanation": "原题13。先看目标是成为游泳运动员，再看宾语是当地游泳队：她想加入队伍成为成员，努力后成功，选 join。join a team 表示加入队伍；enter 常表示进入某处或报名参加比赛，不是这里加入队伍的自然表达。leave、support 分别表示离开、支持，与实现入队目标不符。",
+        "collocation": null
+      },
+      {
+        "q": 14,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "colder",
+          "heavier",
+          "harder",
+          "easier"
+        ],
+        "answer": "harder",
+        "clues": [
+          "coughed a lot",
+          "could hardly survive her first few weeks"
+        ],
+        "clueTypes": {
+          "coughed a lot": "语境线索·邻近取证",
+          "could hardly survive her first few weeks": "语境线索·邻近取证"
+        },
+        "explanation": "原题14。不要只看 much 和 than：它们只说明这里需要比较级，四个选项形式上都可以。后文说她咳嗽频繁，最初几周几乎撑不下来，说明训练比预想艰难得多，选 harder。文中没有水温更冷、重量更重的证据，easier 则与艰难经历相反。",
+        "collocation": null
+      },
+      {
+        "q": 15,
+        "pos": "词义辨析",
+        "topic": "短语辨析",
+        "route": "整组短语直接辨析",
+        "options": [
+          "take up",
+          "set up",
+          "give up",
+          "show up"
+        ],
+        "answer": "give up",
+        "clues": [
+          "I decided to pull her from it all",
+          "still wanted to go",
+          "refused to"
+        ],
+        "clueTypes": {
+          "I decided to pull her from it all": "逻辑线索·转折",
+          "still wanted to go": "逻辑线索·并列",
+          "refused to": "语境线索·否定限定"
+        },
+        "explanation": "原题15。先对照母女的决定：母亲想让她退出，她却仍然想去，因此 refused to 后应填放弃，选 give up。refused to give up 是拒绝放弃，注意不能漏掉 refused 的否定含义。take up 表示开始从事，set up 表示建立，show up 表示出现，均不符合坚持训练的意思。",
+        "collocation": null
+      },
+      {
+        "q": 16,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "attend",
+          "end",
+          "start",
+          "miss"
+        ],
+        "answer": "miss",
+        "clues": [
+          "kept swimming",
+          "a single practice",
+          "didn't"
+        ],
+        "clueTypes": {
+          "kept swimming": "逻辑线索·并列",
+          "a single practice": "语境线索·邻近取证",
+          "didn't": "语境线索·否定限定"
+        },
+        "explanation": "原题16。先看 kept swimming，说明她持续坚持；再看否定词 didn't，必须把它与空格和 a single practice 连起来读。didn't miss a single practice 表示一次训练也没缺席，与坚持游泳一致，选 D. miss。若填 attend，didn't attend 就成了一次训练也没参加，与前半句矛盾；end、start 也不能表达每次训练都到场。同类题先圈否定词，再把否定词和选项一起代入，核对整句意思。",
+        "collocation": null
+      },
+      {
+        "q": 17,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "trusted",
+          "determined",
+          "experienced",
+          "embarrassed"
+        ],
+        "answer": "determined",
+        "clues": [
+          "She had a strong wish to be the best she could be",
+          "But that didn't stop her trying"
+        ],
+        "clueTypes": {
+          "She had a strong wish to be the best she could be": "情感线索·情感一致",
+          "But that didn't stop her trying": "语境线索·邻近取证"
+        },
+        "explanation": "原题17。先归纳人物行为：渴望做到最好，即使常常最后一名仍不停尝试，体现意志坚定，选 determined。trusted 是受信任的，experienced 是有经验的，embarrassed 是尴尬的，都不是这些行为共同指向的品质。不能因为她经常训练就直接推成 experienced，重点是遭受挫折仍坚持。",
+        "collocation": null
+      },
+      {
+        "q": 18,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "require",
+          "expect",
+          "return",
+          "remind"
+        ],
+        "answer": "expect",
+        "clues": [
+          "she wasn't a winner — ever",
+          "but was still there to cheer on her friends",
+          "I suddenly heard",
+          "didn't"
+        ],
+        "clueTypes": {
+          "she wasn't a winner — ever": "语境线索·邻近取证",
+          "but was still there to cheer on her friends": "逻辑线索·转折",
+          "I suddenly heard": "语境线索·邻近取证",
+          "didn't": "语境线索·否定限定"
+        },
+        "explanation": "原题18。先回看她从未获胜，再读 but 后仍为朋友加油：她没有期待自己获奖，却依然支持别人，选 expect。随后突然宣布最高荣誉归她，也与原本没有期待相呼应。require 表示要求，return 表示归还，remind 表示提醒，都不符合这段颁奖情境。注意本句不是说她最终没有获奖。",
+        "collocation": null
+      },
+      {
+        "q": 19,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "habit",
+          "promise",
+          "talent",
+          "treasure"
+        ],
+        "answer": "treasure",
+        "clues": [
+          "Cathy has inspired us with her will",
+          "Skills and talents can bring success, but"
+        ],
+        "clueTypes": {
+          "Cathy has inspired us with her will": "情感线索·情感一致",
+          "Skills and talents can bring success, but": "逻辑线索·转折"
+        },
+        "explanation": "原题19。先看老师赞扬她的意志，再看 but：技能和天赋能带来成功，但坚强的内心才是最珍贵的财富，选 treasure。这是对精神品质的比喻。不能看到前面的 talents 就机械复现选 talent；habit 是习惯，promise 是承诺，也不能概括这里最宝贵的内在力量。",
+        "collocation": null
+      },
+      {
+        "q": 20,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "darkest",
+          "busiest",
+          "proudest",
+          "shortest"
+        ],
+        "answer": "proudest",
+        "clues": [
+          "The highest honor goes to Cathy",
+          "the greatest moment of my daughter's life"
+        ],
+        "clueTypes": {
+          "The highest honor goes to Cathy": "情感线索·情感一致",
+          "the greatest moment of my daughter's life": "情感线索·情感一致"
+        },
+        "explanation": "原题20。先看最高荣誉归 Cathy，再看这是她一生中最美好的时刻，结尾情绪是自豪，选 proudest。前面的患病、落后是背景，不能据此选 darkest（最黑暗的）；busiest、shortest 只描述忙碌程度和时长，与获奖感受不符。",
+        "collocation": null
+      }
+    ],
+    "missingAnswer": false,
+    "tone": {
+      "kind": "narrative",
+      "answer": "积极",
+      "shape": "情境—发展—收束",
+      "reason": "开头称游泳历程美好，结尾称这是女儿一生最美好、最自豪的时刻，首尾共同确定赞扬、自豪的基调。",
+      "shape_reason": "先交代患病与康复，再写追梦、训练受挫仍坚持，最后以获得最高荣誉收束。"
     },
-    {
-      "q": 12,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "eventually",
-        "usually",
-        "firstly",
-        "hardly"
-      ],
-      "answer": "eventually",
-      "clues": [
-        "After years of regular treatment"
-      ],
-      "clueTypes": {
-        "After years of regular treatment": "逻辑线索·时间"
-      },
-      "explanation": "原题12。先抓 After years of regular treatment：治疗持续多年，随后才恢复健康，空格强调长期过程的最终结果，选 eventually（终于）。usually 表示通常，firstly 表示首先，hardly 表示几乎不，都不符合这条时间线。",
-      "collocation": null
+    "tone_markers": [
+      "as long as it is beautiful",
+      "the greatest moment"
+    ],
+    "route_summary": {
+      "线索词优先": 9,
+      "固定搭配优先": 0,
+      "双路径": 0,
+      "整组短语直接辨析": 1
     },
-    {
-      "q": 13,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "leave",
-        "enter",
-        "support",
-        "join"
-      ],
-      "answer": "join",
-      "clues": [
-        "to be a swimmer",
-        "our local swim team",
-        "finally made it"
-      ],
-      "clueTypes": {
-        "to be a swimmer": "逻辑线索·因果",
-        "our local swim team": "语境线索·邻近取证",
-        "finally made it": "语境线索·邻近取证"
-      },
-      "explanation": "原题13。先看目标是成为游泳运动员，再看宾语是当地游泳队：她想加入队伍成为成员，努力后成功，选 join。join a team 表示加入队伍；enter 常表示进入某处或报名参加比赛，不是这里加入队伍的自然表达。leave、support 分别表示离开、支持，与实现入队目标不符。",
-      "collocation": null
-    },
-    {
-      "q": 14,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "colder",
-        "heavier",
-        "harder",
-        "easier"
-      ],
-      "answer": "harder",
-      "clues": [
-        "coughed a lot",
-        "could hardly survive her first few weeks"
-      ],
-      "clueTypes": {
-        "coughed a lot": "语境线索·邻近取证",
-        "could hardly survive her first few weeks": "语境线索·邻近取证"
-      },
-      "explanation": "原题14。不要只看 much 和 than：它们只说明这里需要比较级，四个选项形式上都可以。后文说她咳嗽频繁，最初几周几乎撑不下来，说明训练比预想艰难得多，选 harder。文中没有水温更冷、重量更重的证据，easier 则与艰难经历相反。",
-      "collocation": null
-    },
-    {
-      "q": 15,
-      "pos": "词义辨析",
-      "topic": "短语辨析",
-      "route": "整组短语直接辨析",
-      "options": [
-        "take up",
-        "set up",
-        "give up",
-        "show up"
-      ],
-      "answer": "give up",
-      "clues": [
-        "I decided to pull her from it all",
-        "still wanted to go"
-      ],
-      "clueTypes": {
-        "I decided to pull her from it all": "逻辑线索·转折",
-        "still wanted to go": "逻辑线索·并列"
-      },
-      "explanation": "原题15。先对照母女的决定：母亲想让她退出，她却仍然想去，因此 refused to 后应填放弃，选 give up。refused to give up 是拒绝放弃，注意不能漏掉 refused 的否定含义。take up 表示开始从事，set up 表示建立，show up 表示出现，均不符合坚持训练的意思。",
-      "collocation": null
-    },
-    {
-      "q": 16,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "attend",
-        "end",
-        "start",
-        "miss"
-      ],
-      "answer": "miss",
-      "clues": [
-        "kept swimming",
-        "a single practice"
-      ],
-      "clueTypes": {
-        "kept swimming": "逻辑线索·并列",
-        "a single practice": "语境线索·邻近取证"
-      },
-      "explanation": "原题16。先看 kept swimming，说明她持续坚持；再把否定词一起读：didn't miss a single practice 表示一次训练也没缺席。选 miss。若填 attend，就成了一次训练也没参加，与前半句相反；end、start 也不能表达每次训练都到场。",
-      "collocation": null
-    },
-    {
-      "q": 17,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "trusted",
-        "determined",
-        "experienced",
-        "embarrassed"
-      ],
-      "answer": "determined",
-      "clues": [
-        "She had a strong wish to be the best she could be",
-        "But that didn't stop her trying"
-      ],
-      "clueTypes": {
-        "She had a strong wish to be the best she could be": "情感线索·情感一致",
-        "But that didn't stop her trying": "语境线索·邻近取证"
-      },
-      "explanation": "原题17。先归纳人物行为：渴望做到最好，即使常常最后一名仍不停尝试，体现意志坚定，选 determined。trusted 是受信任的，experienced 是有经验的，embarrassed 是尴尬的，都不是这些行为共同指向的品质。不能因为她经常训练就直接推成 experienced，重点是遭受挫折仍坚持。",
-      "collocation": null
-    },
-    {
-      "q": 18,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "require",
-        "expect",
-        "return",
-        "remind"
-      ],
-      "answer": "expect",
-      "clues": [
-        "she wasn't a winner — ever",
-        "but was still there to cheer on her friends",
-        "I suddenly heard"
-      ],
-      "clueTypes": {
-        "she wasn't a winner — ever": "语境线索·邻近取证",
-        "but was still there to cheer on her friends": "逻辑线索·转折",
-        "I suddenly heard": "语境线索·邻近取证"
-      },
-      "explanation": "原题18。先回看她从未获胜，再读 but 后仍为朋友加油：她没有期待自己获奖，却依然支持别人，选 expect。随后突然宣布最高荣誉归她，也与原本没有期待相呼应。require 表示要求，return 表示归还，remind 表示提醒，都不符合这段颁奖情境。注意本句不是说她最终没有获奖。",
-      "collocation": null
-    },
-    {
-      "q": 19,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "habit",
-        "promise",
-        "talent",
-        "treasure"
-      ],
-      "answer": "treasure",
-      "clues": [
-        "Cathy has inspired us with her will",
-        "Skills and talents can bring success, but"
-      ],
-      "clueTypes": {
-        "Cathy has inspired us with her will": "情感线索·情感一致",
-        "Skills and talents can bring success, but": "逻辑线索·转折"
-      },
-      "explanation": "原题19。先看老师赞扬她的意志，再看 but：技能和天赋能带来成功，但坚强的内心才是最珍贵的财富，选 treasure。这是对精神品质的比喻。不能看到前面的 talents 就机械复现选 talent；habit 是习惯，promise 是承诺，也不能概括这里最宝贵的内在力量。",
-      "collocation": null
-    },
-    {
-      "q": 20,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "darkest",
-        "busiest",
-        "proudest",
-        "shortest"
-      ],
-      "answer": "proudest",
-      "clues": [
-        "The highest honor goes to Cathy",
-        "the greatest moment of my daughter's life"
-      ],
-      "clueTypes": {
-        "The highest honor goes to Cathy": "情感线索·情感一致",
-        "the greatest moment of my daughter's life": "情感线索·情感一致"
-      },
-      "explanation": "原题20。先看最高荣誉归 Cathy，再看这是她一生中最美好的时刻，结尾情绪是自豪，选 proudest。前面的患病、落后是背景，不能据此选 darkest（最黑暗的）；busiest、shortest 只描述忙碌程度和时长，与获奖感受不符。",
-      "collocation": null
-    }
-  ],
-  "missingAnswer": false,
-  "tone": {
-    "kind": "narrative",
-    "answer": "积极",
-    "shape": "情境—发展—收束",
-    "reason": "开头称游泳历程美好，结尾称这是女儿一生最美好、最自豪的时刻，首尾共同确定赞扬、自豪的基调。",
-    "shape_reason": "先交代患病与康复，再写追梦、训练受挫仍坚持，最后以获得最高荣誉收束。"
+    "upload_date": "2026年12月11日",
+    "update_tag": "2026年12月更新",
+    "update_seq": 195,
+    "answer_provenance": "根据用户提供试题图片及上下文推导；原图未附官方答案。"
   },
-  "tone_markers": [
-    "as long as it is beautiful",
-    "the greatest moment"
-  ],
-  "route_summary": {
-    "线索词优先": 9,
-    "固定搭配优先": 0,
-    "双路径": 0,
-    "整组短语直接辨析": 1
-  },
-  "upload_date": "2026年12月11日",
-  "update_tag": "2026年12月更新",
-  "update_seq": 195,
-  "answer_provenance": "根据用户提供试题图片及上下文推导；原图未附官方答案。"
-},
-{
-  "id": "cloze-guangzhou-zhixin-2026-grade9-midterm",
-  "freezeClues": true,
-  "title_cn": "2026—2027学年广州市执信中学九年级上学期期中考试",
-  "title_en": "Malala and girls’ education",
-  "level": "九上",
-  "difficulty": "较难",
-  "article_type": "记叙文",
-  "lesson_type": "校内真题",
-  "source_kind": "期中真题",
-  "region": "广州",
-  "source": "广东广州市执信中学2026—2027学年度第一学期初三级英语科期中考试试题",
-  "exam_year": 2026,
-  "tags": [
-    "九上",
-    "期中真题",
-    "完形填空",
-    "执信",
-    "人物故事",
-    "教育权利"
-  ],
-  "first_sentence": "Malala Yousafzai was born in Pakistan in 1997.",
-  "last_sentence": "Her life reminds us that even in the darkest times, hope and determination can lead to real change.",
-  "article_text_with_blanks": "Malala Yousafzai was born in Pakistan in 1997. Even as a young girl, she showed a great love for learning and firmly believed that every girl should have the right to receive education. However, when the terrorists took over her hometown, they __11__ girls from attending school. Malala didn't want to keep silent. Instead, she wrote a blog under a pen name, describing her daily life under the rule of the terrorists and __12__ for attention to girls' education. Her words brought hope to countless young girls who were too frightened to speak up.\nIn 2012, Malala was attacked by a gunman on her way home from school. She was seriously __13__ but survived after treatment in a hospital in the UK. Instead of being __14__, she became even more __15__ to fight for education rights. Painful as her recovery was, her spirit remained strong and unbroken.\nAfter recovering, Malala continued her campaign. In 2014, she became the youngest-ever Nobel Prize laureate (获奖者). She has since __16__ the Malala Fund, a donation group to help girls in many countries access quality education. She travels all over the world, as well, meeting with leaders and __17__ awareness about the importance of education. She also gives speeches at schools and conferences, sharing her story with young people everywhere.\nMalala's story teaches us that one voice can make a __18__. She once said, “One child, one teacher, one book, and one pen can change the world.” Her courage has __19__ millions of people, especially young girls who face barriers to education. It gives them the power to fight for their dreams. She __20__ that age and gender are never excuses for not achieving great things. Her life reminds us that even in the darkest times, hope and determination can lead to real change.",
-  "reading_sentences": [
-    "Malala Yousafzai was born in Pakistan in 1997.",
-    "Even as a young girl, she showed a great love for learning and firmly believed that every girl should have the right to receive education.",
-    "However, when the terrorists took over her hometown, they __11__ girls from attending school.",
-    "Malala didn't want to keep silent.",
-    "Instead, she wrote a blog under a pen name, describing her daily life under the rule of the terrorists and __12__ for attention to girls' education.",
-    "Her words brought hope to countless young girls who were too frightened to speak up.",
-    "In 2012, Malala was attacked by a gunman on her way home from school.",
-    "She was seriously __13__ but survived after treatment in a hospital in the UK.",
-    "Instead of being __14__, she became even more __15__ to fight for education rights.",
-    "Painful as her recovery was, her spirit remained strong and unbroken.",
-    "After recovering, Malala continued her campaign.",
-    "In 2014, she became the youngest-ever Nobel Prize laureate (获奖者).",
-    "She has since __16__ the Malala Fund, a donation group to help girls in many countries access quality education.",
-    "She travels all over the world, as well, meeting with leaders and __17__ awareness about the importance of education.",
-    "She also gives speeches at schools and conferences, sharing her story with young people everywhere.",
-    "Malala's story teaches us that one voice can make a __18__.",
-    "She once said, “One child, one teacher, one book, and one pen can change the world.”",
-    "Her courage has __19__ millions of people, especially young girls who face barriers to education.",
-    "It gives them the power to fight for their dreams.",
-    "She __20__ that age and gender are never excuses for not achieving great things.",
-    "Her life reminds us that even in the darkest times, hope and determination can lead to real change."
-  ],
-  "reading_sentence_count": 21,
-  "questions": [
-    {
-      "q": 11,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "双路径",
-      "options": [
-        "encouraged",
-        "forced",
-        "allowed",
-        "stopped"
-      ],
-      "answer": "stopped",
-      "clues": [
-        "However",
-        "girls from attending school",
-        "too frightened to speak up"
-      ],
-      "clueTypes": {
-        "However": "逻辑线索·转折",
-        "girls from attending school": "语境线索·邻近取证",
-        "too frightened to speak up": "语境线索·邻近取证"
+  {
+    "id": "cloze-guangzhou-zhixin-2026-grade9-midterm",
+    "freezeClues": true,
+    "title_cn": "2026—2027学年广州市执信中学九年级上学期期中考试",
+    "title_en": "Malala and girls’ education",
+    "level": "九上",
+    "difficulty": "较难",
+    "article_type": "记叙文",
+    "lesson_type": "校内真题",
+    "source_kind": "期中真题",
+    "region": "广州",
+    "source": "广东广州市执信中学2026—2027学年度第一学期初三级英语科期中考试试题",
+    "exam_year": 2026,
+    "tags": [
+      "九上",
+      "期中真题",
+      "完形填空",
+      "执信",
+      "人物故事",
+      "教育权利"
+    ],
+    "first_sentence": "Malala Yousafzai was born in Pakistan in 1997.",
+    "last_sentence": "Her life reminds us that even in the darkest times, hope and determination can lead to real change.",
+    "article_text_with_blanks": "Malala Yousafzai was born in Pakistan in 1997. Even as a young girl, she showed a great love for learning and firmly believed that every girl should have the right to receive education. However, when the terrorists took over her hometown, they __11__ girls from attending school. Malala didn't want to keep silent. Instead, she wrote a blog under a pen name, describing her daily life under the rule of the terrorists and __12__ for attention to girls' education. Her words brought hope to countless young girls who were too frightened to speak up.\nIn 2012, Malala was attacked by a gunman on her way home from school. She was seriously __13__ but survived after treatment in a hospital in the UK. Instead of being __14__, she became even more __15__ to fight for education rights. Painful as her recovery was, her spirit remained strong and unbroken.\nAfter recovering, Malala continued her campaign. In 2014, she became the youngest-ever Nobel Prize laureate (获奖者). She has since __16__ the Malala Fund, a donation group to help girls in many countries access quality education. She travels all over the world, as well, meeting with leaders and __17__ awareness about the importance of education. She also gives speeches at schools and conferences, sharing her story with young people everywhere.\nMalala's story teaches us that one voice can make a __18__. She once said, “One child, one teacher, one book, and one pen can change the world.” Her courage has __19__ millions of people, especially young girls who face barriers to education. It gives them the power to fight for their dreams. She __20__ that age and gender are never excuses for not achieving great things. Her life reminds us that even in the darkest times, hope and determination can lead to real change.",
+    "reading_sentences": [
+      "Malala Yousafzai was born in Pakistan in 1997.",
+      "Even as a young girl, she showed a great love for learning and firmly believed that every girl should have the right to receive education.",
+      "However, when the terrorists took over her hometown, they __11__ girls from attending school.",
+      "Malala didn't want to keep silent.",
+      "Instead, she wrote a blog under a pen name, describing her daily life under the rule of the terrorists and __12__ for attention to girls' education.",
+      "Her words brought hope to countless young girls who were too frightened to speak up.",
+      "In 2012, Malala was attacked by a gunman on her way home from school.",
+      "She was seriously __13__ but survived after treatment in a hospital in the UK.",
+      "Instead of being __14__, she became even more __15__ to fight for education rights.",
+      "Painful as her recovery was, her spirit remained strong and unbroken.",
+      "After recovering, Malala continued her campaign.",
+      "In 2014, she became the youngest-ever Nobel Prize laureate (获奖者).",
+      "She has since __16__ the Malala Fund, a donation group to help girls in many countries access quality education.",
+      "She travels all over the world, as well, meeting with leaders and __17__ awareness about the importance of education.",
+      "She also gives speeches at schools and conferences, sharing her story with young people everywhere.",
+      "Malala's story teaches us that one voice can make a __18__.",
+      "She once said, “One child, one teacher, one book, and one pen can change the world.”",
+      "Her courage has __19__ millions of people, especially young girls who face barriers to education.",
+      "It gives them the power to fight for their dreams.",
+      "She __20__ that age and gender are never excuses for not achieving great things.",
+      "Her life reminds us that even in the darkest times, hope and determination can lead to real change."
+    ],
+    "reading_sentence_count": 21,
+    "questions": [
+      {
+        "q": 11,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "双路径",
+        "options": [
+          "encouraged",
+          "forced",
+          "allowed",
+          "stopped"
+        ],
+        "answer": "stopped",
+        "clues": [
+          "However",
+          "girls from attending school",
+          "too frightened to speak up"
+        ],
+        "clueTypes": {
+          "However": "逻辑线索·转折",
+          "girls from attending school": "语境线索·邻近取证",
+          "too frightened to speak up": "语境线索·邻近取证"
+        },
+        "explanation": "原题11。However 转入受教育权遭剥夺的情境；stop sb from doing sth 表示阻止某人做某事。",
+        "collocation": {
+          "name": "stop sb from doing sth",
+          "type": "动词搭配",
+          "structure": "stop + 人 + from + 动名词：阻止某人做某事。结合上文剥夺教育权的语境判断，不能只看到 from 就确定动词。"
+        }
       },
-      "explanation": "原题11。However 转入受教育权遭剥夺的情境；stop sb from doing sth 表示阻止某人做某事。",
-      "collocation": {
-        "name": "stop sb from doing sth",
-        "type": "动词搭配",
-        "structure": "stop + 人 + from + 动名词：阻止某人做某事。结合上文剥夺教育权的语境判断，不能只看到 from 就确定动词。"
+      {
+        "q": 12,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "waiting",
+          "calling",
+          "paying",
+          "caring"
+        ],
+        "answer": "calling",
+        "clues": [
+          "Malala didn't want to keep silent",
+          "attention to girls' education"
+        ],
+        "clueTypes": {
+          "Malala didn't want to keep silent": "逻辑线索·转折",
+          "attention to girls' education": "语境线索·邻近取证"
+        },
+        "explanation": "原题12。她没有保持沉默，而是通过博客呼吁关注女孩教育；call for 表示呼吁。describing 与 calling 并列。",
+        "collocation": {
+          "name": "call for",
+          "type": "动词短语",
+          "structure": "call for attention to sth：呼吁关注某事。calling 与 describing 并列，说明博客的内容与目的。"
+        }
+      },
+      {
+        "q": 13,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "punished",
+          "fooled",
+          "hurt",
+          "caught"
+        ],
+        "answer": "hurt",
+        "clues": [
+          "attacked by a gunman",
+          "survived after treatment in a hospital"
+        ],
+        "clueTypes": {
+          "attacked by a gunman": "逻辑线索·因果",
+          "survived after treatment in a hospital": "语境线索·邻近取证"
+        },
+        "explanation": "原题13。遭枪手袭击、随后住院治疗并幸存，表明她严重受伤；but 连接受伤与幸存。",
+        "collocation": null
+      },
+      {
+        "q": 14,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "pleased",
+          "awkward",
+          "ashamed",
+          "frightened"
+        ],
+        "answer": "frightened",
+        "clues": [
+          "attacked by a gunman",
+          "Instead of being",
+          "her spirit remained strong and unbroken"
+        ],
+        "clueTypes": {
+          "attacked by a gunman": "逻辑线索·因果",
+          "Instead of being": "逻辑线索·转折",
+          "her spirit remained strong and unbroken": "情感线索·情感一致"
+        },
+        "explanation": "原题14。Instead of 与后文继续抗争形成反向对照：她没有被吓倒。",
+        "collocation": null
+      },
+      {
+        "q": 15,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "doubtful",
+          "determined",
+          "hesitant",
+          "convinced"
+        ],
+        "answer": "determined",
+        "clues": [
+          "to fight for education rights",
+          "her spirit remained strong and unbroken"
+        ],
+        "clueTypes": {
+          "to fight for education rights": "语境线索·邻近取证",
+          "her spirit remained strong and unbroken": "情感线索·情感一致"
+        },
+        "explanation": "原题15。精神依然强大且未被击垮，说明她更加坚定地争取教育权；be determined to do sth。",
+        "collocation": {
+          "name": "be determined to do sth",
+          "type": "形容词搭配",
+          "structure": "be determined to do sth：下定决心做某事；这里 became even more determined to fight 强调决心更坚定。"
+        }
+      },
+      {
+        "q": 16,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "supported",
+          "attended",
+          "founded",
+          "joined"
+        ],
+        "answer": "founded",
+        "clues": [
+          "a donation group to help girls in many countries access quality education"
+        ],
+        "clueTypes": {
+          "a donation group to help girls in many countries access quality education": "语境线索·邻近取证"
+        },
+        "explanation": "原题16。后面的同位语说明 Malala Fund 是帮助女孩获得教育的捐助组织。本题所给答案为 C founded，句意是她此后创立了该基金；found（创立）的过去分词是 founded。attended 不用于表示参与一个基金组织，joined 表示加入。注意 supported（支持）在语法和一般语意上也能成立，仅凭本句不能完全排除，训练时按所给答案掌握 founded，但不能总结成组织名前只能用 founded。",
+        "collocation": null
+      },
+      {
+        "q": 17,
+        "pos": "词义辨析",
+        "topic": "及物与不及物动词辨析",
+        "route": "固定搭配优先",
+        "options": [
+          "raising",
+          "rising",
+          "lowering",
+          "showing"
+        ],
+        "answer": "raising",
+        "clues": [
+          "awareness about the importance of education",
+          "She also gives speeches at schools and conferences"
+        ],
+        "clueTypes": {
+          "awareness about the importance of education": "语境线索·邻近取证",
+          "She also gives speeches at schools and conferences": "语境线索·邻近取证"
+        },
+        "explanation": "原题17。raise awareness 表示提高认识；raise 为及物动词，rise 为不及物动词，不能直接接 awareness。",
+        "collocation": {
+          "name": "raise awareness",
+          "type": "动宾搭配",
+          "structure": "raise awareness about/of sth：提高对某事的认识。raise 可直接带宾语 awareness；rise 不及物，不直接带宾语。"
+        }
+      },
+      {
+        "q": 18,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "双路径",
+        "options": [
+          "promise",
+          "mistake",
+          "difference",
+          "decision"
+        ],
+        "answer": "difference",
+        "clues": [
+          "change the world",
+          "lead to real change"
+        ],
+        "clueTypes": {
+          "change the world": "语境线索·邻近取证",
+          "lead to real change": "语境线索·邻近取证"
+        },
+        "explanation": "原题18。后文 change the world 解释 make a difference，即产生影响、带来改变。",
+        "collocation": {
+          "name": "make a difference",
+          "type": "动宾搭配",
+          "structure": "make a difference：产生影响、带来改变，与下文 change the world 呼应。"
+        }
+      },
+      {
+        "q": 19,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "inspired",
+          "attracted",
+          "amazed",
+          "interested"
+        ],
+        "answer": "inspired",
+        "clues": [
+          "It gives them the power to fight for their dreams"
+        ],
+        "clueTypes": {
+          "It gives them the power to fight for their dreams": "语境线索·邻近取证"
+        },
+        "explanation": "原题19。先读下一句 It gives them the power to fight for their dreams：她的勇气给予人们追梦的力量，说明是激励了他们，选 inspired。attracted 只是吸引，amazed 是使惊讶，interested 是使感兴趣，都不能准确对应赋予奋斗力量。has inspired 使用过去分词。",
+        "collocation": null
+      },
+      {
+        "q": 20,
+        "pos": "词义辨析",
+        "topic": "语境推断",
+        "route": "线索词优先",
+        "options": [
+          "considers",
+          "proves",
+          "explains",
+          "suggests"
+        ],
+        "answer": "proves",
+        "clues": [
+          "the youngest-ever Nobel Prize laureate",
+          "age and gender are never excuses for not achieving great things"
+        ],
+        "clueTypes": {
+          "the youngest-ever Nobel Prize laureate": "语境线索·邻近取证",
+          "age and gender are never excuses for not achieving great things": "语境线索·邻近取证"
+        },
+        "explanation": "原题20。先回看她年纪轻轻便获得诺贝尔奖、推动女孩教育的实际经历，再读 that 后的结论：年龄和性别不能成为不成就大事的借口。她用行动证明这一点，选 proves。considers 是认为，explains 是解释，suggests 是提出或暗示，都不如 proves 准确体现人生经历对结论的证实。",
+        "collocation": null
       }
+    ],
+    "missingAnswer": false,
+    "tone": {
+      "kind": "narrative",
+      "answer": "积极",
+      "shape": "情境—发展—收束",
+      "reason": "开头写她热爱学习、坚信女孩有受教育权；结尾强调希望和决心能带来改变，全文总体赞扬她的勇气与坚持。",
+      "shape_reason": "先交代争取女孩教育权的起因，再按时间写受袭后继续抗争、获奖和创立基金，最后概括其影响与启示。"
     },
-    {
-      "q": 12,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "waiting",
-        "calling",
-        "paying",
-        "caring"
-      ],
-      "answer": "calling",
-      "clues": [
-        "Malala didn't want to keep silent",
-        "attention to girls' education"
-      ],
-      "clueTypes": {
-        "Malala didn't want to keep silent": "逻辑线索·转折",
-        "attention to girls' education": "语境线索·邻近取证"
-      },
-      "explanation": "原题12。她没有保持沉默，而是通过博客呼吁关注女孩教育；call for 表示呼吁。describing 与 calling 并列。",
-      "collocation": {
-        "name": "call for",
-        "type": "动词短语",
-        "structure": "call for attention to sth：呼吁关注某事。calling 与 describing 并列，说明博客的内容与目的。"
-      }
+    "tone_markers": [
+      "a great love for learning",
+      "hope and determination can lead to real change"
+    ],
+    "route_summary": {
+      "线索词优先": 7,
+      "固定搭配优先": 1,
+      "双路径": 2,
+      "整组短语直接辨析": 0
     },
-    {
-      "q": 13,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "punished",
-        "fooled",
-        "hurt",
-        "caught"
-      ],
-      "answer": "hurt",
-      "clues": [
-        "attacked by a gunman",
-        "survived after treatment in a hospital"
-      ],
-      "clueTypes": {
-        "attacked by a gunman": "逻辑线索·因果",
-        "survived after treatment in a hospital": "语境线索·邻近取证"
-      },
-      "explanation": "原题13。遭枪手袭击、随后住院治疗并幸存，表明她严重受伤；but 连接受伤与幸存。",
-      "collocation": null
-    },
-    {
-      "q": 14,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "pleased",
-        "awkward",
-        "ashamed",
-        "frightened"
-      ],
-      "answer": "frightened",
-      "clues": [
-        "attacked by a gunman",
-        "Instead of being",
-        "her spirit remained strong and unbroken"
-      ],
-      "clueTypes": {
-        "attacked by a gunman": "逻辑线索·因果",
-        "Instead of being": "逻辑线索·转折",
-        "her spirit remained strong and unbroken": "情感线索·情感一致"
-      },
-      "explanation": "原题14。Instead of 与后文继续抗争形成反向对照：她没有被吓倒。",
-      "collocation": null
-    },
-    {
-      "q": 15,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "doubtful",
-        "determined",
-        "hesitant",
-        "convinced"
-      ],
-      "answer": "determined",
-      "clues": [
-        "to fight for education rights",
-        "her spirit remained strong and unbroken"
-      ],
-      "clueTypes": {
-        "to fight for education rights": "语境线索·邻近取证",
-        "her spirit remained strong and unbroken": "情感线索·情感一致"
-      },
-      "explanation": "原题15。精神依然强大且未被击垮，说明她更加坚定地争取教育权；be determined to do sth。",
-      "collocation": {
-        "name": "be determined to do sth",
-        "type": "形容词搭配",
-        "structure": "be determined to do sth：下定决心做某事；这里 became even more determined to fight 强调决心更坚定。"
-      }
-    },
-    {
-      "q": 16,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "supported",
-        "attended",
-        "founded",
-        "joined"
-      ],
-      "answer": "founded",
-      "clues": [
-        "a donation group to help girls in many countries access quality education"
-      ],
-      "clueTypes": {
-        "a donation group to help girls in many countries access quality education": "语境线索·邻近取证"
-      },
-      "explanation": "原题16。后面的同位语说明 Malala Fund 是帮助女孩获得教育的捐助组织。本题所给答案为 C founded，句意是她此后创立了该基金；found（创立）的过去分词是 founded。attended 不用于表示参与一个基金组织，joined 表示加入。注意 supported（支持）在语法和一般语意上也能成立，仅凭本句不能完全排除，训练时按所给答案掌握 founded，但不能总结成组织名前只能用 founded。",
-      "collocation": null
-    },
-    {
-      "q": 17,
-      "pos": "词义辨析",
-      "topic": "及物与不及物动词辨析",
-      "route": "固定搭配优先",
-      "options": [
-        "raising",
-        "rising",
-        "lowering",
-        "showing"
-      ],
-      "answer": "raising",
-      "clues": [
-        "awareness about the importance of education",
-        "She also gives speeches at schools and conferences"
-      ],
-      "clueTypes": {
-        "awareness about the importance of education": "语境线索·邻近取证",
-        "She also gives speeches at schools and conferences": "语境线索·邻近取证"
-      },
-      "explanation": "原题17。raise awareness 表示提高认识；raise 为及物动词，rise 为不及物动词，不能直接接 awareness。",
-      "collocation": {
-        "name": "raise awareness",
-        "type": "动宾搭配",
-        "structure": "raise awareness about/of sth：提高对某事的认识。raise 可直接带宾语 awareness；rise 不及物，不直接带宾语。"
-      }
-    },
-    {
-      "q": 18,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "双路径",
-      "options": [
-        "promise",
-        "mistake",
-        "difference",
-        "decision"
-      ],
-      "answer": "difference",
-      "clues": [
-        "change the world",
-        "lead to real change"
-      ],
-      "clueTypes": {
-        "change the world": "语境线索·邻近取证",
-        "lead to real change": "语境线索·邻近取证"
-      },
-      "explanation": "原题18。后文 change the world 解释 make a difference，即产生影响、带来改变。",
-      "collocation": {
-        "name": "make a difference",
-        "type": "动宾搭配",
-        "structure": "make a difference：产生影响、带来改变，与下文 change the world 呼应。"
-      }
-    },
-    {
-      "q": 19,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "inspired",
-        "attracted",
-        "amazed",
-        "interested"
-      ],
-      "answer": "inspired",
-      "clues": [
-        "It gives them the power to fight for their dreams"
-      ],
-      "clueTypes": {
-        "It gives them the power to fight for their dreams": "语境线索·邻近取证"
-      },
-      "explanation": "原题19。先读下一句 It gives them the power to fight for their dreams：她的勇气给予人们追梦的力量，说明是激励了他们，选 inspired。attracted 只是吸引，amazed 是使惊讶，interested 是使感兴趣，都不能准确对应赋予奋斗力量。has inspired 使用过去分词。",
-      "collocation": null
-    },
-    {
-      "q": 20,
-      "pos": "词义辨析",
-      "topic": "语境推断",
-      "route": "线索词优先",
-      "options": [
-        "considers",
-        "proves",
-        "explains",
-        "suggests"
-      ],
-      "answer": "proves",
-      "clues": [
-        "the youngest-ever Nobel Prize laureate",
-        "age and gender are never excuses for not achieving great things"
-      ],
-      "clueTypes": {
-        "the youngest-ever Nobel Prize laureate": "语境线索·邻近取证",
-        "age and gender are never excuses for not achieving great things": "语境线索·邻近取证"
-      },
-      "explanation": "原题20。先回看她年纪轻轻便获得诺贝尔奖、推动女孩教育的实际经历，再读 that 后的结论：年龄和性别不能成为不成就大事的借口。她用行动证明这一点，选 proves。considers 是认为，explains 是解释，suggests 是提出或暗示，都不如 proves 准确体现人生经历对结论的证实。",
-      "collocation": null
-    }
-  ],
-  "missingAnswer": false,
-  "tone": {
-    "kind": "narrative",
-    "answer": "积极",
-    "shape": "情境—发展—收束",
-    "reason": "开头写她热爱学习、坚信女孩有受教育权；结尾强调希望和决心能带来改变，全文总体赞扬她的勇气与坚持。",
-    "shape_reason": "先交代争取女孩教育权的起因，再按时间写受袭后继续抗争、获奖和创立基金，最后概括其影响与启示。"
-  },
-  "tone_markers": [
-    "a great love for learning",
-    "hope and determination can lead to real change"
-  ],
-  "route_summary": {
-    "线索词优先": 7,
-    "固定搭配优先": 1,
-    "双路径": 2,
-    "整组短语直接辨析": 0
-  },
-  "upload_date": "2026年12月11日",
-  "update_tag": "2026年12月更新",
-  "update_seq": 196,
-  "answer_provenance": "用户提供答案 DBCDB CACAB；已对照用户提供的两张试题截图逐题核对。",
-  "review_notes": [
-    "第16题按所给答案选C founded；supported 在单句语境中亦可成立，解析保留歧义说明。"
-  ]
-}
+    "upload_date": "2026年12月11日",
+    "update_tag": "2026年12月更新",
+    "update_seq": 196,
+    "answer_provenance": "用户提供答案 DBCDB CACAB；已对照用户提供的两张试题截图逐题核对。",
+    "review_notes": [
+      "第16题按所给答案选C founded；supported 在单句语境中亦可成立，解析保留歧义说明。"
+    ]
+  }
 ];
