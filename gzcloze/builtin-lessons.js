@@ -261652,10 +261652,12 @@ window.BUILTIN_LESSONS = [
     "last_sentence": "We need to first know the __10__ of a problem, and only then can we solve it as soon as possible.",
     "tone": {
       "answer": "转折变化",
-      "reason": "老师先演示直接拉绳，绳结反而更紧；学生提出先看清绳结是怎样打成的，再动手解开。结尾由解绳转到生活中的问题，点明做法应从急于动手转向先找原因。",
-      "kind": "narrative",
-      "shape": "情境—发展—收束",
-      "shape_reason": "老师先演示直接拉绳，绳结反而更紧；学生提出先看清绳结是怎样打成的，再动手解开。结尾由解绳转到生活中的问题，点明做法应从急于动手转向先找原因。"
+      "reason": "首句交代老师在中学上课；尾句用 We need to 和 only then can we solve it 提出解决问题的启示。首尾支持预判文章从课堂故事引出道理，中间具体发生什么仍需读正文，不能据此推断拉绳情节或情绪转折。尾句第10空暂不补答案。",
+      "kind": "structure",
+      "shape": "课堂故事—道理启示",
+      "options": ["课堂故事—道理启示", "旅行经历—风景介绍", "实验过程—操作说明"],
+      "retry_hint": "只看已展示的首尾句：开头是谁在做什么？结尾是在介绍风景、说明操作，还是提出解决问题的启示？",
+      "shape_reason": "首句交代老师在中学上课；尾句用 We need to 和 only then can we solve it 提出解决问题的启示。可先预判文章从课堂故事引出道理，中间情节仍需阅读确认。知道大致方向，有助于后面选词时检查是否符合上下文，但每一空仍须找到具体证据；第10空暂不补答案。"
     },
     "route_summary": {
       "线索词优先": 9,
@@ -261744,10 +261746,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "easy",
         "clues": [
-          "but from the inside it is still the same rope"
+          "The rope seems to have __4__ from the outside, but from the inside it is still the same rope"
         ],
         "clueTypes": {
-          "but from the inside it is still the same rope": "逻辑线索·转折"
+          "The rope seems to have __4__ from the outside, but from the inside it is still the same rope": "逻辑线索·转折"
         },
         "explanation": "原题13。but 把外观变化和绳子本身不变并列对照，因此这个问题不容易回答。注意空前有 not，选 easy；not hard 会变成「不难」，与下文解释相反。",
         "collocation": null
@@ -261766,11 +261768,11 @@ window.BUILTIN_LESSONS = [
         "answer": "changed",
         "clues": [
           "three knots which were not there before",
-          "it is still the same rope"
+          "but from the inside it is still the same rope"
         ],
         "clueTypes": {
-          "three knots which were not there before": "逻辑线索·转折",
-          "it is still the same rope": "语境线索·邻近取证"
+          "three knots which were not there before": "语境线索·邻近取证",
+          "but from the inside it is still the same rope": "逻辑线索·转折"
         },
         "explanation": "原题14。原来没有的三个结改变了绳子外观，后文 but 又说明它仍是同一根绳子。选 changed；remained 与转折不合，grown 和 disappeared 均与绳子的实际变化不符。",
         "collocation": null
@@ -261832,10 +261834,10 @@ window.BUILTIN_LESSONS = [
         ],
         "answer": "realize",
         "clues": [
-          "look at them closely"
+          "look at them closely so that"
         ],
         "clueTypes": {
-          "look at them closely": "逻辑线索·目的"
+          "look at them closely so that": "逻辑线索·目的"
         },
         "explanation": "原题17。so that 表目的：仔细观察是为了弄明白结是怎样打成的。选 realize；wonder 表示想知道，guess 和 imagine 表示猜测或想象，未达到弄清楚的目的。",
         "collocation": null
@@ -264119,5 +264121,638 @@ window.BUILTIN_LESSONS = [
     },
     "update_tag": "2026年11月更新",
     "update_seq": 194
-  }
+  },
+{
+  "id": "cloze-guangzhou-huafu-2026-grade9-midterm",
+  "freezeClues": true,
+  "title_cn": "2026年华南师范大学附属中学九年级上学期期中考试",
+  "title_en": "Cathy and her swimming journey",
+  "level": "九上",
+  "difficulty": "较难",
+  "article_type": "记叙文",
+  "lesson_type": "校内真题",
+  "source_kind": "期中真题",
+  "region": "广州",
+  "source": "2026年华南师范大学附属中学九年级上学期期中考试",
+  "exam_year": 2026,
+  "tags": [
+    "九上",
+    "期中真题",
+    "完形填空",
+    "华附",
+    "坚持与成长"
+  ],
+  "first_sentence": "The journey my daughter Cathy has had with her swimming is as long as it is beautiful.",
+  "last_sentence": "After all she had been through in her ten years, this was truly her __20__ hour.",
+  "article_text_with_blanks": "The journey my daughter Cathy has had with her swimming is as long as it is beautiful. Cathy suffered from a terrible __11__ in her early childhood. After years of regular treatment, she __12__ became healthy.\nTwo years ago, while Cathy was watching the Olympics, a dream came into her sweet little head — to be a swimmer. Last summer, she wanted to __13__ our local swim team. She practiced hard and finally made it.\nThe team practice turned out to be much __14__ than expected. She coughed a lot and could hardly survive her first few weeks. Hearing her coughing badly one night, I decided to pull her from it all. But Cathy woke me up early next morning, wearing her swimsuit and ready to go! I told her she shouldn't swim after a whole night's coughing, but she refused to __15__ and still wanted to go.\nFrom that day on, Cathy kept swimming and didn't __16__ a single practice. She had a strong wish to be the best she could be. She was growing and changing right before my eyes, into this __17__ human being. There were sad moments, of course: often she would be the last swimmer in the race. It was hard for Cathy to accept that she wasn't a winner — ever. But that didn't stop her trying.\nThen came the final awards event at the end of the year. Cathy didn't __18__ any award but was still there to cheer on her friends and praise their good performance. As the event was ending, I suddenly heard the teacher call out, “The highest honor goes to Cathy!” Looking around, he continued, “Cathy has inspired us with her will. Skills and talents can bring success, but the heart is the greatest __19__ one can hold.”\nIt was the greatest moment of my daughter's life. After all she had been through in her ten years, this was truly her __20__ hour.",
+  "reading_sentences": [
+    "The journey my daughter Cathy has had with her swimming is as long as it is beautiful.",
+    "Cathy suffered from a terrible __11__ in her early childhood.",
+    "After years of regular treatment, she __12__ became healthy.",
+    "Two years ago, while Cathy was watching the Olympics, a dream came into her sweet little head — to be a swimmer.",
+    "Last summer, she wanted to __13__ our local swim team.",
+    "She practiced hard and finally made it.",
+    "The team practice turned out to be much __14__ than expected.",
+    "She coughed a lot and could hardly survive her first few weeks.",
+    "Hearing her coughing badly one night, I decided to pull her from it all.",
+    "But Cathy woke me up early next morning, wearing her swimsuit and ready to go!",
+    "I told her she shouldn't swim after a whole night's coughing, but she refused to __15__ and still wanted to go.",
+    "From that day on, Cathy kept swimming and didn't __16__ a single practice.",
+    "She had a strong wish to be the best she could be.",
+    "She was growing and changing right before my eyes, into this __17__ human being.",
+    "There were sad moments, of course: often she would be the last swimmer in the race.",
+    "It was hard for Cathy to accept that she wasn't a winner — ever.",
+    "But that didn't stop her trying.",
+    "Then came the final awards event at the end of the year.",
+    "Cathy didn't __18__ any award but was still there to cheer on her friends and praise their good performance.",
+    "As the event was ending, I suddenly heard the teacher call out, “The highest honor goes to Cathy!”",
+    "Looking around, he continued, “Cathy has inspired us with her will.",
+    "Skills and talents can bring success, but the heart is the greatest __19__ one can hold.”",
+    "It was the greatest moment of my daughter's life.",
+    "After all she had been through in her ten years, this was truly her __20__ hour."
+  ],
+  "reading_sentence_count": 24,
+  "questions": [
+    {
+      "q": 11,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "failure",
+        "stress",
+        "illness",
+        "loss"
+      ],
+      "answer": "illness",
+      "clues": [
+        "years of regular treatment",
+        "became healthy"
+      ],
+      "clueTypes": {
+        "years of regular treatment": "语境线索·邻近取证",
+        "became healthy": "语境线索·邻近取证"
+      },
+      "explanation": "原题11。先看后文：多年定期治疗后恢复健康，可反推幼年遭遇的是疾病。failure 是失败，stress 是压力，loss 是损失，都不能像 illness 一样与治疗、康复构成完整事件链。suffer from a terrible illness 意为患上严重疾病。",
+      "collocation": null
+    },
+    {
+      "q": 12,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "eventually",
+        "usually",
+        "firstly",
+        "hardly"
+      ],
+      "answer": "eventually",
+      "clues": [
+        "After years of regular treatment"
+      ],
+      "clueTypes": {
+        "After years of regular treatment": "逻辑线索·时间"
+      },
+      "explanation": "原题12。先抓 After years of regular treatment：治疗持续多年，随后才恢复健康，空格强调长期过程的最终结果，选 eventually（终于）。usually 表示通常，firstly 表示首先，hardly 表示几乎不，都不符合这条时间线。",
+      "collocation": null
+    },
+    {
+      "q": 13,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "leave",
+        "enter",
+        "support",
+        "join"
+      ],
+      "answer": "join",
+      "clues": [
+        "to be a swimmer",
+        "our local swim team",
+        "finally made it"
+      ],
+      "clueTypes": {
+        "to be a swimmer": "逻辑线索·因果",
+        "our local swim team": "语境线索·邻近取证",
+        "finally made it": "语境线索·邻近取证"
+      },
+      "explanation": "原题13。先看目标是成为游泳运动员，再看宾语是当地游泳队：她想加入队伍成为成员，努力后成功，选 join。join a team 表示加入队伍；enter 常表示进入某处或报名参加比赛，不是这里加入队伍的自然表达。leave、support 分别表示离开、支持，与实现入队目标不符。",
+      "collocation": null
+    },
+    {
+      "q": 14,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "colder",
+        "heavier",
+        "harder",
+        "easier"
+      ],
+      "answer": "harder",
+      "clues": [
+        "coughed a lot",
+        "could hardly survive her first few weeks"
+      ],
+      "clueTypes": {
+        "coughed a lot": "语境线索·邻近取证",
+        "could hardly survive her first few weeks": "语境线索·邻近取证"
+      },
+      "explanation": "原题14。不要只看 much 和 than：它们只说明这里需要比较级，四个选项形式上都可以。后文说她咳嗽频繁，最初几周几乎撑不下来，说明训练比预想艰难得多，选 harder。文中没有水温更冷、重量更重的证据，easier 则与艰难经历相反。",
+      "collocation": null
+    },
+    {
+      "q": 15,
+      "pos": "词义辨析",
+      "topic": "短语辨析",
+      "route": "整组短语直接辨析",
+      "options": [
+        "take up",
+        "set up",
+        "give up",
+        "show up"
+      ],
+      "answer": "give up",
+      "clues": [
+        "I decided to pull her from it all",
+        "still wanted to go"
+      ],
+      "clueTypes": {
+        "I decided to pull her from it all": "逻辑线索·转折",
+        "still wanted to go": "逻辑线索·并列"
+      },
+      "explanation": "原题15。先对照母女的决定：母亲想让她退出，她却仍然想去，因此 refused to 后应填放弃，选 give up。refused to give up 是拒绝放弃，注意不能漏掉 refused 的否定含义。take up 表示开始从事，set up 表示建立，show up 表示出现，均不符合坚持训练的意思。",
+      "collocation": null
+    },
+    {
+      "q": 16,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "attend",
+        "end",
+        "start",
+        "miss"
+      ],
+      "answer": "miss",
+      "clues": [
+        "kept swimming",
+        "a single practice"
+      ],
+      "clueTypes": {
+        "kept swimming": "逻辑线索·并列",
+        "a single practice": "语境线索·邻近取证"
+      },
+      "explanation": "原题16。先看 kept swimming，说明她持续坚持；再把否定词一起读：didn't miss a single practice 表示一次训练也没缺席。选 miss。若填 attend，就成了一次训练也没参加，与前半句相反；end、start 也不能表达每次训练都到场。",
+      "collocation": null
+    },
+    {
+      "q": 17,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "trusted",
+        "determined",
+        "experienced",
+        "embarrassed"
+      ],
+      "answer": "determined",
+      "clues": [
+        "She had a strong wish to be the best she could be",
+        "But that didn't stop her trying"
+      ],
+      "clueTypes": {
+        "She had a strong wish to be the best she could be": "情感线索·情感一致",
+        "But that didn't stop her trying": "语境线索·邻近取证"
+      },
+      "explanation": "原题17。先归纳人物行为：渴望做到最好，即使常常最后一名仍不停尝试，体现意志坚定，选 determined。trusted 是受信任的，experienced 是有经验的，embarrassed 是尴尬的，都不是这些行为共同指向的品质。不能因为她经常训练就直接推成 experienced，重点是遭受挫折仍坚持。",
+      "collocation": null
+    },
+    {
+      "q": 18,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "require",
+        "expect",
+        "return",
+        "remind"
+      ],
+      "answer": "expect",
+      "clues": [
+        "she wasn't a winner — ever",
+        "but was still there to cheer on her friends",
+        "I suddenly heard"
+      ],
+      "clueTypes": {
+        "she wasn't a winner — ever": "语境线索·邻近取证",
+        "but was still there to cheer on her friends": "逻辑线索·转折",
+        "I suddenly heard": "语境线索·邻近取证"
+      },
+      "explanation": "原题18。先回看她从未获胜，再读 but 后仍为朋友加油：她没有期待自己获奖，却依然支持别人，选 expect。随后突然宣布最高荣誉归她，也与原本没有期待相呼应。require 表示要求，return 表示归还，remind 表示提醒，都不符合这段颁奖情境。注意本句不是说她最终没有获奖。",
+      "collocation": null
+    },
+    {
+      "q": 19,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "habit",
+        "promise",
+        "talent",
+        "treasure"
+      ],
+      "answer": "treasure",
+      "clues": [
+        "Cathy has inspired us with her will",
+        "Skills and talents can bring success, but"
+      ],
+      "clueTypes": {
+        "Cathy has inspired us with her will": "情感线索·情感一致",
+        "Skills and talents can bring success, but": "逻辑线索·转折"
+      },
+      "explanation": "原题19。先看老师赞扬她的意志，再看 but：技能和天赋能带来成功，但坚强的内心才是最珍贵的财富，选 treasure。这是对精神品质的比喻。不能看到前面的 talents 就机械复现选 talent；habit 是习惯，promise 是承诺，也不能概括这里最宝贵的内在力量。",
+      "collocation": null
+    },
+    {
+      "q": 20,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "darkest",
+        "busiest",
+        "proudest",
+        "shortest"
+      ],
+      "answer": "proudest",
+      "clues": [
+        "The highest honor goes to Cathy",
+        "the greatest moment of my daughter's life"
+      ],
+      "clueTypes": {
+        "The highest honor goes to Cathy": "情感线索·情感一致",
+        "the greatest moment of my daughter's life": "情感线索·情感一致"
+      },
+      "explanation": "原题20。先看最高荣誉归 Cathy，再看这是她一生中最美好的时刻，结尾情绪是自豪，选 proudest。前面的患病、落后是背景，不能据此选 darkest（最黑暗的）；busiest、shortest 只描述忙碌程度和时长，与获奖感受不符。",
+      "collocation": null
+    }
+  ],
+  "missingAnswer": false,
+  "tone": {
+    "kind": "narrative",
+    "answer": "积极",
+    "shape": "情境—发展—收束",
+    "reason": "开头称游泳历程美好，结尾称这是女儿一生最美好、最自豪的时刻，首尾共同确定赞扬、自豪的基调。",
+    "shape_reason": "先交代患病与康复，再写追梦、训练受挫仍坚持，最后以获得最高荣誉收束。"
+  },
+  "tone_markers": [
+    "as long as it is beautiful",
+    "the greatest moment"
+  ],
+  "route_summary": {
+    "线索词优先": 9,
+    "固定搭配优先": 0,
+    "双路径": 0,
+    "整组短语直接辨析": 1
+  },
+  "upload_date": "2026年12月11日",
+  "update_tag": "2026年12月更新",
+  "update_seq": 195,
+  "answer_provenance": "根据用户提供试题图片及上下文推导；原图未附官方答案。"
+},
+{
+  "id": "cloze-guangzhou-zhixin-2026-grade9-midterm",
+  "freezeClues": true,
+  "title_cn": "2026—2027学年广州市执信中学九年级上学期期中考试",
+  "title_en": "Malala and girls’ education",
+  "level": "九上",
+  "difficulty": "较难",
+  "article_type": "记叙文",
+  "lesson_type": "校内真题",
+  "source_kind": "期中真题",
+  "region": "广州",
+  "source": "广东广州市执信中学2026—2027学年度第一学期初三级英语科期中考试试题",
+  "exam_year": 2026,
+  "tags": [
+    "九上",
+    "期中真题",
+    "完形填空",
+    "执信",
+    "人物故事",
+    "教育权利"
+  ],
+  "first_sentence": "Malala Yousafzai was born in Pakistan in 1997.",
+  "last_sentence": "Her life reminds us that even in the darkest times, hope and determination can lead to real change.",
+  "article_text_with_blanks": "Malala Yousafzai was born in Pakistan in 1997. Even as a young girl, she showed a great love for learning and firmly believed that every girl should have the right to receive education. However, when the terrorists took over her hometown, they __11__ girls from attending school. Malala didn't want to keep silent. Instead, she wrote a blog under a pen name, describing her daily life under the rule of the terrorists and __12__ for attention to girls' education. Her words brought hope to countless young girls who were too frightened to speak up.\nIn 2012, Malala was attacked by a gunman on her way home from school. She was seriously __13__ but survived after treatment in a hospital in the UK. Instead of being __14__, she became even more __15__ to fight for education rights. Painful as her recovery was, her spirit remained strong and unbroken.\nAfter recovering, Malala continued her campaign. In 2014, she became the youngest-ever Nobel Prize laureate (获奖者). She has since __16__ the Malala Fund, a donation group to help girls in many countries access quality education. She travels all over the world, as well, meeting with leaders and __17__ awareness about the importance of education. She also gives speeches at schools and conferences, sharing her story with young people everywhere.\nMalala's story teaches us that one voice can make a __18__. She once said, “One child, one teacher, one book, and one pen can change the world.” Her courage has __19__ millions of people, especially young girls who face barriers to education. It gives them the power to fight for their dreams. She __20__ that age and gender are never excuses for not achieving great things. Her life reminds us that even in the darkest times, hope and determination can lead to real change.",
+  "reading_sentences": [
+    "Malala Yousafzai was born in Pakistan in 1997.",
+    "Even as a young girl, she showed a great love for learning and firmly believed that every girl should have the right to receive education.",
+    "However, when the terrorists took over her hometown, they __11__ girls from attending school.",
+    "Malala didn't want to keep silent.",
+    "Instead, she wrote a blog under a pen name, describing her daily life under the rule of the terrorists and __12__ for attention to girls' education.",
+    "Her words brought hope to countless young girls who were too frightened to speak up.",
+    "In 2012, Malala was attacked by a gunman on her way home from school.",
+    "She was seriously __13__ but survived after treatment in a hospital in the UK.",
+    "Instead of being __14__, she became even more __15__ to fight for education rights.",
+    "Painful as her recovery was, her spirit remained strong and unbroken.",
+    "After recovering, Malala continued her campaign.",
+    "In 2014, she became the youngest-ever Nobel Prize laureate (获奖者).",
+    "She has since __16__ the Malala Fund, a donation group to help girls in many countries access quality education.",
+    "She travels all over the world, as well, meeting with leaders and __17__ awareness about the importance of education.",
+    "She also gives speeches at schools and conferences, sharing her story with young people everywhere.",
+    "Malala's story teaches us that one voice can make a __18__.",
+    "She once said, “One child, one teacher, one book, and one pen can change the world.”",
+    "Her courage has __19__ millions of people, especially young girls who face barriers to education.",
+    "It gives them the power to fight for their dreams.",
+    "She __20__ that age and gender are never excuses for not achieving great things.",
+    "Her life reminds us that even in the darkest times, hope and determination can lead to real change."
+  ],
+  "reading_sentence_count": 21,
+  "questions": [
+    {
+      "q": 11,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "双路径",
+      "options": [
+        "encouraged",
+        "forced",
+        "allowed",
+        "stopped"
+      ],
+      "answer": "stopped",
+      "clues": [
+        "However",
+        "girls from attending school",
+        "too frightened to speak up"
+      ],
+      "clueTypes": {
+        "However": "逻辑线索·转折",
+        "girls from attending school": "语境线索·邻近取证",
+        "too frightened to speak up": "语境线索·邻近取证"
+      },
+      "explanation": "原题11。However 转入受教育权遭剥夺的情境；stop sb from doing sth 表示阻止某人做某事。",
+      "collocation": {
+        "name": "stop sb from doing sth",
+        "type": "动词搭配",
+        "structure": "stop + 人 + from + 动名词：阻止某人做某事。结合上文剥夺教育权的语境判断，不能只看到 from 就确定动词。"
+      }
+    },
+    {
+      "q": 12,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "waiting",
+        "calling",
+        "paying",
+        "caring"
+      ],
+      "answer": "calling",
+      "clues": [
+        "Malala didn't want to keep silent",
+        "attention to girls' education"
+      ],
+      "clueTypes": {
+        "Malala didn't want to keep silent": "逻辑线索·转折",
+        "attention to girls' education": "语境线索·邻近取证"
+      },
+      "explanation": "原题12。她没有保持沉默，而是通过博客呼吁关注女孩教育；call for 表示呼吁。describing 与 calling 并列。",
+      "collocation": {
+        "name": "call for",
+        "type": "动词短语",
+        "structure": "call for attention to sth：呼吁关注某事。calling 与 describing 并列，说明博客的内容与目的。"
+      }
+    },
+    {
+      "q": 13,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "punished",
+        "fooled",
+        "hurt",
+        "caught"
+      ],
+      "answer": "hurt",
+      "clues": [
+        "attacked by a gunman",
+        "survived after treatment in a hospital"
+      ],
+      "clueTypes": {
+        "attacked by a gunman": "逻辑线索·因果",
+        "survived after treatment in a hospital": "语境线索·邻近取证"
+      },
+      "explanation": "原题13。遭枪手袭击、随后住院治疗并幸存，表明她严重受伤；but 连接受伤与幸存。",
+      "collocation": null
+    },
+    {
+      "q": 14,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "pleased",
+        "awkward",
+        "ashamed",
+        "frightened"
+      ],
+      "answer": "frightened",
+      "clues": [
+        "attacked by a gunman",
+        "Instead of being",
+        "her spirit remained strong and unbroken"
+      ],
+      "clueTypes": {
+        "attacked by a gunman": "逻辑线索·因果",
+        "Instead of being": "逻辑线索·转折",
+        "her spirit remained strong and unbroken": "情感线索·情感一致"
+      },
+      "explanation": "原题14。Instead of 与后文继续抗争形成反向对照：她没有被吓倒。",
+      "collocation": null
+    },
+    {
+      "q": 15,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "doubtful",
+        "determined",
+        "hesitant",
+        "convinced"
+      ],
+      "answer": "determined",
+      "clues": [
+        "to fight for education rights",
+        "her spirit remained strong and unbroken"
+      ],
+      "clueTypes": {
+        "to fight for education rights": "语境线索·邻近取证",
+        "her spirit remained strong and unbroken": "情感线索·情感一致"
+      },
+      "explanation": "原题15。精神依然强大且未被击垮，说明她更加坚定地争取教育权；be determined to do sth。",
+      "collocation": {
+        "name": "be determined to do sth",
+        "type": "形容词搭配",
+        "structure": "be determined to do sth：下定决心做某事；这里 became even more determined to fight 强调决心更坚定。"
+      }
+    },
+    {
+      "q": 16,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "supported",
+        "attended",
+        "founded",
+        "joined"
+      ],
+      "answer": "founded",
+      "clues": [
+        "a donation group to help girls in many countries access quality education"
+      ],
+      "clueTypes": {
+        "a donation group to help girls in many countries access quality education": "语境线索·邻近取证"
+      },
+      "explanation": "原题16。后面的同位语说明 Malala Fund 是帮助女孩获得教育的捐助组织。本题所给答案为 C founded，句意是她此后创立了该基金；found（创立）的过去分词是 founded。attended 不用于表示参与一个基金组织，joined 表示加入。注意 supported（支持）在语法和一般语意上也能成立，仅凭本句不能完全排除，训练时按所给答案掌握 founded，但不能总结成组织名前只能用 founded。",
+      "collocation": null
+    },
+    {
+      "q": 17,
+      "pos": "词义辨析",
+      "topic": "及物与不及物动词辨析",
+      "route": "固定搭配优先",
+      "options": [
+        "raising",
+        "rising",
+        "lowering",
+        "showing"
+      ],
+      "answer": "raising",
+      "clues": [
+        "awareness about the importance of education",
+        "She also gives speeches at schools and conferences"
+      ],
+      "clueTypes": {
+        "awareness about the importance of education": "语境线索·邻近取证",
+        "She also gives speeches at schools and conferences": "语境线索·邻近取证"
+      },
+      "explanation": "原题17。raise awareness 表示提高认识；raise 为及物动词，rise 为不及物动词，不能直接接 awareness。",
+      "collocation": {
+        "name": "raise awareness",
+        "type": "动宾搭配",
+        "structure": "raise awareness about/of sth：提高对某事的认识。raise 可直接带宾语 awareness；rise 不及物，不直接带宾语。"
+      }
+    },
+    {
+      "q": 18,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "双路径",
+      "options": [
+        "promise",
+        "mistake",
+        "difference",
+        "decision"
+      ],
+      "answer": "difference",
+      "clues": [
+        "change the world",
+        "lead to real change"
+      ],
+      "clueTypes": {
+        "change the world": "语境线索·邻近取证",
+        "lead to real change": "语境线索·邻近取证"
+      },
+      "explanation": "原题18。后文 change the world 解释 make a difference，即产生影响、带来改变。",
+      "collocation": {
+        "name": "make a difference",
+        "type": "动宾搭配",
+        "structure": "make a difference：产生影响、带来改变，与下文 change the world 呼应。"
+      }
+    },
+    {
+      "q": 19,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "inspired",
+        "attracted",
+        "amazed",
+        "interested"
+      ],
+      "answer": "inspired",
+      "clues": [
+        "It gives them the power to fight for their dreams"
+      ],
+      "clueTypes": {
+        "It gives them the power to fight for their dreams": "语境线索·邻近取证"
+      },
+      "explanation": "原题19。先读下一句 It gives them the power to fight for their dreams：她的勇气给予人们追梦的力量，说明是激励了他们，选 inspired。attracted 只是吸引，amazed 是使惊讶，interested 是使感兴趣，都不能准确对应赋予奋斗力量。has inspired 使用过去分词。",
+      "collocation": null
+    },
+    {
+      "q": 20,
+      "pos": "词义辨析",
+      "topic": "语境推断",
+      "route": "线索词优先",
+      "options": [
+        "considers",
+        "proves",
+        "explains",
+        "suggests"
+      ],
+      "answer": "proves",
+      "clues": [
+        "the youngest-ever Nobel Prize laureate",
+        "age and gender are never excuses for not achieving great things"
+      ],
+      "clueTypes": {
+        "the youngest-ever Nobel Prize laureate": "语境线索·邻近取证",
+        "age and gender are never excuses for not achieving great things": "语境线索·邻近取证"
+      },
+      "explanation": "原题20。先回看她年纪轻轻便获得诺贝尔奖、推动女孩教育的实际经历，再读 that 后的结论：年龄和性别不能成为不成就大事的借口。她用行动证明这一点，选 proves。considers 是认为，explains 是解释，suggests 是提出或暗示，都不如 proves 准确体现人生经历对结论的证实。",
+      "collocation": null
+    }
+  ],
+  "missingAnswer": false,
+  "tone": {
+    "kind": "narrative",
+    "answer": "积极",
+    "shape": "情境—发展—收束",
+    "reason": "开头写她热爱学习、坚信女孩有受教育权；结尾强调希望和决心能带来改变，全文总体赞扬她的勇气与坚持。",
+    "shape_reason": "先交代争取女孩教育权的起因，再按时间写受袭后继续抗争、获奖和创立基金，最后概括其影响与启示。"
+  },
+  "tone_markers": [
+    "a great love for learning",
+    "hope and determination can lead to real change"
+  ],
+  "route_summary": {
+    "线索词优先": 7,
+    "固定搭配优先": 1,
+    "双路径": 2,
+    "整组短语直接辨析": 0
+  },
+  "upload_date": "2026年12月11日",
+  "update_tag": "2026年12月更新",
+  "update_seq": 196,
+  "answer_provenance": "用户提供答案 DBCDB CACAB；已对照用户提供的两张试题截图逐题核对。",
+  "review_notes": [
+    "第16题按所给答案选C founded；supported 在单句语境中亦可成立，解析保留歧义说明。"
+  ]
+}
 ];

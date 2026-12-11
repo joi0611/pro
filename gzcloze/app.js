@@ -2205,8 +2205,8 @@ function lessonArticleType(l) {
   return ["说明文", "记叙文", "其他"].indexOf(value) >= 0 ? value : "其他";
 }
 
-function isNovemberUpload(lesson) {
-  return lesson.update_tag === "2026年11月更新";
+function isRecentUpload(lesson) {
+  return !!lesson.upload_date || lesson.update_tag === "2026年11月更新";
 }
 
 /* 直接使用题库原文，不读取学生作答或训练界面的高亮内容。 */
@@ -2270,7 +2270,7 @@ function buildLessonRow(l, no) {
     '<div class="lesson-no">' + no + '</div>' +
     '<div class="lesson-main">' +
       '<h3>' + escapeHtml(title) +
-        (isNovemberUpload(l) ? '<span class="lesson-update-badge lesson-upload-date">上传时间2026年11月</span>' : '') +
+        (isRecentUpload(l) ? '<span class="lesson-update-badge lesson-upload-date">上传时间' + escapeHtml(l.upload_date || '2026年11月') + '</span>' : '') +
       '</h3>' +
       '<div class="lesson-chips">' + chips.join("") + '</div>' +
     '</div>' +
@@ -2301,7 +2301,7 @@ function renderLibrary() {
   /* 按 2026 → 2018 时间倒序：新真题排前面 */
   /* 最新更新批次优先（update_seq 越大越前，同批次后导入的在前），其余按年份倒序 */
   filtered.sort(function (a, b) {
-    var uploadPriority = Number(isNovemberUpload(b)) - Number(isNovemberUpload(a));
+    var uploadPriority = Number(isRecentUpload(b)) - Number(isRecentUpload(a));
     if (uploadPriority) return uploadPriority;
     var qa = a.update_seq || 0, qb = b.update_seq || 0;
     if (qa !== qb) return qb - qa;
@@ -2425,7 +2425,8 @@ var TONE_SHAPES = ["问题—建议", "现象—说明", "观点—例证"];
 var TONE_SHAPE_ROLES = {
   "问题—建议": ["提出问题", "分析 · 做法", "给出建议"],
   "现象—说明": ["摆出现象", "解释原因", "总结特点"],
-  "观点—例证": ["提出观点", "举例支撑", "回扣观点"]
+  "观点—例证": ["提出观点", "举例支撑", "回扣观点"],
+  "课堂故事—道理启示": ["老师上课", "中段待读", "解决问题的启示"]
 };
 var toneState = null;   // { passed, picked, collapsed }
 
@@ -2435,13 +2436,17 @@ function toneData(les) {
   var ans = String(L.tone.answer).trim();
   var kind = String(L.tone.kind || "narrative");
   var shape = String(L.tone.shape || "").trim();
-  var isExpo = (kind === "expository" && TONE_SHAPES.indexOf(shape) >= 0);
+  var customOptions = Array.isArray(L.tone.options) ? L.tone.options : null;
+  var isExpo = ((kind === "expository" || kind === "structure") &&
+    (TONE_SHAPES.indexOf(shape) >= 0 || (customOptions && customOptions.indexOf(shape) >= 0 && TONE_SHAPE_ROLES[shape])));
   if (!isExpo && TONE_ANSWERS.indexOf(ans) === -1) return null;
   var markers = Array.isArray(L.tone_markers) ? L.tone_markers.filter(function (m) {
     return m && typeof m.word === "string" && typeof m.pos === "string";
   }) : [];
   return {
     kind: isExpo ? "expository" : "narrative",
+    options: customOptions,
+    retryHint: L.tone.retry_hint || "",
     answer: isExpo ? shape : ans,                       // 学生要选的那个
     rawAnswer: ans,                                     // 叙事口径的原始判定（说明类保留作参考）
     reason: isExpo ? String(L.tone.shape_reason || L.tone.reason || "") : String(L.tone.reason || ""),
@@ -2537,7 +2542,7 @@ function renderToneCard(les) {
   if (lgR) lgR.textContent = isExpo ? "已揭晓：结构骨架" : "已揭晓：走向曲线";
 
   var box = $("toneOptions");
-  var pool = isExpo ? TONE_SHAPES : TONE_ANSWERS;
+  var pool = d.options || (isExpo ? TONE_SHAPES : TONE_ANSWERS);
   box.innerHTML = pool.map(function (k) {
     return '<button class="tone-opt" type="button" data-tone="' + escapeHtml(k) + '">' + escapeHtml(k) + '</button>';
   }).join("");
@@ -2575,9 +2580,9 @@ function pickTone(pick) {
     var btn = box.querySelector('.tone-opt[data-tone="' + pick + '"]');
     if (btn) btn.classList.add("wrong");
     var fb = $("toneFeedback");
-    fb.textContent = d.kind === "expository"
+    fb.textContent = d.retryHint || (d.kind === "expository"
       ? "再想想：首句是在抛问题、摆现象，还是先给一个观点？"
-      : "再想想：首句和尾句分别在说什么？";
+      : "再想想：首句和尾句分别在说什么？");
     fb.className = "tone-feedback is-wrong";
     return;
   }
@@ -3635,7 +3640,7 @@ function renderProgress() {
 /* 题库（builtin-lessons.js，10MB）改为动态加载：
  * 未登录用户打开页面不必下载它，登录验证通过后再注入 script 标签。
  * 加载完成后调用 init()，再渲染主页。 */
-var LESSONS_SRC = "builtin-lessons.js?v=20261124-review1";
+var LESSONS_SRC = "builtin-lessons.js?v=20261211-huafu-zhixin";
 var _lessonsReady = false;
 var _resourcesReady = false;
 
