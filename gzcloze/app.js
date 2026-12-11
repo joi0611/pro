@@ -1363,7 +1363,7 @@ function renderQuizHome() {
     var items = [], qn = 0;
     techs.forEach(function (t, i) {
       var g = getLessonQuiz(c.id, i);
-      if (!g) return;
+      if (!g || !g.qs || !g.qs.length) return;
       qn += g.qs.length;
       items.push('<button class="tcard" type="button" data-ql="' + c.id + '" data-qt="' + i + '"'
         + ' style="--c:' + color + '" title="开始精练：' + t.no + '　' + t.name + '">'
@@ -1379,7 +1379,13 @@ function renderQuizHome() {
       + '<em>' + items.length + ' 课 · ' + qn + ' 题</em></div>'
       + '<div class="tech-grid">' + items.join("") + '</div></div>';
   }).join("");
-  home.innerHTML = '<div class="handout-homebar"><span class="hb-pill">300 题真题靶向精练 · 按 27 课同步</span>'
+  if (!totalQ) {
+    home.innerHTML = '<div class="empty-state"><h2>配套练习暂未加载成功</h2><p>请刷新页面后重试；如果仍未恢复，请联系管理员。</p></div>';
+    home.hidden = false;
+    var emptyBox = $("quizBox"); if (emptyBox) { emptyBox.hidden = true; emptyBox.innerHTML = ""; }
+    return;
+  }
+  home.innerHTML = '<div class="handout-homebar"><span class="hb-pill">300 题靶向精练 · 按 27 课同步</span>'
     + '<span class="hb-goal">先答后揭 · 提交后才亮出原文证据与解析 · 共 ' + totalQ + ' 题</span></div>'
     + '<div class="handout-groups">' + groups + '</div>';
   home.hidden = false;
@@ -3677,7 +3683,7 @@ function loadAppResources() {
     "clue-rules.js?v=20261211-negation",
     "diag-classify.js?v=20261107k",
     "methodology.js?v=20261107k",
-    "quiz-300.js?v=21608f0ed8f0",
+    "quiz-300.js?v=20261211-course300",
     "handout-content.js?v=20261107k"
   ];
   return Promise.all(sources.map(loadScriptOnce)).then(function () {
