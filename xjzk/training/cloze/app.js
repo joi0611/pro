@@ -1,4 +1,4 @@
-﻿let lesson = {
+let lesson = {
   id: "colors-argued",
   title: "颜色们的争吵",
   englishTitle: "The Colors Argued",
@@ -3779,6 +3779,7 @@ const lessonBanks = [
     title: "中考",
     lessons: [
       ...(window.officialClozeLessons || []),
+      ...[window.xinjiang2027Cloze].filter(Boolean),
       ...[window.joint1Cloze, window.urumqi38MidtermCloze, ...(window.importedMidtermClozeLessons || []).filter(item => examOpeningRank.has(item.id))].filter(Boolean),
       lesson,
       nineColoredDeer,
@@ -3866,6 +3867,9 @@ function sortLessonsForDisplay(lessons) {
   return lessons
     .map((item, originalIndex) => ({ item, originalIndex }))
     .sort((a, b) => {
+      const aNew = a.item.importBatch === window.LATEST_IMPORT_BATCH;
+      const bNew = b.item.importBatch === window.LATEST_IMPORT_BATCH;
+      if (aNew !== bNew) return aNew ? -1 : 1;
       const aRank = examOpeningRank.get(a.item.id) ?? Infinity;
       const bRank = examOpeningRank.get(b.item.id) ?? Infinity;
       if (aRank !== bRank) return aRank - bRank;
@@ -3930,7 +3934,7 @@ const experienceAllowedLessonIds = new Set([
   "colors-argued"
 ]);
 const supabaseConfig = {
-  url: "https://gbjmylxohacppnybfssh.supabase.co",
+  url: (location.protocol === "file:" ? "https://gbjmylxohacppnybfssh.supabase.co" : location.origin + "/training-backend"),
   anonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imdiam15bHhvaGFjcHBueWJmc3NoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI3MDA1NzgsImV4cCI6MjA5ODI3NjU3OH0.mz5srsxdbZa4__oqKjlcysWuDo00w7UQaV8n2VNP4eE"
 };
 const systemType = "cloze";
@@ -4596,7 +4600,7 @@ function renderHomeLibrary() {
         <span class="home-card-index">${String(displayNumber).padStart(2, "0")}</span>
         <div class="home-card-main">
           ${isOfficialExam ? `<span class="official-exam-badge">${getOfficialExamBadge(item)}</span>` : ""}
-          ${(item.updateLabel || item.importBatch === window.LATEST_IMPORT_BATCH) ? `<span class="latest-update-badge">${item.updateLabel || (window.LATEST_IMPORT_BATCH + " 更新")}</span>` : ""}
+          ${(item.importBatch === window.LATEST_IMPORT_BATCH) ? `<span class="latest-update-badge">${window.LATEST_IMPORT_BATCH + " 更新"}</span>` : ""}
           <strong>${item.title}</strong>
           <p class="source-line${isOfficialExamLesson(item) ? " real-exam-source" : ""}">${item.source}</p>
         </div>
@@ -4722,7 +4726,7 @@ function renderLessonLibrary() {
           <span class="status-pill ${!isUnlocked ? "locked" : isDone ? "done" : item.available ? "ready" : "pending"}">${!isUnlocked ? "已锁定" : isDone ? "已做，可重做" : item.available ? "可练习" : "待导入"}</span>
         </div>
         ${isOfficialExam ? `<span class="official-exam-badge">${getOfficialExamBadge(item)}</span>` : ""}
-        ${(item.updateLabel || item.importBatch === window.LATEST_IMPORT_BATCH) ? `<span class="latest-update-badge">${item.updateLabel || (window.LATEST_IMPORT_BATCH + " 更新")}</span>` : ""}
+        ${(item.importBatch === window.LATEST_IMPORT_BATCH) ? `<span class="latest-update-badge">${window.LATEST_IMPORT_BATCH + " 更新"}</span>` : ""}
         <strong>${item.title}</strong>
         <p>${item.englishTitle}</p>
         ${item.source ? `<p class="source-line${isOfficialExamLesson(item) ? " real-exam-source" : ""}">${item.source}</p>` : ""}
