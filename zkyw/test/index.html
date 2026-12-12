@@ -1,0 +1,1406 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#142c36">
+  <title>现代文阅读 · 方法训练 V5</title>
+  <style>@charset "UTF-8";
+:root{--ink:#142c36;--muted:#647176;--paper:#f6f3eb;--line:#dcded7;--orange:#ee693e;--blue:#126b83;--gold:#f7ce69;--red:#b43d36;--green:#277154;--read-height:39vh;font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:var(--ink);background:var(--paper);font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}button:disabled{cursor:default;opacity:.45}button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--orange);outline-offset:3px}button{border:0;background:none}a{color:inherit}p{line-height:1.75}h1,h2,h3,p{margin-top:0}small{font-size:12px}svg{width:20px;height:20px} .wrap{max-width:1320px;margin:auto;padding:0 42px}.brandbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:12px}.brand{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:800}.brandmark{display:grid;place-items:center;width:34px;height:34px;background:var(--ink);color:var(--paper);font-family:serif;font-size:22px}.version{border:1px solid var(--line);padding:4px 7px;font-size:10px;letter-spacing:2px}.muted,.eyebrow{color:var(--muted)}.eyebrow{font-size:12px;font-weight:700;letter-spacing:2px}.hero{padding:60px 0 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}.hero h1{font-size:clamp(36px,4.4vw,65px);letter-spacing:-3px;line-height:1.18;margin:17px 0 20px}.hero h1 em{font-style:normal;color:var(--orange)}.hero p{font-size:15px;color:var(--muted);max-width:570px;margin-bottom:0}.hero-stamp{justify-self:end;transform:rotate(-4deg);border:1.5px solid var(--ink);padding:27px 34px;background:var(--gold);box-shadow:8px 8px 0 var(--ink);width:285px}.hero-stamp strong{display:block;font-size:30px;line-height:1.5}.hero-stamp span{display:block;margin-top:16px;border-top:1px solid #142c3650;padding-top:12px;font-size:12px}.sectionbar{display:flex;justify-content:space-between;align-items:center;margin:12px 0 20px;gap:16px}.sectionbar h2{font-size:17px;margin:0}.sectionbar small{color:var(--muted)}.module-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.module-card{position:relative;padding:30px;background:white;border:1px solid var(--line);border-top:5px solid var(--blue);overflow:hidden}.module-card.literary{border-top-color:var(--orange)}.module-number{font-family:Georgia,serif;position:absolute;right:24px;top:13px;font-size:90px;line-height:1;color:#eef0eb;pointer-events:none}.module-card h2{font-size:28px;margin:18px 0 8px;position:relative}.module-card p{color:var(--muted);font-size:13px;margin-bottom:20px}.tag{display:inline-block;font-size:11px;padding:5px 8px;background:#edf4f5;color:var(--blue);font-weight:700}.literary .tag{color:#a9472b;background:#fff0e5}.route{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.route span{padding:7px 10px;background:var(--paper);font-size:12px;font-weight:700}.card-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:18px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:5px;font-size:13px;font-weight:700;border:1px solid var(--line);background:white;line-height:1.4}.btn.primary{background:var(--ink);color:white;border-color:var(--ink)}.btn.accent{background:var(--orange);color:white;border-color:var(--orange)}.btn.small{padding:7px 10px;font-size:12px}.btn.ghost{background:transparent}.btn.blue{color:var(--blue);border-color:#a8cbd4;background:#eef7f9}.home-note{display:flex;gap:30px;padding:25px 0 35px;font-size:12px;color:var(--muted);flex-wrap:wrap}.home-note strong{color:var(--ink)}.home-progress{margin:24px 0 10px;display:grid;grid-template-columns:1fr 1fr;gap:20px}.mini-progress{height:4px;background:#e2e5de;margin:10px 0}.mini-progress i{height:100%;display:block;background:var(--blue)}.footer-note{font-size:11px;color:var(--muted);padding:20px 0;border-top:1px solid var(--line);line-height:1.8}.work{height:100dvh;display:flex;flex-direction:column;overflow:hidden}.work-head{height:64px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding:0 25px;border-bottom:1px solid var(--line);background:var(--paper);gap:15px}.work-head .head-title{display:flex;align-items:center;gap:14px;font-weight:800;font-size:14px}.head-actions{display:flex;gap:8px;align-items:center}.stepnav{display:grid;grid-template-columns:repeat(3,1fr);padding:12px 25px;gap:12px;border-bottom:1px solid var(--line);background:white;flex-shrink:0}.stepnav button{display:flex;align-items:center;text-align:left;gap:12px;padding:10px 16px;color:#859092;border:1px solid #e5e7e1;border-radius:5px}.stepnav button.active{background:var(--ink);color:white;border-color:var(--ink)}.stepnav .n{font-family:Georgia,serif;font-size:27px}.stepnav b{font-size:14px;display:block}.stepnav small{display:block;font-size:11px;margin-top:2px}.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:0;flex:1}.reading,.task{min-height:0;display:flex;flex-direction:column}.reading{background:#fffefa;border-right:1px solid var(--line)}.pane-head{padding:15px 24px 11px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);flex-shrink:0}.pane-head h2{font-size:16px;margin:0}.pane-head small{display:block;color:var(--muted);margin-top:4px}.passage,.task-scroll{overflow:auto;overscroll-behavior:contain;min-height:0;scroll-behavior:smooth;flex:1;-webkit-overflow-scrolling:touch}.passage{padding:22px 28px 70px;font-family:"Microsoft YaHei",sans-serif;font-size:16px;line-height:2.05}.passage h3{font-size:18px;margin:22px 0 12px}.para{display:grid;grid-template-columns:30px 1fr;gap:5px;margin-bottom:15px;align-items:start}.para p{margin:0;line-height:2.1}.para-num{font:12px "Microsoft YaHei",sans-serif;color:#8a918e;padding-top:10px}.span{border-radius:3px;cursor:pointer;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background .15s}.span:hover{background:#f0eee4}.span.selected{background:#d9eef4;box-shadow:inset 0 -2px var(--blue)}.span.reference{outline:1px dashed var(--orange);background:#fff0d6}.span.flash{background:var(--gold);outline:2px solid var(--orange)}.span.coach-char{background:#d9eef4}.span.coach-event{background:#dff0e5}.span.coach-emo{background:#ffedb9}.span.coach-anom{background:#f8ded9}.span.underlined{text-decoration:underline;text-underline-offset:5px}.star{font-size:17px;color:#839190;padding:3px 0;display:block}.star.on{color:#c38a14}.source{font-size:11px;text-align:right;color:var(--muted);margin:10px 0 25px}.source-table{border-collapse:collapse;font-size:12px;width:100%;margin:12px 0 20px;line-height:1.6}.source-table td,.source-table th{border:1px solid var(--line);padding:8px}.source-table th{background:#ecefe8}.table-wrap{overflow:auto}.task{background:#f5f4ee}.question-tabs{display:flex;gap:8px}.qtab{border:1px solid var(--line);width:33px;height:33px;font-size:12px;border-radius:5px;background:white}.qtab.active{background:var(--ink);color:white;border-color:var(--ink)}.qtab.done:not(.active){border-color:var(--green);color:var(--green);background:#eaf4ec}.task-scroll{padding:22px 26px 35px}.task-title{display:flex;justify-content:space-between;gap:12px;align-items:start}.task-title h2{font-size:24px;margin:8px 0 10px;letter-spacing:-.5px}.task-number{font-family:Georgia,serif;font-size:54px;line-height:1;color:#d9ded5}.stem{font-size:15px;line-height:1.9;background:white;border-left:3px solid var(--ink);padding:15px 17px;margin:12px 0 18px}.quote{font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.method-strip{background:#e9eeea;padding:12px 15px;font-size:12px;line-height:1.8;margin-bottom:16px;border-radius:5px}.method-strip strong{color:var(--blue)}.task-help{color:var(--muted);font-size:12px;line-height:1.8}.brushes{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}.brush{padding:8px 10px;border:1px solid var(--line);border-radius:4px;background:white;font-size:12px}.brush.active{outline:2px solid var(--ink);outline-offset:1px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.dot.instr{background:var(--blue)}.dot.noun{background:var(--green)}.dot.trap{background:var(--red)}.exam-line{padding:12px 14px;border:1px solid var(--line);background:white;margin-bottom:9px;font-size:14px;line-height:2}.exam-label{font-size:10px;display:block;color:var(--muted);margin-bottom:4px}.token{font:inherit;display:inline;padding:3px 1px;border-radius:3px;line-height:inherit;box-decoration-break:clone;transition:background .1s}.token:hover{background:#eee}.token.instr{background:#d9eef4;color:#095a72}.token.noun{background:#dff0e5;color:#1c5a3f}.token.trap{background:#f8ded9;color:#922b28}.token.missed{outline:1px dashed var(--orange)}.help-row{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 12px}.hint{background:#fff4d5;border-left:3px solid #d5a441;padding:12px 14px;font-size:13px;line-height:1.8;margin:12px 0}.hint small{display:block;color:#84682e}.feedback{padding:13px 15px;font-size:13px;line-height:1.8;border-radius:5px;background:#e4f0e7;color:#20563c;margin:13px 0}.feedback.warn{background:#fff1d3;color:#775a1d}.evidence-counter{display:flex;align-items:center;justify-content:space-between;padding:13px;background:white;border:1px solid var(--line);font-size:13px}.evidence-item{display:flex;gap:12px;justify-content:space-between;align-items:center;background:white;border:1px solid var(--line);margin-top:8px;padding:12px;font-size:12px;line-height:1.7}.evidence-item.found{border-color:#88b7a0;background:#f2f8f2}.evidence-item b{color:var(--green)}.option{display:flex;align-items:start;gap:12px;text-align:left;width:100%;padding:14px;margin:9px 0;border:1px solid var(--line);border-radius:5px;background:white;font-size:14px;line-height:1.8}.option .letter{flex-shrink:0;display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--line);border-radius:50%;font-weight:700}.option.selected{border-color:var(--blue);background:#edf6f7}.option.correct{border-color:var(--green)}.option.wrong{border-color:var(--red)}.compare{margin:13px 0;border:1px solid var(--line);background:white;border-radius:5px;overflow:hidden}.compare summary{cursor:pointer;padding:13px;font-size:13px;font-weight:700;line-height:1.6}.compare-head{padding:0 15px 12px}.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px 12px}.compare-grid>div{padding:12px;font-size:12px;line-height:1.9;border-top:3px solid var(--blue);background:#eef6f7}.compare-grid>div+div{border-color:var(--red);background:#fff0e9}.compare-grid strong{display:block;font-size:10px;letter-spacing:1px;margin-bottom:7px}mark{background:#ffd0b6;color:#892c17;padding:1px 2px}.diff-note{margin:0;padding:12px 15px;background:var(--ink);color:white;font-size:12px;line-height:1.8}.answer-field{margin-bottom:16px}.answer-field label{font-size:12px;font-weight:700;display:block;margin-bottom:7px}.answer-field textarea,.q17 textarea,.overview-input{width:100%;resize:vertical;min-height:95px;border:1px solid #c8cec7;border-radius:5px;background:white;padding:12px;font-size:14px;line-height:1.8;color:var(--ink)}textarea:focus{outline:2px solid var(--blue);outline-offset:1px}.q17{font-size:11px;width:100%;border-collapse:collapse;background:white;line-height:1.6}.q17 td,.q17 th{border:1px solid var(--line);padding:8px;vertical-align:top}.q17 th{background:#e7ede7}.q17 textarea{font-size:12px;min-height:110px;padding:8px}.rubric{background:white;padding:16px;margin:12px 0;border:1px solid var(--line);font-size:13px;line-height:1.8}.rubric .check{display:flex;gap:8px;align-items:start;font-weight:700}.rubric p{margin:12px 0}.rubric input{accent-color:var(--green);width:17px;height:17px;flex-shrink:0}.rubric .own{background:#f3f3eb;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}.method-card{padding:20px;background:var(--ink);color:white;margin:20px 0;border-radius:6px}.method-card .eyebrow{color:var(--gold)}.method-card h3{font-size:18px;margin:10px 0}.method-card p{font-size:13px;margin-bottom:0;color:#d7e4e4}.task-footer{padding:12px 24px;border-top:1px solid var(--line);background:#fffefa;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-shrink:0}.task-footer small{color:var(--muted);font-size:11px}.resize-bar{display:none}.modal{position:fixed;inset:0;background:#10262de0;z-index:40;display:flex;align-items:center;justify-content:center;padding:20px}.modal-card{background:var(--paper);border-radius:8px;width:min(920px,100%);max-height:90dvh;overflow:auto;padding:28px 32px}.modal-top{display:flex;justify-content:space-between;align-items:center;gap:20px}.modal-top h2{font-size:28px;margin:12px 0 7px}.modal-card>p{color:var(--muted);font-size:13px}.method-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.method-block{background:white;border:1px solid var(--line);padding:18px}.method-block .n{font-family:Georgia,serif;color:var(--orange);font-size:32px}.method-block h3{font-size:15px;margin:10px 0}.method-block p{font-size:12px;margin:0;color:var(--muted)}.coach-area{background:white;border:1px solid var(--line);padding:18px;margin-top:16px}.coach-area h3{font-size:15px}.coach-area p{font-size:12px;color:var(--muted)}.coach-quiz{margin-bottom:14px;font-size:13px}.coach-quiz>strong{display:block;margin-bottom:8px}.quiz-options{display:flex;gap:7px;flex-wrap:wrap}.quiz-options button{border:1px solid var(--line);background:var(--paper);border-radius:4px;padding:8px;font-size:12px}.quiz-options button.active{background:var(--ink);color:white}.quiz-options button.right{background:#ddeddf;color:var(--green);border-color:var(--green)}.quiz-options button.error{border-color:var(--red);color:var(--red)}.coach-result{font-size:12px;line-height:1.8;padding-top:10px;color:var(--green)}.overview-input{min-height:72px}.summary-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.summary-stat{padding:18px;background:white;border:1px solid var(--line);font-size:12px;color:var(--muted)}.summary-stat strong{display:block;font-size:30px;color:var(--ink);margin-bottom:5px}.report-row{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 0;border-bottom:1px solid var(--line);font-size:12px}.report-row small{display:block;margin-top:5px;color:var(--muted)}#toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;border-radius:5px;box-shadow:0 5px 25px #0003;padding:12px 20px;font-size:13px;z-index:100;display:none;max-width:90%;line-height:1.7}.storage-note{font-size:11px;color:var(--red)}.empty{padding:30px;text-align:center;color:var(--muted);font-size:13px}
+@media(min-width:1500px){.passage{padding-left:44px;padding-right:44px}.task-scroll{padding-left:40px;padding-right:40px}}
+@media(max-width:900px){.wrap{padding:0 24px}.hero{gap:20px}.hero-stamp{width:235px;padding:22px}.hero-stamp strong{font-size:25px}.module-card{padding:24px}.work-head{padding:0 14px}.work-head .head-title{font-size:12px}.head-actions .btn{font-size:11px;padding:7px}.stepnav{padding:10px 14px;gap:8px}.stepnav button{padding:7px 10px;gap:8px}.stepnav b{font-size:12px}.stepnav .n{font-size:23px}.passage{padding:16px 18px 55px;font-size:15px}.task-scroll{padding:18px}.pane-head{padding:12px 16px}.task-footer{padding:10px 16px}}
+@media(max-width:680px){.wrap{padding:0 19px}.brandbar{height:60px}.brand{font-size:13px}.brandbar>.eyebrow{display:none}.hero{display:block;padding:35px 0 25px}.hero h1{font-size:43px;letter-spacing:-2px}.hero p{font-size:13px}.hero-stamp{display:none}.sectionbar{align-items:start}.sectionbar small{font-size:10px;text-align:right;max-width:120px;line-height:1.7}.module-grid{grid-template-columns:1fr;gap:16px}.module-card h2{font-size:25px}.module-card{padding:23px}.module-number{font-size:80px}.home-progress{grid-template-columns:1fr;gap:0}.home-note{gap:12px;padding:20px 0}.home-note span{display:block;width:100%;font-size:11px}.work-head{height:53px;padding:0 10px;gap:5px}.work-head .head-title{gap:7px;font-size:11px;max-width:52%}.work-head .brandmark{display:none}.head-actions{gap:4px}.head-actions .btn{font-size:10px;padding:6px}.stepnav{padding:7px 9px;gap:5px}.stepnav button{padding:6px 7px;gap:6px}.stepnav .n{font-size:21px}.stepnav b{font-size:11px}.stepnav small{display:none}.work-grid{display:flex;flex-direction:column}.reading{height:var(--read-height);flex:none;border:0}.reading .pane-head{padding:8px 13px}.pane-head h2{font-size:13px}.pane-head small{font-size:10px;margin-top:3px}.passage{padding:12px 15px 30px;font-size:15px}.para{grid-template-columns:25px 1fr;gap:2px;margin-bottom:12px}.para p{line-height:2}.para-num{padding-top:8px}.task{flex:1;min-height:0}.task>.pane-head{padding:7px 13px}.task>.pane-head>div>small{display:none}.qtab{height:27px;width:29px;font-size:11px}.question-tabs{gap:6px}.task-scroll{padding:15px 16px 25px}.task-title h2{font-size:21px;margin:5px 0 8px}.task-number{font-size:42px}.task-title .eyebrow{font-size:10px;letter-spacing:1px}.stem{font-size:14px;padding:12px 14px}.task-footer{padding:9px 13px calc(9px + env(safe-area-inset-bottom));gap:6px}.task-footer .btn{font-size:12px;padding:9px 12px}.task-footer small{font-size:10px;max-width:41%}.resize-bar{display:flex;align-items:center;justify-content:center;height:24px;flex:none;background:#e6e9e0;border-top:1px solid #cbd2c8;border-bottom:1px solid #cbd2c8;touch-action:none;cursor:ns-resize;font-size:9px;color:#64716c;gap:10px;user-select:none}.resize-bar:before,.resize-bar:after{content:'';height:3px;width:24px;background:#a5b1a7;border-radius:2px}.exam-line{font-size:13px;padding:10px 12px}.btn{font-size:12px}.method-strip{font-size:11px}.modal{padding:10px}.modal-card{padding:20px 18px;max-height:94dvh}.modal-top h2{font-size:23px}.method-grid{grid-template-columns:1fr;gap:8px;margin:15px 0}.method-block{padding:13px 15px;display:grid;grid-template-columns:34px 1fr;gap:0 8px}.method-block .n{grid-row:span 2;font-size:27px}.method-block h3{margin:2px 0 7px}.method-block p{font-size:11px}.compare-grid{grid-template-columns:1fr}.summary-stat{padding:13px 10px;font-size:10px}.summary-stat strong{font-size:25px}.home-note+.footer-note{font-size:10px}.q17 td,.q17 th{padding:5px}.q17 textarea{padding:6px;font-size:12px}.source-table{font-size:10px}.source-table td,.source-table th{padding:5px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+.option:disabled{opacity:1;cursor:default}.qtab{min-width:36px;width:auto;padding:0 5px}@media(max-width:680px){.reading{max-height:calc(100dvh - 330px);min-height:120px}.qtab{min-width:29px}}
+
+@media(max-width:680px){.work-head .head-title{flex:1;min-width:0;max-width:none}.work-head .head-title>.btn{white-space:nowrap;flex-shrink:0}.work-head .head-title>span:not(.version){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.work-head .version{display:none}.head-actions{flex-shrink:0}}
+
+/* Direct guided route for practical reading: circle -> locate -> compare. */
+.guided-task-intro{display:flex;gap:13px;align-items:center;margin:15px 0 20px}.guided-task-intro .big-step{font:46px Georgia,serif;color:var(--orange);line-height:1}.guided-task-intro strong{font-size:16px}.guided-task-intro p{font-size:12px;color:var(--muted);margin:6px 0 0}.auto-circle-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:17px;background:#fff0dc;border:1px solid #f3ca9b;border-radius:6px;margin-bottom:16px}.auto-circle-bar>span{font-size:11px;color:#875824}.guided-legend{display:flex;gap:13px;flex-wrap:wrap;margin:13px 0 16px;font-size:11px;color:var(--muted)}.guided-line{background:white;border:1px solid var(--line);border-radius:6px;margin-bottom:13px;overflow:hidden}.guided-line.located{border-color:#89b4c1}.guided-line-head{display:flex;align-items:center;gap:8px;padding:12px 14px 7px}.guided-line-head>.btn{margin-left:auto;white-space:nowrap}.line-id{display:inline-grid;place-items:center;flex-shrink:0;background:var(--ink);color:white;width:27px;height:27px;border-radius:5px;font-size:13px;font-weight:800}.line-id.stem-id{background:#f0f0e7;color:var(--ink)}.line-label{font-size:11px;color:var(--muted)}.circled-line{font-size:14px;line-height:2;padding:8px 14px 16px;margin:0}.circled-line .token{padding:3px 1px}.guided-progress{display:flex;align-items:center;justify-content:space-between;font-size:12px;background:#e6eeea;padding:12px 14px;border-radius:5px;margin:12px 0 16px}.guided-progress strong{color:var(--blue)}.inline-compare{border-top:1px solid #dae3e2;background:#fafcf9}.pair-caption{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 14px;font-size:12px;font-weight:700}.pair-caption small{font-size:10px;font-weight:400;color:var(--muted)}.pair-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-top:1px solid #dae3e2;align-items:stretch}.pair-grid>div{padding:14px;min-width:0}.pair-grid>div>strong{display:block;font-size:11px;letter-spacing:1px;margin-bottom:10px}.pair-grid p{font-size:13px;line-height:1.95;margin:0;overflow-wrap:anywhere}.pair-grid p+p{margin-top:10px}.pair-grid p small{display:block;font-size:10px;font-weight:700;color:var(--blue)}.source-cell{background:#edf7f9;border-top:3px solid var(--blue)}.option-cell{background:#fff5e9;border-top:3px solid var(--orange);border-left:1px solid #d8e1dd}.source-key{background:#bce3ee;color:#064e63;font-weight:700;border-bottom:2px solid #14728b;padding:1px 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.option-key{background:#ffdcaf;color:#924817;font-weight:700;border-bottom:2px solid #ed8b39;padding:1px 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.wrong-key{background:#f9bfb5;color:#8b211d;font-weight:800;border-bottom:2px solid var(--red);padding:1px 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.pair-choice{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-top:1px solid #e1e7de;background:white}.pair-choice small{font-size:11px;color:var(--muted)}.stem-location-note{padding:14px;background:#eef4ee;font-size:12px;line-height:1.8}.stem-location-note p{margin:6px 0 0}.guided-section-title{font-size:15px;margin:22px 0 12px}.span.guided-focus{background:#d7eef3;box-shadow:inset 0 -2px #1b7990}.span.guided-focus .source-key{background:#a3d9e8}.trap-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:17px 0;margin:8px 0}.trap-toolbar small{color:var(--muted);font-size:11px}.trap-card{background:white;border:1px solid #e1c3b7;border-radius:6px;margin:15px 0;overflow:hidden;scroll-margin:12px}.trap-card.is-match{border-color:#bad0c3}.trap-card-head{display:flex;align-items:center;gap:10px;padding:14px}.trap-card-head>div{flex:1}.trap-card-head strong{display:block;font-size:14px;line-height:1.6}.trap-card-head small{display:block;font-size:10px;color:var(--muted);margin-top:3px}.trap-card-head>.btn{white-space:nowrap}.trap-explanation{background:#fff1e8;border-top:1px solid #edd4c4;padding:15px}.trap-explanation>span{display:inline-block;padding:4px 7px;background:var(--red);color:white;border-radius:3px;font-size:10px;font-weight:700;margin-right:8px}.trap-explanation>strong{font-size:13px;color:#9b3527}.trap-explanation>p{font-size:13px;margin:10px 0 0;line-height:1.9}.trap-explanation.match{background:#eef6ed;border-color:#d2e2cf}.trap-explanation.match>span{background:var(--green)}.trap-explanation.match>strong{color:var(--green)}.result-callout{display:flex;gap:13px;padding:18px;background:#fce7df;border-left:5px solid var(--red);margin:22px 0 12px}.result-callout.right{background:#e5f1e5;border-color:var(--green)}.result-icon{font:38px Georgia,serif;color:var(--red);line-height:1}.right .result-icon{color:var(--green)}.result-callout h3{font-size:17px;margin:0 0 10px;line-height:1.6}.result-callout p{font-size:13px;margin:6px 0;line-height:1.85}.result-callout strong{font-size:12px;line-height:1.9;color:var(--red);display:block;margin-top:10px}.answer-badge{font-size:10px;white-space:nowrap;color:var(--green);margin-left:auto}.data-compare{padding:17px;background:#f2f5ee;border-top:1px solid var(--line)}.data-compare>strong{font-size:12px}.data-bar{display:flex;gap:10px;align-items:center;margin:12px 0;font-size:12px}.data-bar>span{width:32px}.data-bar>i{display:block;background:var(--blue);height:15px;border-radius:2px;max-width:65%}.data-bar:nth-of-type(2)>i{background:var(--orange)}.data-bar>b{font:16px Georgia,serif}.data-compare p{font-size:13px;font-weight:700;margin:10px 0 0}.genre-definition{background:var(--ink);color:white;padding:18px 20px;border-radius:5px;margin:20px 0}.genre-definition strong{font-size:14px;color:var(--gold)}.genre-definition p{font-size:13px;line-height:1.9;margin:8px 0 0;color:#e3edeb}.guide-document-title>span{color:var(--blue);font-size:11px;font-weight:700}.guide-document-title h3{font-size:19px;margin:7px 0}.guide-document-title small{font-size:11px;color:var(--muted);line-height:1.8}.principle-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}.principle-list>div{display:flex;gap:12px;align-items:flex-start;padding:15px;background:white;border:1px solid var(--line)}.principle-list b{font:24px Georgia,serif;color:var(--orange);flex-shrink:0}.principle-list p{font-size:12px;margin:0;color:var(--muted);line-height:1.9}.principle-list strong{display:block;font-size:13px;color:var(--ink);margin-bottom:6px}.guide-traps{background:#fff0df;border:1px solid #edd6bd;border-radius:5px;padding:16px}.guide-traps>strong{font-size:13px}.guide-traps>div{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.guide-traps span{padding:5px 8px;border:1px solid #e8bfa0;color:#943c20;font-size:11px;background:white}.guide-traps p{font-size:12px;margin:10px 0 0;color:#79563c}.guide-flow{display:flex;gap:10px;align-items:center;justify-content:space-between;background:#e6ece5;padding:15px;margin:18px 0;font-size:12px;font-weight:700}.guide-flow b{color:var(--blue);font-size:16px}.guide-flow i{font-style:normal;color:var(--muted)}
+@media(max-width:680px){.guided-task-intro{gap:10px;margin:12px 0 16px}.guided-task-intro strong{font-size:14px}.guided-task-intro p{font-size:11px}.guided-task-intro .big-step{font-size:38px}.auto-circle-bar{padding:13px;gap:8px}.auto-circle-bar .btn{width:100%}.auto-circle-bar>span{font-size:10px}.guided-line-head{padding:11px 11px 5px;gap:6px}.guided-line-head .btn{font-size:10px;padding:6px 8px}.circled-line{font-size:13px;padding:8px 11px 13px}.guided-legend{gap:9px;font-size:10px}.pair-grid>div{padding:10px 9px}.pair-grid p{font-size:12px;line-height:1.95}.pair-grid>div>strong{font-size:10px;margin-bottom:8px}.pair-caption{padding:9px 10px;font-size:11px}.pair-caption small{font-size:9px}.pair-choice{padding:10px}.pair-choice small{font-size:10px}.trap-card-head{padding:11px;gap:7px}.trap-card-head strong{font-size:12px}.trap-card-head .btn{font-size:10px;padding:6px 8px}.trap-card-head .line-id{width:24px;height:24px}.trap-explanation{padding:12px}.trap-explanation>strong,.trap-explanation>p{font-size:12px}.result-callout{padding:14px 12px;gap:9px}.result-callout h3{font-size:15px}.result-callout p{font-size:12px}.option .answer-badge{font-size:9px}.principle-list{grid-template-columns:1fr}.practical-guide .modal-top h2{font-size:22px}.principle-list>div{padding:12px}.guide-flow{flex-wrap:wrap;gap:8px;justify-content:flex-start;font-size:11px}.guide-flow>span{flex-basis:100%}.guide-flow>i{display:none}.genre-definition{padding:15px}.genre-definition p{font-size:12px}.guided-progress{font-size:11px}.guided-line .line-label{font-size:10px}}
+
+/* One blank at a time: decode the table, select evidence, write, review. */
+.fill-stepnav{grid-template-columns:repeat(4,minmax(0,1fr))}.fill-stepnav button{min-width:0}.fill-stepnav .n{font-size:24px}.fill-stepnav b{font-size:13px}.fill-stepnav small{font-size:10px}.fill-work .task-number small{font:16px Georgia,serif;color:#9ba9a1}.fill-blank-tabs{display:flex;gap:8px;margin:0 0 13px}.fill-blank-tabs button{border:1px solid var(--line);padding:8px 12px;border-radius:4px;font-size:12px;background:white;flex:1}.fill-blank-tabs button.active{background:var(--ink);color:white;border-color:var(--ink)}.fill-blank-tabs button.done:not(.active){background:#e7f1e6;border-color:#88af97;color:var(--green)}.fill-stem{font-size:12px;color:var(--muted);margin:13px 0}.fill-stem summary{cursor:pointer}.fill-stem p{padding:10px;background:white;border-left:2px solid var(--ink)}.fill-mission{background:var(--ink);color:white;border-radius:5px;padding:17px 18px;margin:16px 0}.fill-mission span{font-size:10px;color:var(--gold);letter-spacing:1px}.fill-mission strong{display:block;font-size:17px;line-height:1.8;margin:6px 0}.fill-mission small{font-size:11px;color:#c8d9d8;line-height:1.8}.fill-table-wrap{overflow:auto;border-radius:5px;margin:16px 0;border:1px solid #ccd7cf}.fill-table{border-collapse:collapse;width:100%;background:white;table-layout:fixed;font-size:12px;line-height:1.8}.fill-table th,.fill-table td{border-right:1px solid #d4dcd2;border-bottom:1px solid #d4dcd2;vertical-align:top;overflow-wrap:anywhere}.fill-table tr:last-child>*{border-bottom:0}.fill-table tr>*:last-child{border-right:0}.fill-table th{padding:12px 8px;background:#edf0e8;text-align:left}.fill-table>tbody .example-row>td{padding:12px 10px;font-size:12px;color:var(--muted)}.fill-table .example-row th{font-size:11px}.fill-table .example-row small{font-size:10px;font-weight:400}.fill-cell-button{display:block;width:100%;height:100%;text-align:left;padding:12px 10px;min-height:74px}.fill-cell-button>span{font-size:11px;font-weight:700}.fill-cell p{font-size:12px;margin:6px 0 0;line-height:1.8}.fill-cell p:empty{display:none}.fill-cell:not(.current-cell){color:var(--muted)}.fill-table.schema-marked .active-header{background:#d9ecf0;color:#07566e;box-shadow:inset 0 -3px var(--blue)}.fill-table.schema-marked .active-range{background:#fff0cf;color:#86550b;box-shadow:inset 3px 0 #d9a130}.fill-table.schema-marked .example-row>td{background:#f2f3e7;box-shadow:inset 0 -2px #c9d3aa}.fill-table .current-cell{background:#fff0e5;box-shadow:inset 0 0 0 2px var(--orange);color:var(--ink)}.fill-table .completed-cell:not(.current-cell){background:#edf6eb;color:var(--green)}.fill-rule{padding:17px;background:#e9efe8;border-left:3px solid var(--green);font-size:12px;margin:17px 0;line-height:1.9}.fill-rule>b{font-size:13px}.fill-rule p{margin:8px 0}.fill-rule strong{color:var(--blue)}.fill-rule small{font-size:11px;color:var(--muted)}.fill-range{background:#f1f6ef;border-left:3px solid #93b69e;padding:10px 10px 10px 5px;margin-left:-8px;border-radius:3px}.fill-discard{background:#f8dcd5!important;box-shadow:inset 0 -2px var(--red)!important}.selected-fragment{background:white;border:1px solid var(--line);padding:13px;margin:9px 0;display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.9;flex-wrap:wrap}.selected-fragment>div{flex:1;min-width:0}.selected-fragment>div>small{display:block;font-size:10px;color:var(--blue);font-weight:700}.selected-fragment>.btn{flex-shrink:0}.selected-fragment.discarded{border-color:#d69887;background:#fff0e9}.selection-reason{flex-basis:100%;font-size:12px;color:var(--red);margin:0;border-top:1px dashed #d9aa9c;padding-top:8px}.fill-process{display:flex;align-items:center;gap:8px;font-size:11px;margin:18px 0}.fill-process span{background:#e7eee7;padding:8px 10px;border-radius:3px}.fill-process i{font-style:normal;color:var(--muted)}.fill-chunks{padding:16px;background:white;border:1px solid var(--line);margin:18px 0;font-size:12px}.fill-chunks strong{font-size:13px}.fill-chunks p{font-size:11px;color:var(--muted);margin:8px 0 14px}.fill-chunks>div{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.fill-chunks>div>button{border:1px solid var(--line);background:var(--paper);font-size:12px;padding:8px 10px;border-radius:4px;line-height:1.7}.fill-chunks>div>button.active{border-color:var(--blue);background:#d8edf2;color:#0a5d72}.fill-answer-compare{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:4px;overflow:hidden}.fill-answer-compare>section{padding:16px;background:#eaf4f6;min-width:0}.fill-answer-compare>section+section{background:white;border-left:1px solid var(--line)}.fill-answer-compare strong{display:block;font-size:12px;margin-bottom:10px}.fill-answer-compare p{font-size:13px;line-height:1.9;overflow-wrap:anywhere;white-space:pre-wrap;margin:10px 0}.fill-answer-compare p small{display:block;font-size:10px;color:var(--muted)}.student-answer{background:#fff0df;padding:10px;border-left:3px solid var(--orange)}.fill-checklist{background:white;border:1px solid var(--line);padding:18px;margin:18px 0}.fill-checklist h3{font-size:14px;margin:0 0 14px}.fill-checklist label{display:flex;align-items:flex-start;gap:8px;font-size:12px;line-height:1.9;margin:10px 0}.fill-checklist input{width:17px;height:17px;flex-shrink:0;accent-color:var(--green);margin-top:3px}.fill-checklist small{font-size:10px;color:var(--muted);line-height:1.9;display:block}.fill-self-score{border-top:1px solid var(--line);padding-top:13px;margin-top:15px!important;color:var(--green);font-weight:700}.fill-transfer{padding:18px;background:white;border:1px solid var(--line);margin:18px 0}.fill-transfer h3{font-size:14px}.fill-transfer p{font-size:12px;margin:8px 0 0;color:var(--muted)}
+@media(max-width:900px){.fill-stepnav button{padding:8px;gap:7px}.fill-stepnav b{font-size:12px}.fill-stepnav small{display:none}}
+@media(max-width:680px){.fill-stepnav{padding:7px 9px;gap:4px}.fill-stepnav button{display:block;text-align:center;padding:6px 3px}.fill-stepnav .n{font-size:17px;display:inline-block;margin-right:4px}.fill-stepnav button>span:last-child{display:inline-block}.fill-stepnav b{font-size:10px}.fill-blank-tabs{gap:5px}.fill-blank-tabs button{font-size:10px;padding:7px 4px}.fill-mission{padding:13px 14px}.fill-mission strong{font-size:14px}.fill-mission small{font-size:10px}.fill-table{font-size:11px}.fill-table th{padding:8px 6px;font-size:10px}.fill-table>tbody .example-row>td{padding:8px 6px;font-size:10px}.fill-cell-button{padding:8px 6px;min-height:67px}.fill-cell p{font-size:11px}.fill-table-wrap{margin:13px 0}.fill-rule{padding:13px;font-size:11px}.fill-answer-compare>section{padding:10px}.fill-answer-compare p{font-size:12px}.fill-checklist{padding:14px}.fill-checklist label{font-size:11px}.fill-process{gap:4px;font-size:9px}.fill-process span{padding:7px 6px}.selected-fragment{padding:10px;font-size:12px}.fill-range{margin-left:-3px;padding:8px 7px 8px 3px}.fill-work .task-footer .btn{font-size:11px;padding:9px 8px}.fill-work .task-footer small{font-size:9px;max-width:33%}}
+
+/* Whole-material annotation is independent of answer evidence. */
+.material-toolbar{flex-shrink:0;padding:8px 18px;background:#f7f9f3;border-bottom:1px solid var(--line)}.material-toolbar>div:first-child{display:flex;align-items:center;gap:9px}.material-toolbar small{font-size:10px;color:var(--muted)}.material-categories{display:flex;gap:6px;overflow-x:auto;margin-top:7px;scrollbar-width:thin;padding-bottom:2px}.material-categories>button{white-space:nowrap;font-size:10px;padding:4px 7px;border:1px solid #d3d9ce;border-radius:3px;background:white;flex-shrink:0}.material-categories>button.active{outline:1px solid var(--ink);outline-offset:-1px;font-weight:700}.material-mark{padding:1px 0;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:inherit;font-weight:500}.material-object,.material-person,.material-chip-object,.material-chip-person{background:#d6eaf7!important;color:#144d70!important}.material-effect,.material-action,.material-chip-effect,.material-chip-action{background:#dceede!important;color:#245a36!important}.material-data,.material-feeling,.material-chip-data,.material-chip-feeling{background:#fff0bd!important;color:#795516!important}.material-limit,.material-unusual,.material-chip-limit,.material-chip-unusual{background:#f8d9d3!important;color:#932f2a!important}.span.guided-focus:has(.material-mark),.span.selected:has(.material-mark){outline:2px solid #2b6c7e;outline-offset:1px;background:transparent}.span.fill-discard:has(.material-mark){outline-color:var(--red)}.response-task-parts{display:grid;gap:10px;margin:17px 0}.response-task-parts>section{display:flex;align-items:flex-start;gap:13px;padding:16px;background:white;border:1px solid var(--line)}.response-task-parts b{font:28px Georgia,serif;color:var(--orange)}.response-task-parts strong{font-size:13px}.response-task-parts p{font-size:12px;color:var(--muted);margin:7px 0 0}.response-excerpt{background:white;border:1px solid var(--line);padding:15px;margin:13px 0}.response-excerpt.saved{border-color:#9ab8a6}.response-excerpt>div{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.response-excerpt>div>span{font-size:11px;color:var(--blue);font-weight:700}.response-excerpt>p{font-size:13px;line-height:1.9;margin:8px 0}.response-excerpt>p>small{font-size:10px;display:block;color:var(--muted)}.response-note{background:#e9efe6;padding:13px 15px;margin-bottom:13px;font-size:12px}.response-note p{margin:8px 0 0;white-space:pre-wrap;color:var(--muted)}.response-writing{padding:16px;background:white;border:1px solid var(--line);margin:16px 0}.response-writing .answer-field{margin:0}.response-review-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:13px 0}.response-review-grid>div{background:#f3f4ed;padding:12px}.response-review-grid>div+div{background:#eaf3f4}.response-review-grid small{font-size:10px;color:var(--muted)}.response-review-grid p{font-size:13px;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere}.response-work .fill-stepnav b{display:inline-block}.response-work .fill-stepnav .n{margin-right:5px}
+@media(max-width:680px){.material-toolbar{padding:6px 12px}.material-toolbar>div:first-child{gap:6px}.material-toolbar .btn{padding:6px 8px;font-size:10px}.material-toolbar small{font-size:9px}.material-categories{gap:4px;margin-top:5px}.material-categories>button{font-size:9px;padding:4px 5px}.response-task-parts>section,.response-writing,.response-excerpt{padding:12px}.response-excerpt>div .btn{font-size:10px;padding:6px 8px}.response-excerpt>p{font-size:12px}.response-review-grid{gap:7px}.response-review-grid>div{padding:9px}.response-review-grid p{font-size:12px}.response-work .fill-stepnav b{font-size:10px}.response-work .task-footer .btn{font-size:11px;padding:9px 8px}}
+
+/* Questions 17-19: two visible stages, inline checking. */
+.compact-stepnav{grid-template-columns:repeat(2,minmax(0,1fr))}.compact-mission{padding:14px 16px;background:var(--ink);color:white;border-radius:5px;margin:15px 0}.compact-mission strong{font-size:15px;display:block;line-height:1.8}.compact-mission span{font-size:11px;display:block;color:#d7e3df;margin-top:6px;line-height:1.8}.compact-details{font-size:12px;margin:14px 0;color:var(--muted)}.compact-details summary{cursor:pointer;padding:8px 0;font-weight:700}.compact-self-score{display:flex;gap:8px;align-items:flex-start;margin:16px 0 10px;font-size:12px;color:var(--green);font-weight:700;line-height:1.8}.compact-self-score input{width:17px;height:17px;accent-color:var(--green);flex-shrink:0}.compact-feedback{margin:18px 0;scroll-margin:15px}.compact-evidence{border:1px solid var(--line);background:white;padding:15px;margin:13px 0}.compact-evidence>div{display:flex;align-items:center;justify-content:space-between;gap:12px}.compact-evidence strong{font-size:13px;line-height:1.8}.compact-evidence>.task-help{margin:8px 0 0}.compact-source{background:#eef5f2;padding:11px;font-size:13px;line-height:1.9;margin:10px 0 0}.compact-source small{display:block;font-size:10px;color:var(--muted)}.compact-work .task-number small{font:16px Georgia,serif;color:#9ba9a1}
+@media(max-width:680px){.compact-stepnav{grid-template-columns:repeat(2,minmax(0,1fr))}.compact-stepnav button{padding:8px 11px;gap:10px}.compact-stepnav b{font-size:12px}.compact-stepnav .n{font-size:24px}.compact-mission{padding:12px 14px}.compact-mission strong{font-size:13px}.compact-mission span{font-size:10px}.compact-evidence{padding:12px}.compact-evidence>div{gap:8px}.compact-evidence strong{font-size:12px}.compact-evidence .btn{font-size:10px;padding:7px;flex-shrink:0}.compact-source{font-size:12px;padding:9px}.compact-work .task-footer>.btn{font-size:11px;padding:10px;max-width:72%}.compact-work .task-footer>small{font-size:9px;max-width:28%}.compact-self-score{font-size:11px}}
+</style>
+  <style>/* Narrow screens share the same questions and browser progress as desktop. */
+.mobile-only{display:none}
+@media(max-width:680px){
+html,body{width:100%;overflow-x:hidden}body:has(.work){overflow:hidden}.work{height:100dvh;height:var(--mobile-height,100dvh);max-height:100dvh}.mobile-only{display:inline-flex}.work-head{height:48px;padding:0 10px}.work-head .head-title{max-width:51%;min-width:0}.work-head .head-title>span:not(.version){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.work-head .version{display:none}.head-actions .btn{min-height:38px;font-size:11px}.stepnav{padding:6px 8px;gap:5px}.stepnav button{min-height:44px}.stepnav .n{font-size:19px}.stepnav b{font-size:11px}.compact-stepnav .n{font-size:21px}.work-grid{min-height:0;overflow:hidden}.reading{height:var(--read-height,32vh);max-height:52%;min-height:155px;transition:none}.reading .pane-head{min-height:42px;padding:3px 10px;gap:5px}.reading .pane-head>div{flex:1;min-width:0}.reading .pane-head h2{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.reading .pane-head small{display:none}.reading .pane-head>.btn{padding:5px 7px;min-height:36px;font-size:10px;white-space:nowrap;flex-shrink:0}.material-toolbar{padding:5px 10px}.material-toolbar>div:first-child{gap:6px}.material-toolbar .btn{min-height:36px;font-size:11px;padding:6px 8px}.material-toolbar small{font-size:10px}.material-categories{gap:6px;scrollbar-width:none;margin-top:4px;padding:0}.material-categories::-webkit-scrollbar{display:none}.material-categories>button{min-height:34px;font-size:11px;padding:5px 8px}.passage{padding:10px 12px 24px;font-size:15px;touch-action:pan-y}.para p{line-height:1.9}.resize-bar{display:flex;align-items:center;justify-content:center;position:relative;min-height:30px;height:30px;font-size:10px;background:#e9eee7;border-top:1px solid #d0d7cd;border-bottom:1px solid #d0d7cd;touch-action:none;cursor:ns-resize;padding-right:78px;padding-left:20px;flex-shrink:0}.resize-bar:before{content:'';width:22px;height:3px;border-radius:3px;background:#9bab9e;margin-right:7px}.mobile-size-button{position:absolute;right:7px;top:0;height:29px;padding:0 8px;color:var(--blue);font-size:11px;font-weight:700;touch-action:manipulation}.mobile-read-collapsed .reading{height:42px!important;min-height:42px;max-height:42px}.mobile-read-collapsed .reading .material-toolbar,.mobile-read-collapsed .reading .passage{display:none}.mobile-read-expanded .reading{height:52%!important}.task>.pane-head{padding:5px 10px;min-height:42px}.qtab{width:34px;height:34px;font-size:12px}.question-tabs{gap:5px}.task-scroll{padding:12px 12px 28px;scroll-padding:12px;touch-action:pan-y}.task-title h2{font-size:20px}.task-title .task-number{font-size:34px}.task-footer{min-height:62px;padding:8px 12px max(8px,env(safe-area-inset-bottom));gap:8px}.task-footer>.btn,.compact-work .task-footer>.btn{min-height:44px;flex:1;max-width:none;font-size:12px;padding:9px 10px}.task-footer>small,.compact-work .task-footer>small{max-width:27%;font-size:10px;line-height:1.5}.guided-task-intro{margin:8px 0 14px}.guided-task-intro .big-step{font-size:32px}.guided-task-intro p{font-size:12px;line-height:1.7}.circled-line{font-size:14px;line-height:1.95}.guided-line-head .btn,.trap-card-head .btn{min-height:40px;font-size:11px}.pair-grid,.fill-answer-compare,.response-review-grid,.compare-grid{grid-template-columns:minmax(0,1fr)}.pair-grid>div{padding:12px 13px;min-width:0}.pair-grid p{font-size:14px;line-height:1.85}.pair-grid>div>strong{font-size:12px}.pair-grid .option-cell{border-top:1px dashed #d6bbaa}.pair-choice{padding:12px;gap:10px;flex-wrap:wrap}.pair-choice .btn{min-height:44px;min-width:120px}.pair-caption small{font-size:10px}.fill-answer-compare>section+section{border-left:0;border-top:1px solid var(--line)}.fill-answer-compare p,.response-review-grid p{font-size:14px}.answer-field textarea,.q17 textarea,.overview-input{font-size:16px!important;min-height:116px;line-height:1.8;resize:vertical;scroll-margin:10px}.answer-field label{font-size:13px;line-height:1.7}.fill-blank-tabs button{min-height:40px;font-size:12px}.compact-details summary{min-height:40px}.compact-evidence>div{flex-wrap:wrap}.compact-evidence .btn{min-height:40px;font-size:11px}.compact-source,.selected-fragment{font-size:14px;line-height:1.85}.compact-mission strong{font-size:14px}.compact-mission span{font-size:12px}.compact-self-score,.rubric .check{font-size:13px;min-height:44px;align-items:center}.compact-self-score input,.rubric input{width:21px;height:21px}.modal{padding:12px}.modal-card{max-height:calc(100dvh - 24px);padding:20px 17px}.modal-card .btn{min-height:40px}.modal-card p{line-height:1.85}.module-card{padding:20px}.module-card .btn{min-height:44px}.hero{padding:27px 0 22px}.hero h1{font-size:39px}.hero p{font-size:14px}.home-note{line-height:1.8}.mobile-keyboard .reading{height:42px!important;min-height:42px;max-height:42px}.mobile-keyboard .reading .material-toolbar,.mobile-keyboard .reading .passage,.mobile-keyboard .resize-bar{display:none}.mobile-keyboard .task>.pane-head{display:none}.mobile-keyboard .task-footer{min-height:52px}.mobile-keyboard .task-footer>small{display:none}.mobile-keyboard .task-scroll{padding-bottom:18px}#toast{bottom:calc(78px + env(safe-area-inset-bottom));font-size:12px}
+}
+@media(max-width:360px){.head-actions .btn{font-size:10px;padding:5px}.stepnav button{gap:4px;padding:5px}.stepnav b{font-size:10px}.material-toolbar small{display:none}.task-footer>small{font-size:9px}.hero h1{font-size:35px}.guided-line-head{flex-wrap:wrap}.guided-line-head .btn{margin-left:auto}}
+@media(max-width:680px){.resize-bar>span{pointer-events:none}}
+</style>
+  
+  
+</head>
+<body><div id="app"></div><div id="toast" role="status" aria-live="polite"></div><script>// V5 uses the original V4 passages and question data.
+    const GUIDE_CONTENT = {
+      practical: {
+        pill: `模块一 · 实用类非连续性文本`,
+        title: `《版本馆材料》训练导引（共13分 · 第12–15题）`,
+        overview: `由四则围绕“中国国家版本馆”的材料组成，包含<strong>文字材料</strong>与<strong>四馆统计表</strong>。考查 3 道信息筛选/推断选择题（第12–14题，各3分）和 1 道观点提炼简答题（第15题，4分）。`,
+        steps: [
+          `<strong>第一步（一审）</strong>：右侧题干与选项中，点<strong>【一键圈画】</strong>即可自动标出“指令词（相符/不相符/不合理）”“定位名词”与“易设坑限定词”；也可自选画笔手动补圈。`,
+          `<strong>第二步（二找）</strong>：第一步圈好的词句原样带入本步，每行右侧点<strong>【定位原文】</strong>，左侧原文对应证据句立即高亮并滚动到视野中央。`,
+          `<strong>第三步（三比与作答）</strong>：提交选择后，逐项展开“原文原词 ↔ 选项表述”对照，一眼看出篡改点；第15题按两维度框架作答并核对踩分点。`
+        ],
+        controls: [
+          `顶部<strong>【技巧锦囊】</strong>随时折叠/展开完整答题方法；`,
+          `右侧<strong>【第1步 → 第2步 → 第3步】</strong>按钮按顺序推进；第一步可先自圈，再点<strong>【一键圈画】</strong>或<strong>【核对圈画】</strong>对照名师答案；`,
+          `第二步每行都有<strong>【定位原文】</strong>，第三步每个选项卡片都可点击，左侧原文会自动滚动并高亮对应证据句。`
+        ]
+      },
+      literary: {
+        pill: `模块二 · 文学类散文/小说阅读`,
+        title: `《孵光的多吉（节选）》训练导引（共17分 · 第16–19题）`,
+        overview: `选自舒辉波《孵光的多吉（节选）》（共31段），讲述藏族少年多吉从照顾一颗黑颈鹤蛋中收获成长与希望的动人故事。考查 1 道综合赏析选择题（第16题，3分）和 3 道主观简答题（第17–19题，共14分）。`,
+        steps: [
+          `<strong>第一步（一审·三色圈画）</strong>：右侧点<strong>【一键圈画】</strong>，自动标出人物词组（蓝）、事件/状态（绿）、情感高频词（琥珀）与反常文本（红），再按需手动补圈。`,
+          `<strong>第二步（二找·定位原文）</strong>：圈好的词组原样带入，每行点<strong>【定位原文】</strong>即可在左侧原文中直接高亮对应句段。`,
+          `<strong>第三步（三比·逐项对照）</strong>：选择题按“原文原词 ↔ 选项表述”逐项对照排坑；简答题按分层框架作答并核对踩分点。`
+        ],
+        controls: [
+          `右侧第16题支持坑点透视与原文联动；第17题提供<strong>原卷表格四空直填</strong>；第18、19题提供<strong>分层踩分框架</strong>；`,
+          `第一步可先自行圈画，再点<strong>【一键圈画】</strong>或<strong>【核对圈画】</strong>对照名师标记，漏圈处会以描边提示；`,
+          `提交简答题后可通过关键词匹配与自评勾选，点击<strong>【定位原文支撑】</strong>直达依据句段。`
+        ]
+      }
+    };
+
+    const PRACTICAL_MATERIALS = [
+      {
+        id: `mat1`,
+        label: `材料一`,
+        credit: `（整理自《人民政协报》等）`,
+        paragraphs: [
+          {
+            num: `①`,
+            parts: [
+              { id: `p1_1_a`, text: `版本是记录历史、见证文明的“金种子”，如中华古籍、甲骨简牍、` },
+              { id: `p1_1_b`, text: `革命文献、碑帖拓片、方志家谱、雕版印章、档案文书、影音影像、现代出版物等。` },
+              { id: `p1_1_c`, text: `版本馆则是存放和保管“金种子”的“文化种子基因库”，如中国国家版本馆。` }
+            ]
+          },
+          {
+            num: `②`,
+            parts: [
+              { id: `p1_2_a`, text: `中国国家版本馆是集图书馆、博物馆、档案馆、文化馆等各项功能为一体的大型收藏机构，由中央总馆文瀚阁和西安分馆文济阁、杭州分馆文润阁、广州分馆文沁阁组成，于2022年7月开馆。` },
+              { id: `p1_2_b`, text: `中国国家版本馆聚焦收藏主业，将古今中外载有中华文明印记、文化符号、文脉信息的版本资源都纳入收藏范围，` },
+              { id: `p1_2_c`, text: `把能收集到的典籍资料收集全、保护好、展示好，把世界上唯一没有中断的文明继续传承下去。` }
+            ]
+          }
+        ]
+      },
+      {
+        id: `mat2`,
+        label: `材料二`,
+        credit: `（整理自《人民日报》等）`,
+        paragraphs: [
+          {
+            num: `①`,
+            parts: [
+              { id: `p2_1_a`, text: `中国国家版本馆“一总三分”四馆（以下简称“四馆”）共同构建了中华版本保藏传承体系，各馆均依山而建，既各有侧重、各具特色，又遥相呼应、浑然一体。` },
+              { id: `p2_1_b`, text: `中央总馆是国家版本资源总库，牵头承担国家版本资源规划协调职能，三个分馆是中央总馆的异地灾备中心和区域性版本资源聚集中心。` }
+            ]
+          },
+          {
+            num: `②`,
+            parts: [
+              { id: `p2_2_a`, text: `中央总馆文瀚阁坐落于北京燕山脚下，呈现出“山水交融、馆园结合”的文化意境，其主题展“真理之光”展示了多语种多卷本《习近平谈治国理政》、三百余个版本《共产党宣言》等珍贵文献，全面展示马克思主义中国化时代化的光辉历程。` }
+            ]
+          },
+          {
+            num: `③`,
+            parts: [
+              { id: `p2_3_a`, text: `西安分馆文济阁建在秦岭北侧的圭峰山，呈现磅礴的汉唐风格，` },
+              { id: `p2_3_b`, text: `开馆初期征集数字资源160TB，` },
+              { id: `p2_3_c`, text: `常设展之一“楮墨遗珍，万里同风”以陆上丝绸之路文化为主题，通过讲好版本里的丝路故事，展现丝路文明。` }
+            ]
+          },
+          {
+            num: `④`,
+            parts: [
+              { id: `p2_4_a`, text: `杭州分馆文润阁位于良渚，随山就势而建，凸显江南宋韵，藏有千余个版本《共产党宣言》，常设展之一“千古风流”艺术化呈现浙江历史文化名人的生平事迹与思想内涵，带领人们寻迹江南文脉。` }
+            ]
+          },
+          {
+            num: `⑤`,
+            parts: [
+              { id: `p2_5_a`, text: `广州分馆文沁阁坐落于凤凰山麓，展现出“岭南山水、时代新韵”风貌，收藏有侨批侨刊等岭南特色文化版本，常设展之一“互鉴千年，融通未来”是海上丝绸之路专题版本展，呈现出波澜壮阔的文明交流互鉴史，彰显“一带一路”倡议的历史底蕴和宏伟前景。` }
+            ]
+          }
+        ],
+        tableAfterPara: {
+          caption: `以下是四馆相关信息统计：`,
+          headers: [`统计项目（单位）`, `中央总馆`, `西安分馆`, `杭州分馆`, `广州分馆`],
+          rows: [
+            { id: `tbl_area`, cells: [`建筑面积（万平方米）`, `9.95`, `8.25`, `10.31`, `9.43`] },
+            { id: `tbl_phys`, cells: [`开馆时馆藏实物版本（万册/件）`, `1600余`, `209`, `100`, `256`] }
+          ]
+        },
+        afterParagraphs: [
+          {
+            num: `⑥`,
+            parts: [
+              { id: `p2_6_a`, text: `截至2026年2月，四馆共收藏实物版本3400多万册/件，其中2025年收藏约400万册/件。` },
+              { id: `p2_6_b`, text: `四馆开馆以来，接待了全国乃至世界各地的参观者，面向国内、国际社会讲好中国故事、展示中国形象。` }
+            ]
+          }
+        ]
+      },
+      {
+        id: `mat3`,
+        label: `材料三`,
+        credit: `（整理自《南方日报》《羊城晚报》等）`,
+        paragraphs: [
+          {
+            num: `①`,
+            parts: [
+              { id: `p3_1_a`, text: `中国国家版本馆还重点推进中华典籍数字化加工平台、中华典籍线上展示平台研发建设，逐步打造“数字版本馆”，` },
+              { id: `p3_1_b`, text: `2025年全年征集入藏数字版本资源约100TB。` }
+            ]
+          },
+          {
+            num: `②`,
+            parts: [
+              { id: `p3_2_a`, text: `据记者介绍，在广州分馆“千秋写印，华夏有章”展区，数字技术让馆藏版本“活”了：大型LED屏上动态演绎古人风采，裸眼3D技术呈现数字多宝阁……` },
+              { id: `p3_2_b`, text: `广州分馆以科技为纽带，全链条加持版本收藏、保护、利用与展示，稳步推进“数字版本馆”建设，开馆近四年来，已累计收藏数字版本120TB。` },
+              { id: `p3_2_c`, text: `实物版本数字化、经典古籍活化和科技展陈，让文明成果走近大众。` }
+            ]
+          }
+        ]
+      },
+      {
+        id: `mat4`,
+        label: `材料四`,
+        credit: `（整理自《人民日报》《环球时报》等）`,
+        paragraphs: [
+          {
+            num: `①`,
+            parts: [
+              { id: `p4_1_a`, text: `我国历朝历代都把版本保藏传承放在重要位置，从周朝的守藏室、秦朝的石室，到汉代的天禄阁、唐代的弘文馆，再到宋代的崇文院、明代的文渊阁，至清代分藏七部《四库全书》的“七阁”（紫禁城文渊阁、圆明园文源阁、避暑山庄文津阁、沈阳文溯阁、杭州文澜阁、扬州文汇阁、镇江文宗阁，“七阁”多以带“水”旁汉字为名，暗含“以水克火”寓意），专藏机构绵亘千年。` },
+              { id: `p4_1_b`, text: `这种浓厚的版本保藏意识，对中华文明传播和民族文脉绵延发挥了重要作用。` }
+            ]
+          },
+          {
+            num: `②`,
+            parts: [
+              { id: `p4_2_a`, text: `中国国家版本馆的建成，开辟了一条以版本为视角解读和展示博大精深的中华文明以及促进文明交流互鉴的发展之路。` },
+              { id: `p4_2_b`, text: `国家版本馆将牢牢把握“版本”这一特色视角与优势资源，聚焦赓续中华文脉、坚定文化自信、展示大国形象、推动文明对话的功能定位，搭建中外交流互鉴桥梁，为世界读懂中国、中国了解世界贡献力量。` }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const LITERARY_PARAGRAPHS = [
+      {
+        num: `①`,
+        parts: [
+          { id: `l1_a`, text: `“阿嬷啦，你快看，这是什么？”前一天，` },
+          { id: `l1_b`, text: `多吉` },
+          { id: `l1_c`, text: `从桑葚树上摔了下来，` },
+          { id: `l1_d`, text: `脚受伤了` },
+          { id: `l1_e`, text: `。在脚旁的草窠里，他` },
+          { id: `l1_f`, text: `捡到了一颗那么大那么大的鸟蛋` },
+          { id: `l1_g`, text: `。` }
+        ]
+      },
+      {
+        num: `②`,
+        parts: [
+          { id: `l2_a`, text: `奶奶` },
+          { id: `l2_b`, text: `接过鸟蛋，对着窗口的晨光，不禁赞叹：“美得跟绿宝石一样。”` }
+        ]
+      },
+      {
+        num: `③`,
+        parts: [
+          { id: `l3_a`, text: `“阿嬷啦，你的` },
+          { id: `l3_b`, text: `黑麻鸡` },
+          { id: `l3_c`, text: `不是正在孵蛋吗？可不可以请它帮帮忙？”` }
+        ]
+      },
+      {
+        num: `④`,
+        parts: [
+          { id: `l4_a`, text: `奶奶捧着蛋出去了，进来的时候空着手，笑眯眯地说：“黑麻鸡把那颗鸟蛋揽在自己怀里，我` },
+          { id: `l4_b`, text: `伸手摸过去` },
+          { id: `l4_c`, text: `，暖烘烘的呢……”多吉` },
+          { id: `l4_d`, text: `悬着的心放下了` },
+          { id: `l4_e`, text: `。` }
+        ]
+      },
+      {
+        num: `⑤`,
+        parts: [
+          { id: `l5_a`, text: `第二十一天，黑麻鸡的孩子们像约好了一样破壳而出，可鸟蛋还不见动静。多吉从鸡窝里捧出那颗温暖的鸟蛋，心里` },
+          { id: `l5_b`, text: `又是欢喜，又是担忧` },
+          { id: `l5_c`, text: `。他` },
+          { id: `l5_d`, text: `把鸟蛋放在自己胸前，时刻贴身温暖着它` },
+          { id: `l5_e`, text: `。` }
+        ]
+      },
+      {
+        num: `⑥`,
+        parts: [
+          { id: `l6_a`, text: `这是一颗黑颈鹤的蛋，是研究野生动物的` },
+          { id: `l6_b`, text: `表姐` },
+          { id: `l6_c`, text: `告诉他的。` }
+        ]
+      },
+      {
+        num: `⑦`,
+        parts: [
+          { id: `l7_a`, text: `多吉躺在梨树下，歪过头看阳光下滚动的绒绒小鸡，他觉得自己的眼睛里肯定也有了奶奶那样` },
+          { id: `l7_b`, text: `慈祥的光` },
+          { id: `l7_c`, text: `。“就像一个老母亲。”多吉自嘲地嘀咕了一声，又望向了自己的右脚，唉，` },
+          { id: `l7_d`, text: `多吉多么希望脚伤慢一点好呀` },
+          { id: `l7_e`, text: `，他摸了摸胸前的那颗鸟蛋，咕哝着：“小鸡出壳三天了，我的黑颈鹤还没有出生呢……可是，明天就要上学了。”` }
+        ]
+      },
+      {
+        num: `⑧`,
+        parts: [
+          { id: `l8_a`, text: `多吉不知道该拿鸟蛋怎么办。带到学校里吧，就算同学们不笑话他“孵蛋”，单是这个要看那个要看，你说能不给他们看吗？多吉一向心软。可是，这样不仅影响到黑颈鹤的正常孵化，万一一个闪失，把鸟蛋摔坏了可怎么办啊？留在家里吧，多吉是既舍不得，也不放心，` },
+          { id: `l8_b`, text: `尽管他明知道照顾一颗鸟蛋奶奶比他更有经验、更细心，可是很奇怪，多吉却下不了决心，在孵化鸟蛋这方面，他对奶奶也起了疑心……`, underlined: true }
+        ]
+      },
+      {
+        num: `⑨`,
+        parts: [
+          { id: `l9_a`, text: `多吉` },
+          { id: `l9_b`, text: `愁坏了` },
+          { id: `l9_c`, text: `。从前简单快乐的多吉，从来没有料到有一天，他会这样` },
+          { id: `l9_d`, text: `多愁善感，心绪复杂` },
+          { id: `l9_e`, text: `。多吉在孵化这颗鸟蛋的日日夜夜里，个子长高了，` },
+          { id: `l9_f`, text: `心却变得纤细而敏感` },
+          { id: `l9_g`, text: `。那些交织的担心与期待，竟让他尝到了生命里从未有过的` },
+          { id: `l9_h`, text: `丰饶与美好` },
+          { id: `l9_i`, text: `。` },
+          { id: `l9_j`, text: `多吉觉得自己这不是在孵蛋，而是在孵光——在孵化一种闪烁明亮却又不可把握、无法言说的希望与未来。这闪动跳跃的光就在他柔软的心尖上，在他生命最最柔软的那个部位。` }
+        ]
+      },
+      {
+        num: `⑩`,
+        parts: [
+          { id: `l10_a`, text: `他忽然觉得胸前有一些轻微的响动，多吉的心一下子揪了起来，怦怦怦跳得慌。他把那颗硕大的鸟蛋捧在手心里，举在阳光下，蛋壳上的浅褐斑纹在光里浮动着，那椭圆的弧度仿佛正在微微起伏——它真的在动！` }
+        ]
+      },
+      {
+        num: `⑪`,
+        parts: [
+          { id: `l11_a`, text: `一下，又一下。更确切地说，是蛋壳里的` },
+          { id: `l11_b`, text: `小生命在动` },
+          { id: `l11_c`, text: `。` },
+          { id: `l11_d`, text: `它在叩击，在冲撞` },
+          { id: `l11_e`, text: `，在向着这光亮的世界发出属于自己的信号——这方寸之地已盛不下蓬勃的生命，它正用稚嫩却执着的力道，叩击着那扇通往人间的生命之门。` }
+        ]
+      },
+      {
+        num: `⑫`,
+        parts: [
+          { id: `l12_a`, text: `“阿嬷啦，阿嬷啦！”` }
+        ]
+      },
+      {
+        num: `⑬`,
+        parts: [
+          { id: `l13_a`, text: `奶奶吓了一跳，她从来没有听见过多吉发出这样的声音，那声音像一道突然劈开乌云罅隙的光，又亮又烫，听得奶奶从矮凳上弹了起来。` }
+        ]
+      },
+      {
+        num: `⑭`,
+        parts: [
+          { id: `l14_a`, text: `“怎么了，怎么了？”奔到多吉身边的时候，` },
+          { id: `l14_b`, text: `奶奶手上还沾着细碎的菜叶` },
+          { id: `l14_c`, text: `。她那着急的样子真像一只张翼护雏的老母鸡。` }
+        ]
+      },
+      {
+        num: `⑮`,
+        parts: [
+          { id: `l15_a`, text: `“看、看、看！听、听、听……”` },
+          { id: `l15_b`, text: `多吉激动得无法讲出一句完整的话来，只好捧起鸟蛋，举在奶奶的面前，手还不由自主地抖个不停。` }
+        ]
+      },
+      {
+        num: `⑯`,
+        parts: [
+          { id: `l16_a`, text: `“是不是小黑颈鹤要破壳了？”` }
+        ]
+      },
+      {
+        num: `⑰`,
+        parts: [
+          { id: `l17_a`, text: `“嗯！嗯！嗯！”多吉直点头。` }
+        ]
+      },
+      {
+        num: `⑱`,
+        parts: [
+          { id: `l18_a`, text: `可是，祖孙俩一起屏息凝视的时候，那颗橄榄色的鸟蛋复归于平静，仿佛任何事情都未曾发生过一般。奶奶望了望多吉，那眼神仿佛在问，你是不是听错了？多吉也有些怀疑，刚才是不是还没有完全从梦中清醒过来。` }
+        ]
+      },
+      {
+        num: `⑲`,
+        parts: [
+          { id: `l19_a`, text: `“那你盯着点，我去洗个手……”` }
+        ]
+      },
+      {
+        num: `⑳`,
+        parts: [
+          { id: `l20_a`, text: `“阿嬷啦！”奶奶刚转身，多吉又叫了起来。` }
+        ]
+      },
+      {
+        num: `㉑`,
+        parts: [
+          { id: `l21_a`, text: `一下，两下，三下……奶奶和多吉都听见了自蛋壳内发出的` },
+          { id: `l21_b`, text: `轻微撞击声` },
+          { id: `l21_c`, text: `。他们相互望着对方，笑了，一起又将视线集中在那颗硕大的鸟蛋上。` },
+          { id: `l21_d`, text: `奶奶搓了搓手，蹲了下来，轻轻地接过那颗鸟蛋。` }
+        ]
+      },
+      {
+        num: `㉒`,
+        parts: [
+          { id: `l22_a`, text: `“阿嬷啦，你看，它又不动了，它在蛋壳里，会不会闷得慌呀？”` }
+        ]
+      },
+      {
+        num: `㉓`,
+        parts: [
+          { id: `l23_a`, text: `奶奶笑了，说：“不会，它在积蓄力量呢！”` }
+        ]
+      },
+      {
+        num: `㉔`,
+        parts: [
+          { id: `l24_a`, text: `“阿嬷啦，` },
+          { id: `l24_b`, text: `你盯着点` },
+          { id: `l24_c`, text: `，”多吉说，“` },
+          { id: `l24_d`, text: `我去为小黑颈鹤准备一个家……` },
+          { id: `l24_e`, text: `”` }
+        ]
+      },
+      {
+        num: `㉕`,
+        parts: [
+          { id: `l25_a`, text: `等多吉从屋子里抱着一个白色的泡沫箱跑过来的时候，奶奶仍旧保持着原来的姿势，一动不动地盯着那颗鸟蛋。` }
+        ]
+      },
+      {
+        num: `㉖`,
+        parts: [
+          { id: `l26_a`, text: `一下，两下，三下……黑颈鹤又有了新的勇气和力量，再次` },
+          { id: `l26_b`, text: `用卵齿来顶破卵壳` },
+          { id: `l26_c`, text: `。` }
+        ]
+      },
+      {
+        num: `㉗`,
+        parts: [
+          { id: `l27_a`, text: `咔！` },
+          { id: `l27_b`, text: `蛋壳裂了` },
+          { id: `l27_c`, text: `，隐约传来几声细微的叽叽声，` },
+          { id: `l27_d`, text: `小黑颈鹤又顶了两下已经开裂的蛋壳，可是，力量已经没有先前那样大了，裂纹未能继续扩大，蛋壳依旧闭合。` }
+        ]
+      },
+      {
+        num: `㉘`,
+        parts: [
+          { id: `l28_a`, text: `多吉很着急，伸手就要去帮小黑颈鹤的忙。他想顺着裂纹来为小黑颈鹤打开一扇小小的窗，让它能够喘一口气。` }
+        ]
+      },
+      {
+        num: `㉙`,
+        parts: [
+          { id: `l29_a`, text: `“别！”` },
+          { id: `l29_b`, text: `奶奶制止了他` },
+          { id: `l29_c`, text: `，说：“多吉啊，咱院子里的梨花，年年都在寒风里等春信，从不用人催，自己就能开得粉霞一片。这小黑颈鹤也一样，老话说‘梨花开时种青稞，花落时节收吉祥’，它得靠自己破壳，往后的日子才满是吉祥呢……”` }
+        ]
+      },
+      {
+        num: `㉚`,
+        parts: [
+          { id: `l30_a`, text: `奶奶的话，让多吉发了一会儿呆，他轻轻捧起那颗就要破壳的鸟蛋，举在自己的耳边，又贴在自己的脸颊上。` },
+          { id: `l30_b`, text: `多吉甚至幻想双手暗暗地将一种看不见的来自心灵的力量，通过十指传递给蛋壳中的小鹤……` }
+        ]
+      },
+      {
+        num: `㉛`,
+        parts: [
+          { id: `l31_a`, text: `小黑颈鹤` },
+          { id: `l31_b`, text: `在晚上九点半出生，它终于完全凭借着自己的力量，彻底啄破了蛋壳。` }
+        ]
+      }
+    ];
+
+    /* =========================================================================
+       2. QUESTION DEFINITIONS (STEP 1 TOKENS, STEP 2 TARGETS, STEP 3 MATRIX/RUBRIC)
+       ========================================================================= */
+    const QUESTIONS = {
+      q12: {
+        id: `q12`,
+        module: `practical`,
+        numLabel: `第12题`,
+        points: 3,
+        type: `mcq`,
+        typeLabel: `信息筛选 · 3分`,
+        stem: `小文梳理了“版本”“版本馆”相关信息，与材料相符的一项是（　）`,
+        step1Lines: [
+          {
+            label: `题干`,
+            tokens: [
+              { id: `q12_s1`, text: `小文梳理了` },
+              { id: `q12_s2`, text: `“版本”“版本馆”`, ref: `noun` },
+              { id: `q12_s3`, text: `相关信息，` },
+              { id: `q12_s4`, text: `与材料相符`, ref: `instr` },
+              { id: `q12_s5`, text: `的一项是` }
+            ]
+          },
+          {
+            label: `选项A`,
+            tokens: [
+              { id: `q12_a1`, text: `版本` },
+              { id: `q12_a2`, text: `特指古代`, ref: `trap` },
+              { id: `q12_a3`, text: `载有文明印记、文化符号、文脉信息等的资源，比如` },
+              { id: `q12_a4`, text: `甲骨简牍`, ref: `noun` },
+              { id: `q12_a5`, text: `。` }
+            ]
+          },
+          {
+            label: `选项B`,
+            tokens: [
+              { id: `q12_b1`, text: `版本馆是存放保管` },
+              { id: `q12_b2`, text: `革命文献、碑帖拓片、影音影像`, ref: `noun` },
+              { id: `q12_b3`, text: `等资源的` },
+              { id: `q12_b4`, text: `“文化种子基因库”`, ref: `noun` },
+              { id: `q12_b5`, text: `。` }
+            ]
+          },
+          {
+            label: `选项C`,
+            tokens: [
+              { id: `q12_c1`, text: `中国国家版本馆` },
+              { id: `q12_c2`, text: `“一总三分”`, ref: `noun` },
+              { id: `q12_c3`, text: `，清代“阁开七处”，` },
+              { id: `q12_c4`, text: `仅是为了保藏相同的版本`, ref: `trap` },
+              { id: `q12_c5`, text: `。` }
+            ]
+          },
+          {
+            label: `选项D`,
+            tokens: [
+              { id: `q12_d1`, text: `数字版本馆`, ref: `noun` },
+              { id: `q12_d2`, text: `包括中华典籍数字化加工和线上展示平台，` },
+              { id: `q12_d3`, text: `每年入藏资源100TB`, ref: `trap` },
+              { id: `q12_d4`, text: `。` }
+            ]
+          }
+        ],
+        step1RefNote: `审题核心：① 选“与材料相符”（正选）；② 盯紧 A“特指古代”（范围绝对化）、C“仅是为了”（目的单一化）、D“每年…100TB”（时间频率绝对化），这些都是高频设坑点！`,
+        step2Chips: [`材料一：版本/版本馆定义`, `材料二：“一总三分”定位`, `材料三：数字版本馆`, `材料四：清代七阁`],
+        step2Evidences: [
+          { id: `ev_q12_1`, spanIds: [`p1_1_b`, `p1_1_c`], label: `材料一①：革命文献、碑帖拓片、影音影像 & “文化种子基因库”` },
+          { id: `ev_q12_2`, spanIds: [`p1_2_b`], label: `材料一②：“古今中外”版本资源都纳入收藏` },
+          { id: `ev_q12_3`, spanIds: [`p2_1_b`], label: `材料二①：分馆为异地灾备中心和区域性版本资源聚集中心` },
+          { id: `ev_q12_4`, spanIds: [`p3_1_b`], label: `材料三①：“2025年全年”征集入藏“约”100TB` }
+        ],
+        answer: `B`,
+        options: [
+          {
+            key: `A`,
+            text: `版本特指古代载有文明印记、文化符号、文脉信息等的资源，比如甲骨简牍。`,
+            trapType: `缩小范围 / 时间错位`,
+            isCorrect: false,
+            focusSpan: `p1_2_b`,
+            origQuote: `材料一①“如……革命文献……现代出版物等”；材料一②“将古今中外载有中华文明印记、文化符号、文脉信息的版本资源都纳入收藏范围”。`,
+            optDiff: `将“古今中外”篡改为“特指古代”，缩小了时间范围。`
+          },
+          {
+            key: `B`,
+            text: `版本馆是存放保管革命文献、碑帖拓片、影音影像等资源的“文化种子基因库”。`,
+            trapType: `正确选项 · 原意转述`,
+            isCorrect: true,
+            focusSpan: `p1_1_c`,
+            origQuote: `材料一①：“版本是记录历史、见证文明的‘金种子’，如……革命文献、碑帖拓片……影音影像……版本馆则是存放和保管‘金种子’的‘文化种子基因库’”。`,
+            optDiff: `将比喻本体（版本→革命文献等具体例举）与“文化种子基因库”准确对应，符合文意。`
+          },
+          {
+            key: `C`,
+            text: `中国国家版本馆“一总三分”，清代“阁开七处”，仅是为了保藏相同的版本。`,
+            trapType: `以偏概全 / 曲解功能`,
+            isCorrect: false,
+            focusSpan: `p2_1_b`,
+            origQuote: `材料二①：“各馆既各有侧重、各具特色……三个分馆是中央总馆的异地灾备中心和区域性版本资源聚集中心”；材料四①：清代“七阁”分藏《四库全书》。`,
+            optDiff: `用“仅是为了保藏相同的版本”抹杀了国家版本馆“各有侧重”“区域性聚集”等多元定位。`
+          },
+          {
+            key: `D`,
+            text: `数字版本馆包括中华典籍数字化加工和线上展示平台，每年入藏资源100TB。`,
+            trapType: `时间错位 / 遗漏限定词`,
+            isCorrect: false,
+            focusSpan: `p3_1_b`,
+            origQuote: `材料三①：“2025年全年征集入藏数字版本资源约100TB”。`,
+            optDiff: `把“2025年全年”“约100TB”偷换为“每年”固定100TB，以点代面且删去约数词。`
+          }
+        ]
+      },
+      q13: {
+        id: `q13`,
+        module: `practical`,
+        numLabel: `第13题`,
+        points: 3,
+        type: `mcq`,
+        typeLabel: `信息比对 · 3分`,
+        stem: `小文对四个“版本馆”的分析，与材料不相符的一项是（　）`,
+        step1Lines: [
+          {
+            label: `题干`,
+            tokens: [
+              { id: `q13_s1`, text: `小文对四个“版本馆”的分析，` },
+              { id: `q13_s2`, text: `与材料不相符`, ref: `instr` },
+              { id: `q13_s3`, text: `的一项是` }
+            ]
+          },
+          {
+            label: `选项A`,
+            tokens: [
+              { id: `q13_a1`, text: `总馆`, ref: `noun` },
+              { id: `q13_a2`, text: `是国家版本资源总库，` },
+              { id: `q13_a3`, text: `分馆`, ref: `noun` },
+              { id: `q13_a4`, text: `是异地灾备中心和区域性版本资源聚集中心。` }
+            ]
+          },
+          {
+            label: `选项B`,
+            tokens: [
+              { id: `q13_b1`, text: `西安分馆`, ref: `noun` },
+              { id: `q13_b2`, text: `呈汉唐风格，` },
+              { id: `q13_b3`, text: `比广州分馆面积小`, ref: `trap` },
+              { id: `q13_b4`, text: `，两馆均设有` },
+              { id: `q13_b5`, text: `“丝绸之路”`, ref: `noun` },
+              { id: `q13_b6`, text: `版本展。` }
+            ]
+          },
+          {
+            label: `选项C`,
+            tokens: [
+              { id: `q13_c1`, text: `杭州分馆`, ref: `noun` },
+              { id: `q13_c2`, text: `凸显江南宋韵，与` },
+              { id: `q13_c3`, text: `中央总馆`, ref: `noun` },
+              { id: `q13_c4`, text: `均收藏了` },
+              { id: `q13_c5`, text: `多个不同版本`, ref: `trap` },
+              { id: `q13_c6`, text: `的《共产党宣言》。` }
+            ]
+          },
+          {
+            label: `选项D`,
+            tokens: [
+              { id: `q13_d1`, text: `广州分馆`, ref: `noun` },
+              { id: `q13_d2`, text: `重视数字化建设，将实物版本数字化，馆藏数字版本资源` },
+              { id: `q13_d3`, text: `多于西安分馆`, ref: `trap` },
+              { id: `q13_d4`, text: `。` }
+            ]
+          }
+        ],
+        step1RefNote: `审题核心：① 指令词是“不相符”（选错项！）；② 看到选项里的比较级“比……面积小”“多于……”，必须回原文和表格核对精确数字！`,
+        step2Chips: [`材料二①：总分馆职能`, `材料二③+表格：西安8.25万㎡ / 160TB`, `材料二②④：《共产党宣言》`, `材料三②：广州120TB`],
+        step2Evidences: [
+          { id: `ev_q13_1`, spanIds: [`p2_3_b`], label: `材料二③：西安分馆开馆初期征集数字资源 160TB` },
+          { id: `ev_q13_2`, spanIds: [`p3_2_b`], label: `材料三②：广州分馆累计收藏数字版本 120TB` },
+          { id: `ev_q13_3`, spanIds: [`p2_2_a`, `p2_4_a`], label: `材料二②④：总馆三百余个、杭州千余个《共产党宣言》` },
+          { id: `ev_q13_4`, spanIds: [`tbl_area`], label: `统计表：西安建筑面积 8.25 万㎡ < 广州 9.43 万㎡` }
+        ],
+        answer: `D`,
+        options: [
+          {
+            key: `A`,
+            text: `总馆是国家版本资源总库，分馆是异地灾备中心和区域性版本资源聚集中心。`,
+            trapType: `符合文意`,
+            isCorrect: false,
+            focusSpan: `p2_1_b`,
+            origQuote: `材料二①：“中央总馆是国家版本资源总库……三个分馆是中央总馆的异地灾备中心和区域性版本资源聚集中心。”`,
+            optDiff: `与材料二①原句完全一致。`
+          },
+          {
+            key: `B`,
+            text: `西安分馆呈汉唐风格，比广州分馆面积小，两馆均设有“丝绸之路”版本展。`,
+            trapType: `符合文意`,
+            isCorrect: false,
+            focusSpan: `tbl_area`,
+            origQuote: `材料二③：汉唐风格、陆上丝绸之路展；⑤：海上丝绸之路展；统计表：西安 8.25 万㎡ < 广州 9.43 万㎡。`,
+            optDiff: `风格、展览主题及表格面积大小比对均准确无误。`
+          },
+          {
+            key: `C`,
+            text: `杭州分馆凸显江南宋韵，与中央总馆均收藏了多个不同版本的《共产党宣言》。`,
+            trapType: `符合文意`,
+            isCorrect: false,
+            focusSpan: `p2_4_a`,
+            origQuote: `材料二②：总馆展示“三百余个版本《共产党宣言》”；材料二④：杭州分馆“凸显江南宋韵，藏有千余个版本《共产党宣言》”。`,
+            optDiff: `“三百余个”和“千余个”均属于“多个不同版本”，表述相符。`
+          },
+          {
+            key: `D`,
+            text: `广州分馆重视数字化建设，将实物版本数字化，馆藏数字版本资源多于西安分馆。`,
+            trapType: `正确选项（题目选不相符） · 数据比对失误`,
+            isCorrect: true,
+            focusSpan: `p3_2_b`,
+            origQuote: `材料三②：广州分馆“已累计收藏数字版本120TB”；材料二③：西安分馆“开馆初期征集数字资源160TB”。`,
+            optDiff: `120TB 少于 160TB，选项误写为“多于西安分馆”，跨材料数据大小颠倒！`
+          }
+        ]
+      },
+      q14: {
+        id: `q14`,
+        module: `practical`,
+        numLabel: `第14题`,
+        points: 3,
+        type: `mcq`,
+        typeLabel: `合理推断 · 3分`,
+        stem: `小文依据“四馆”相关信息进行推断，不合理的一项是（　）`,
+        step1Lines: [
+          {
+            label: `题干`,
+            tokens: [
+              { id: `q14_s1`, text: `小文依据` },
+              { id: `q14_s2`, text: `“四馆”相关信息`, ref: `noun` },
+              { id: `q14_s3`, text: `进行` },
+              { id: `q14_s4`, text: `推断，不合理`, ref: `instr` },
+              { id: `q14_s5`, text: `的一项是` }
+            ]
+          },
+          {
+            label: `选项A`,
+            tokens: [
+              { id: `q14_a1`, text: `四馆分别选址` },
+              { id: `q14_a2`, text: `燕山、圭峰山、良渚、凤凰山`, ref: `noun` },
+              { id: `q14_a3`, text: `，遵循“藏之名山、传之后世”理念。` }
+            ]
+          },
+          {
+            label: `选项B`,
+            tokens: [
+              { id: `q14_b1`, text: `四馆名称中间汉字`, ref: `noun` },
+              { id: `q14_b2`, text: `均带“水”旁，象征中华文明源远流长，暗含` },
+              { id: `q14_b3`, text: `“以水克火”`, ref: `noun` },
+              { id: `q14_b4`, text: `寓意。` }
+            ]
+          },
+          {
+            label: `选项C`,
+            tokens: [
+              { id: `q14_c1`, text: `四馆2026年2月已有实物版本3400余万册/件，` },
+              { id: `q14_c2`, text: `2027年或能突破3800万册/件`, ref: `trap` },
+              { id: `q14_c3`, text: `。` }
+            ]
+          },
+          {
+            label: `选项D`,
+            tokens: [
+              { id: `q14_d1`, text: `四馆开馆以来，接待了全国乃至世界各地的参观者，未来将` },
+              { id: `q14_d2`, text: `侧重发展旅游业`, ref: `trap` },
+              { id: `q14_d3`, text: `。` }
+            ]
+          }
+        ],
+        step1RefNote: `审题核心：① 选“推断不合理”的一句；② 推断题讲究“于文有据、措辞留有余地”。留意 C“或能”（或然推断）与 D“侧重发展旅游业”（主次/宗旨偏差）。`,
+        step2Chips: [`材料一②：聚焦收藏主业`, `材料二①：依山而建`, `材料二⑥：3400多万+年增约400万`, `材料四①②：七阁水旁 & 功能定位`],
+        step2Evidences: [
+          { id: `ev_q14_1`, spanIds: [`p1_2_b`], label: `材料一②：中国国家版本馆“聚焦收藏主业”` },
+          { id: `ev_q14_2`, spanIds: [`p2_6_a`, `p2_6_b`], label: `材料二⑥：3400多万册/件，2025年收藏约400万；接待参观者旨在讲好中国故事` },
+          { id: `ev_q14_3`, spanIds: [`p4_1_a`, `p4_2_b`], label: `材料四①②：“水”旁寓意以水克火；定位为赓续文脉、文化自信、文明对话` }
+        ],
+        answer: `D`,
+        options: [
+          {
+            key: `A`,
+            text: `四馆分别选址燕山、圭峰山、良渚、凤凰山，遵循“藏之名山、传之后世”理念。`,
+            trapType: `合理推断`,
+            isCorrect: false,
+            focusSpan: `p2_1_a`,
+            origQuote: `材料二①“各馆均依山而建”及②③④⑤分别位于燕山脚下、圭峰山、良渚随山就势、凤凰山麓。`,
+            optDiff: `依山而建且定位传世保藏，推断契合传统文化理念。`
+          },
+          {
+            key: `B`,
+            text: `四馆名称中间汉字均带“水”旁，象征中华文明源远流长，暗含“以水克火”寓意。`,
+            trapType: `合理推断`,
+            isCorrect: false,
+            focusSpan: `p4_1_a`,
+            origQuote: `材料一②四馆名为文瀚、文济、文润、文沁（均带氵旁）；材料四①清代“七阁”多以带“水”旁汉字为名，暗含“以水克火”寓意。`,
+            optDiff: `由清代七阁命名传统联系四馆名用字，文化传承推断合理。`
+          },
+          {
+            key: `C`,
+            text: `四馆2026年2月已有实物版本3400余万册/件，2027年或能突破3800万册/件。`,
+            trapType: `合理推断`,
+            isCorrect: false,
+            focusSpan: `p2_6_a`,
+            origQuote: `材料二⑥：“截至2026年2月，四馆共收藏实物版本3400多万册/件，其中2025年收藏约400万册/件。”`,
+            optDiff: `3400余万 + 年增量约400万 ≈ 3800余万，且用“或能”表或然性，推断科学合理。`
+          },
+          {
+            key: `D`,
+            text: `四馆开馆以来，接待了全国乃至世界各地的参观者，未来将侧重发展旅游业。`,
+            trapType: `正确选项（题目选不合理） · 无中生有 / 主次颠倒`,
+            isCorrect: true,
+            focusSpan: `p1_2_b`,
+            origQuote: `材料一②“聚焦收藏主业”；材料二⑥“面向国内、国际社会讲好中国故事、展示中国形象”；材料四②“聚焦赓续中华文脉、坚定文化自信……推动文明对话的功能定位”。`,
+            optDiff: `原文从未提及“发展旅游业”，且明确强调“聚焦收藏主业”，属于典型的无中生有与主次颠倒。`
+          }
+        ]
+      },
+      q15: {
+        id: `q15`,
+        module: `practical`,
+        numLabel: `第15题`,
+        points: 4,
+        type: `sa_q15`,
+        typeLabel: `要点概括与分析 · 4分`,
+        stem: `班级组织“为什么要重视版本馆建设”讨论会。请根据小文整理的材料写出你在讨论会上的两项发言要点，并简要分析。`,
+        step1Lines: [
+          {
+            label: `题干`,
+            tokens: [
+              { id: `q15_s1`, text: `班级组织“` },
+              { id: `q15_s2`, text: `为什么要重视版本馆建设`, ref: `noun` },
+              { id: `q15_s3`, text: `”讨论会。请` },
+              { id: `q15_s4`, text: `根据小文整理的材料`, ref: `instr` },
+              { id: `q15_s5`, text: `写出你在讨论会上的` },
+              { id: `q15_s6`, text: `两项发言要点，并简要分析`, ref: `instr` },
+              { id: `q15_s7`, text: `。` }
+            ]
+          }
+        ],
+        step1RefNote: `审题核心：题目问“为什么重视”（即作用与意义），要求“两项要点 + 简要分析”。必须综合四则材料，避免两点写在同一维度（如只谈收集古籍）导致失分！`,
+        step2Chips: [`材料一②：传承唯一未中断文明`, `材料二①⑥：灾备体系/讲好中国故事`, `材料三②：数字活化走近大众`, `材料四①②：千年传统/文化自信/中外互鉴`],
+        step2Evidences: [
+          { id: `ev_q15_1`, spanIds: [`p1_1_c`, `p1_2_c`], label: `材料一：文化种子基因库，收集全、保护好，传承唯一没中断的文明` },
+          { id: `ev_q15_2`, spanIds: [`p4_1_b`], label: `材料四①：承接千年保藏传统，延续民族文脉` },
+          { id: `ev_q15_3`, spanIds: [`p3_2_c`], label: `材料三②：数字活化与科技展陈，让文明成果走近大众` },
+          { id: `ev_q15_4`, spanIds: [`p4_2_b`], label: `材料四②：坚定文化自信、展示大国形象、搭建中外交流互鉴桥梁` }
+        ],
+        rubric: [
+          {
+            id: `r15_1`,
+            title: `要点一：文明传承维度（保藏与赓续文脉）`,
+            pts: 2,
+            keywords: [`基因库`, `保藏`, `收集`, `保护`, `传承`, `文脉`, `根脉`, `传统`, `没有中断`, `灾备`],
+            answer: `版本馆作为“文化种子基因库”，系统保藏古今中外载有中华文明印记的版本资源，承接千年版本保藏传统，延续从未中断的中华文脉，助力赓续文明根脉。`,
+            focusSpan: `p1_2_c`
+          },
+          {
+            id: `r15_2`,
+            title: `要点二：价值传播维度（大众普及与中外互鉴）`,
+            pts: 2,
+            keywords: [`展示`, `数字`, `活化`, `大众`, `文化自信`, `中国故事`, `大国形象`, `交流`, `互鉴`, `桥梁`, `世界`],
+            answer: `版本馆以特色版本视角解读中华文明，既通过各类主题展、数字活化技术让文明成果走近大众，坚定文化自信，也搭建中外文明交流互鉴桥梁，助力讲好中国故事，展示大国形象。`,
+            focusSpan: `p4_2_b`
+          }
+        ]
+      },
+      q16: {
+        id: `q16`,
+        module: `literary`,
+        numLabel: `第16题`,
+        points: 3,
+        type: `mcq`,
+        typeLabel: `综合理解与分析 · 3分`,
+        stem: `下列对本文的理解与分析，不正确的一项是（　）`,
+        step1Lines: [
+          {
+            label: `题干`,
+            tokens: [
+              { id: `q16_s1`, text: `下列对本文的理解与分析，` },
+              { id: `q16_s2`, text: `不正确`, ref: `instr` },
+              { id: `q16_s3`, text: `的一项是` }
+            ]
+          },
+          {
+            label: `选项A`,
+            tokens: [
+              { id: `q16_a1`, text: `本文塑造了` },
+              { id: `q16_a2`, text: `多吉、奶奶、表姐、黑麻鸡、小黑颈鹤`, ref: `noun` },
+              { id: `q16_a3`, text: `等多个` },
+              { id: `q16_a4`, text: `典型形象`, ref: `trap` },
+              { id: `q16_a5`, text: `。` }
+            ]
+          },
+          {
+            label: `选项B`,
+            tokens: [
+              { id: `q16_b1`, text: `本文对` },
+              { id: `q16_b2`, text: `多吉`, ref: `noun` },
+              { id: `q16_b3`, text: `天真情态和所思所想的描述，符合儿童特征，富有童趣。` }
+            ]
+          },
+          {
+            label: `选项C`,
+            tokens: [
+              { id: `q16_c1`, text: `文中几处关于` },
+              { id: `q16_c2`, text: `奶奶的“手”`, ref: `noun` },
+              { id: `q16_c3`, text: `的细节，读起来具体可感、真实鲜活。` }
+            ]
+          },
+          {
+            label: `选项D`,
+            tokens: [
+              { id: `q16_d1`, text: `文中` },
+              { id: `q16_d2`, text: `多吉和奶奶的对话`, ref: `noun` },
+              { id: `q16_d3`, text: `生动贴切，明快活泼，富有浓郁的生活气息。` }
+            ]
+          }
+        ],
+        step1RefNote: `审题核心：① 选“不正确”；② 运用文学类“抓词组法”：看人物词组中，“表姐”和“黑麻鸡”在全文各出现了几次？是否有具体刻画？足以称得上“典型形象”吗？`,
+        step2Chips: [`人物词组：表姐(仅⑥段)`, `人物词组：黑麻鸡(③④⑤段)`, `细节：奶奶的“手”(④⑭㉑)`, `童趣心理(⑦⑧㉘)`],
+        step2Evidences: [
+          { id: `ev_q16_1`, spanIds: [`l6_b`], label: `第⑥段：“表姐”仅一笔带过，只负责交代黑颈鹤蛋的身份` },
+          { id: `ev_q16_2`, spanIds: [`l4_b`, `l14_b`, `l21_d`], label: `第④⑭㉑段：奶奶的手“伸手摸”“沾着细碎菜叶”“搓了搓手”` },
+          { id: `ev_q16_3`, spanIds: [`l7_d`], label: `第⑦段：多吉希望脚伤慢一点好，符合儿童心理` }
+        ],
+        answer: `A`,
+        options: [
+          {
+            key: `A`,
+            text: `本文塑造了多吉、奶奶、表姐、黑麻鸡、小黑颈鹤等多个典型形象。`,
+            trapType: `正确选项（题目选不正确） · 无中生有 / 拔高误判`,
+            isCorrect: true,
+            focusSpan: `l6_b`,
+            origQuote: `第⑥段：“这是一颗黑颈鹤的蛋，是研究野生动物的表姐告诉他的。”第③—⑤段：黑麻鸡代为孵蛋。`,
+            optDiff: `表姐仅一笔带过（功能性交代鸟蛋种类），黑麻鸡是辅助孵蛋的动物，二者均无性格刻画，不属于塑造的“典型形象”。`
+          },
+          {
+            key: `B`,
+            text: `本文对多吉天真情态和所思所想的描述，符合儿童特征，富有童趣。`,
+            trapType: `理解正确`,
+            isCorrect: false,
+            focusSpan: `l7_d`,
+            origQuote: `第⑦段自嘲“就像一个老母亲”、希望脚伤慢一点好；第⑧段怕同学围观摔坏鸟蛋；第㉘段想打开小窗喘口气。`,
+            optDiff: `精准概括了多吉充满童真童趣的心理活动。`
+          },
+          {
+            key: `C`,
+            text: `文中几处关于奶奶的“手”的细节，读起来具体可感、真实鲜活。`,
+            trapType: `理解正确`,
+            isCorrect: false,
+            focusSpan: `l14_b`,
+            origQuote: `第④段“伸手摸过去”、第⑭段“奶奶手上还沾着细碎的菜叶”、第㉑段“奶奶搓了搓手，蹲了下来，轻轻地接过”。`,
+            optDiff: `三处手部细节写出了奶奶的慈爱、急切与小心翼翼，分析贴切。`
+          },
+          {
+            key: `D`,
+            text: `文中多吉和奶奶的对话生动贴切，明快活泼，富有浓郁的生活气息。`,
+            trapType: `理解正确`,
+            isCorrect: false,
+            focusSpan: `l1_a`,
+            origQuote: `如“阿嬷啦，你快看”“看、看、看！听、听、听……”“不会，它在积蓄力量呢！”`,
+            optDiff: `口语化短句与藏族称呼“阿嬷啦”极富生活气与祖孙情。`
+          }
+        ]
+      },
+      q17: {
+        id: `q17`,
+        module: `literary`,
+        numLabel: `第17题`,
+        points: 4,
+        type: `sa_q17`,
+        typeLabel: `情节梳理表格 · 4分`,
+        stem: `小黑颈鹤在彻底啄破蛋壳之前有多次破壳动作，请梳理文本，完成表格。`,
+        step1Lines: [
+          {
+            label: `题干`,
+            tokens: [
+              { id: `q17_s1`, text: `小黑颈鹤` },
+              { id: `q17_s2`, text: `在彻底啄破蛋壳之前有多次` },
+              { id: `q17_s3`, text: `破壳动作`, ref: `noun` },
+              { id: `q17_s4`, text: `，请` },
+              { id: `q17_s5`, text: `梳理文本，完成表格`, ref: `instr` },
+              { id: `q17_s6`, text: `。` }
+            ]
+          }
+        ],
+        step1RefNote: `审题核心：这是一道“段落锁定+主语动作提取”题！注意表格第一行（⑩至⑳）的示范格式：左列提取“小黑颈鹤动作”（动宾/动词短语，如“叩击，冲撞”），右列提取“多吉的行为”（如“喊奶奶，捧起鸟蛋，手抖个不停”）。`,
+        step2Chips: [`锁定第㉑至㉕段`, `锁定第㉖至㉘段`, `提取事件/状态词组`],
+        step2Evidences: [
+          { id: `ev_q17_1`, spanIds: [`l21_b`], label: `第㉑段：自蛋壳内发出的“轻微撞击声”` },
+          { id: `ev_q17_2`, spanIds: [`l24_b`, `l24_d`], label: `第㉔段：多吉叮嘱“你盯着点”，去“为小黑颈鹤准备一个家”` },
+          { id: `ev_q17_3`, spanIds: [`l26_b`, `l27_b`, `l27_d`], label: `第㉖㉗段：用卵齿顶卵壳，蛋壳裂了，再顶两下未能扩大裂纹` },
+          { id: `ev_q17_4`, spanIds: [`l28_a`], label: `第㉘段：多吉很着急，伸手想顺着裂纹帮小鹤打开小窗` }
+        ],
+        rubric: [
+          {
+            id: `r17_1`,
+            title: `（1）㉑至㉕段 · 小黑颈鹤的破壳动作`,
+            pts: 1,
+            keywords: [`撞击`, `轻微撞击声`, `撞`],
+            answer: `发出轻微撞击声`,
+            focusSpan: `l21_b`
+          },
+          {
+            id: `r17_2`,
+            title: `（2）㉑至㉕段 · 多吉的相应行为`,
+            pts: 1,
+            keywords: [`盯着`, `准备`, `家`, `泡沫箱`],
+            answer: `叮嘱奶奶盯紧鸟蛋，跑去为小黑颈鹤准备家`,
+            focusSpan: `l24_d`
+          },
+          {
+            id: `r17_3`,
+            title: `（3）㉖至㉘段 · 小黑颈鹤的破壳动作`,
+            pts: 1,
+            keywords: [`卵齿`, `顶`, `裂纹`, `裂`, `闭合`],
+            answer: `用卵齿顶卵壳，顶开裂纹后再顶两下未能扩大裂纹`,
+            focusSpan: `l27_d`
+          },
+          {
+            id: `r17_4`,
+            title: `（4）㉖至㉘段 · 多吉的相应行为`,
+            pts: 1,
+            keywords: [`着急`, `伸手`, `帮`, `打开`, `窗`],
+            answer: `着急，伸手想顺着裂纹帮小黑颈鹤打开小窗`,
+            focusSpan: `l28_a`
+          }
+        ]
+      },
+      q18: {
+        id: `q18`,
+        module: `literary`,
+        numLabel: `第18题`,
+        points: 4,
+        type: `sa_q18`,
+        typeLabel: `心理描写赏析 · 4分`,
+        stem: `文中划线句子是一段心理描写，请结合上下文，赏析其表达效果。`,
+        quote: `尽管他明知道照顾一颗鸟蛋奶奶比他更有经验、更细心，可是很奇怪，多吉却下不了决心，在孵化鸟蛋这方面，他对奶奶也起了疑心……`,
+        step1Lines: [
+          {
+            label: `题干`,
+            tokens: [
+              { id: `q18_s1`, text: `文中` },
+              { id: `q18_s2`, text: `划线句子`, ref: `noun` },
+              { id: `q18_s3`, text: `是一段` },
+              { id: `q18_s4`, text: `心理描写`, ref: `noun` },
+              { id: `q18_s5`, text: `，请` },
+              { id: `q18_s6`, text: `结合上下文，赏析其表达效果`, ref: `instr` },
+              { id: `q18_s7`, text: `。` }
+            ]
+          }
+        ],
+        step1RefNote: `审题核心：运用“抓反常文本法”！平日依赖并信任“阿嬷啦”的多吉，为什么在孵蛋上反常地“对奶奶也起了疑心”？赏析表达效果要兼顾“心理内容 + 人物状态/情感 + 上下文结构作用”。`,
+        step2Chips: [`反常：明知有经验却起疑心`, `上文⑦：希望脚伤慢点好`, `下文⑨：心变得纤细而敏感`, `下文⑩–㉛：全身心守护破壳`],
+        step2Evidences: [
+          { id: `ev_q18_1`, spanIds: [`l8_b`], label: `第⑧段划线句：明知奶奶更有经验，却反常地“下不了决心”“起了疑心”` },
+          { id: `ev_q18_2`, spanIds: [`l9_d`, `l9_f`], label: `第⑨段直接点明：心变得“纤细而敏感”，因交织着担心与期待` },
+          { id: `ev_q18_3`, spanIds: [`l10_a`, `l30_b`], label: `第⑩—㉛段：由此继续贴身守护，直至见证小鹤破壳` }
+        ],
+        rubric: [
+          {
+            id: `r18_1`,
+            title: `① 点明矛盾心理与情感态度`,
+            pts: 2,
+            keywords: [`矛盾`, `不放心`, `珍视`, `在意`, `爱护`, `关心`],
+            answer: `写出多吉明知奶奶更适合照顾鸟蛋却仍不放心的矛盾心理，体现他对鸟蛋的珍视与孵化过程的高度在意。`,
+            focusSpan: `l8_b`
+          },
+          {
+            id: `r18_2`,
+            title: `② 凸显人物内心成长状态`,
+            pts: 1,
+            keywords: [`纤细`, `敏感`, `变化`, `成长`, `责任`],
+            answer: `凸显他在照料鸟蛋过程中变得纤细敏感的内心状态。`,
+            focusSpan: `l9_f`
+          },
+          {
+            id: `r18_3`,
+            title: `③ 为后文情节作铺垫`,
+            pts: 1,
+            keywords: [`铺垫`, `后文`, `守护`, `破壳`, `照料`],
+            answer: `为后文他全身心守护鸟蛋、见证小鹤破壳的情节做铺垫。`,
+            focusSpan: `l30_b`
+          }
+        ]
+      },
+      q19: {
+        id: `q19`,
+        module: `literary`,
+        numLabel: `第19题`,
+        points: 6,
+        type: `sa_q19`,
+        typeLabel: `标题意蕴探究 · 6分`,
+        stem: `文章标题为“孵光的多吉”，请结合全文分析“孵光”的丰富意蕴。`,
+        step1Lines: [
+          {
+            label: `题干`,
+            tokens: [
+              { id: `q19_s1`, text: `文章标题为` },
+              { id: `q19_s2`, text: `“孵光的多吉”`, ref: `noun` },
+              { id: `q19_s3`, text: `，请` },
+              { id: `q19_s4`, text: `结合全文分析`, ref: `instr` },
+              { id: `q19_s5`, text: `“孵光”的` },
+              { id: `q19_s6`, text: `丰富意蕴`, ref: `instr` },
+              { id: `q19_s7`, text: `。` }
+            ]
+          }
+        ],
+        step1RefNote: `审题核心：6分题通常对应 3 个层次（每层2分）！“丰富意蕴”务必由浅入深拆解：① 表层实义（孵什么物理对象？）→ ② 中层喻义（第⑨段点题句直接写了“孵光”是什么！）→ ③ 深层主旨义（对多吉自身精神成长有何意义？）。`,
+        step2Chips: [`重点段⑨：点题“不是在孵蛋，而是在孵光”`, `重点段⑪：向着光亮世界`, `情感词：丰饶与美好`, `重点段㉚㉛：心灵力量与自主破壳`],
+        step2Evidences: [
+          { id: `ev_q19_1`, spanIds: [`l5_d`, `l11_e`], label: `第⑤⑪段：贴身暖蛋，孵化壳里向着“光亮的世界”生长的小黑颈鹤` },
+          { id: `ev_q19_2`, spanIds: [`l9_j`], label: `第⑨段核心点题句：在孵化一种闪烁明亮却又不可把握、无法言说的“希望与未来”` },
+          { id: `ev_q19_3`, spanIds: [`l9_h`, `l30_b`], label: `第⑨㉚段：内心尝到“丰饶与美好”，传递心灵力量，照进责任、爱与成长` }
+        ],
+        rubric: [
+          {
+            id: `r19_1`,
+            title: `① 表层意蕴（实写孵蛋与小生命）`,
+            pts: 2,
+            keywords: [`鸟蛋`, `贴身`, `黑颈鹤`, `生命`, `光亮`, `孵化`],
+            answer: `指多吉贴身暖着鸟蛋，孵化壳里正向着光亮世界生长的小黑颈鹤。`,
+            focusSpan: `l5_d`
+          },
+          {
+            id: `r19_2`,
+            title: `② 中层意蕴（喻指希望与未来）`,
+            pts: 2,
+            keywords: [`希望`, `未来`, `明亮`, `鲜活`, `期待`],
+            answer: `指多吉在照料鸟蛋的过程中，孵化属于自己的、明亮鲜活的希望与未来。`,
+            focusSpan: `l9_j`
+          },
+          {
+            id: `r19_3`,
+            title: `③ 深层意蕴（象征成长、责任与爱）`,
+            pts: 2,
+            keywords: [`成长`, `柔软`, `丰盈`, `丰饶`, `责任`, `爱`, `心灵`],
+            answer: `象征多吉在守护小生命的过程中，收获了成长，内心变得柔软丰盈，照进了责任与爱的光。`,
+            focusSpan: `l9_h`
+          }
+        ]
+      }
+    };
+
+    const LITERARY_REF_SPAN_TAGS = {
+      // Characters (蓝色)
+      l1_b: `char`, l2_a: `char`, l3_b: `char`, l6_b: `char`,
+      // Events / States (绿色)
+      l1_d: `event`, l1_f: `event`, l4_b: `event`, l4_d: `event`, l5_d: `event`,
+      l11_d: `event`, l14_b: `event`, l15_b: `event`, l21_b: `event`, l21_d: `event`,
+      l24_d: `event`, l26_b: `event`, l27_b: `event`, l27_d: `event`, l28_a: `event`, l31_b: `event`,
+      // High-frequency emotion / theme words (琥珀)
+      l5_b: `emo`, l7_b: `emo`, l9_b: `emo`, l9_d: `emo`, l9_f: `emo`, l9_h: `emo`, l9_j: `emo`, l30_b: `emo`,
+      // Anomalous text (红色)
+      l7_d: `anom`, l8_b: `anom`, l29_b: `anom`
+    };
+
+    const LITERARY_REF_STARS = [`9`, `11`, `21`, `27`, `29`, `30`, `31`];
+
+    /* =========================================================================
+       3. APPLICATION STATE & PERSISTENCE
+       ========================================================================= */
+
+/* Practical-text guided comparison. All passage links refer to the V4 source data. */
+const GUIDED_COMPARE={
+ q12:{
+  A:{ids:['p1_1_b','p1_2_b'],match:false,source:['古今中外','现代出版物'],option:['特指古代'],trap:'缩小范围',note:'原文涵盖古今中外，选项却只限定为古代。范围被缩小了。'},
+  B:{ids:['p1_1_b','p1_1_c'],match:true,source:['革命文献','碑帖拓片','影音影像','文化种子基因库'],option:['革命文献','碑帖拓片','影音影像','文化种子基因库'],trap:'原意转述',note:'资源举例与版本馆的功能都能对应原文，属于准确转述。'},
+  C:{ids:['p2_1_a','p2_1_b','p4_1_a'],match:false,source:['各有侧重','各具特色','异地灾备中心','区域性版本资源聚集中心'],option:['仅是为了','相同的版本'],trap:'目的单一化',note:'原文有灾备、区域性聚集等不同功能，不能概括为“仅是为了保藏相同的版本”。'},
+  D:{ids:['p3_1_a','p3_1_b'],match:false,source:['2025年全年','约100TB'],option:['每年','100TB'],trap:'偷换时间＋删去约数',note:'某一年的征集量，不等于每年都如此；“约100TB”也不能改成固定的100TB。'}
+ },
+ q13:{
+  A:{ids:['p2_1_b'],match:true,source:['国家版本资源总库','异地灾备中心','区域性版本资源聚集中心'],option:['国家版本资源总库','异地灾备中心','区域性版本资源聚集中心'],trap:'职能对应准确',note:'总馆与分馆的功能分别对应，选项没有调换对象。'},
+  B:{ids:['tbl_area','p2_3_a','p2_3_c','p2_5_a'],match:true,source:['8.25','9.43','汉唐风格','陆上丝绸之路','海上丝绸之路'],option:['汉唐风格','面积小','丝绸之路'],trap:'同一单位比较',note:'西安8.25万平方米，小于广州9.43万平方米；两馆展览主题都涉及丝绸之路。'},
+  C:{ids:['p2_2_a','p2_4_a'],match:true,source:['三百余个','千余个','江南宋韵'],option:['多个不同版本','江南宋韵'],trap:'概括没有越界',note:'“三百余个”与“千余个”都可概括为“多个不同版本”，并非两个馆数量相等。'},
+  D:{ids:['p3_2_b','p2_3_b'],match:false,source:['120TB','160TB'],option:['多于西安分馆'],trap:'数据大小颠倒',note:'材料所列广州数字版本为120TB，西安数字资源为160TB。120小于160，选项却说“多于”。',bars:[['广州',120],['西安',160]]}
+ },
+ q14:{
+  A:{ids:['p2_1_a','p2_2_a','p2_3_a','p2_4_a','p2_5_a'],match:true,source:['依山而建','燕山','圭峰山','良渚','凤凰山'],option:['燕山','圭峰山','良渚','凤凰山','藏之名山'],trap:'有事实支持的推断',note:'选址依山而建，与保藏传世的定位相联系，推断有材料支撑。'},
+  B:{ids:['p1_2_a','p4_1_a'],match:true,source:['文瀚','文济','文润','文沁','以水克火'],option:['水','以水克火'],trap:'联系命名传统',note:'联系四馆名称与清代七阁命名传统，可作文化传承方面的推断。'},
+  C:{ids:['p2_6_a'],match:true,source:['3400多万','约400万','2025年'],option:['3400余万','或能','3800万'],trap:'可能性保留余地',note:'以2025年收藏约400万为参照，推测未来可能增加。关键在“或能”，不能把一年数据当作每年固定增长。'},
+  D:{ids:['p1_2_b','p2_6_b','p4_2_b'],match:false,source:['聚焦收藏主业','讲好中国故事','赓续中华文脉','坚定文化自信'],option:['侧重发展旅游业'],trap:'无中生有＋主次颠倒',note:'材料强调收藏、传承与文化传播，没有提出未来侧重发展旅游业。接待参观者，也不能直接推出这一结论。'}
+ }
+};
+function guidedMeta(q,key){return GUIDED_COMPARE[q.id]?.[key];}
+function sourceRecord(id){
+ for(const m of PRACTICAL_MATERIALS){
+  for(const p of [...m.paragraphs,...(m.afterParagraphs||[])]){
+   const part=p.parts.find(t=>t.id===id);if(part)return {id,label:m.label+p.num,text:part.text};
+  }
+  const row=m.tableAfterPara?.rows.find(r=>r.id===id);
+  if(row)return{id,label:m.label+'·统计表',text:row.cells.map((c,i)=>i?m.tableAfterPara.headers[i]+' '+c:c).join('；')};
+ }
+ for(const p of LITERARY_PARAGRAPHS){const part=p.parts.find(t=>t.id===id);if(part)return{id,label:'第'+p.num+'段',text:part.text};}
+ return null;
+}
+function markTerms(text,terms,cls){
+ const words=[...new Set((terms||[]).filter(Boolean))].sort((a,b)=>b.length-a.length);
+ if(!words.length)return esc(text);
+ const pattern=new RegExp(words.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g');
+ let out='',last=0;for(const m of String(text).matchAll(pattern)){out+=esc(text.slice(last,m.index))+`<mark class="${cls}">${esc(m[0])}</mark>`;last=m.index+m[0].length;}return out+esc(text.slice(last));
+}
+function guidedTokens(line,a){return line.tokens.map(t=>`<span class="token ${a.tokens[t.id]||''}">${esc(t.text)}</span>`).join('');}
+function guidedLegend(){return `<div class="guided-legend"><span><i class="dot instr"></i>题目要求</span><span><i class="dot noun"></i>定位对象</span><span><i class="dot trap"></i>${current().module==='literary'?'判断强度 / 分析范围':'范围 / 数量 / 时间'}</span></div>`;}
+function guidedLines(q,a,locatable){return `<div class="guided-lines">${q.step1Lines.map((line,i)=>{
+ const key=line.label.match(/选项\s*([A-D])/)?.[1],meta=key?guidedMeta(q,key):null;
+ const open=!!a.locatedLines?.[i];
+ return `<article class="guided-line ${open?'located':''}" data-line="${i}"><div class="guided-line-head"><span class="line-id ${key?'':'stem-id'}">${key||'题'}</span><span class="line-label">${line.label}</span>${locatable?btn(open?'已定位 · 再看原文':'定位原文 ↗','guided-locate','small blue',`data-index="${i}"`):''}</div><div class="circled-line">${guidedTokens(line,a)}</div>${locatable&&open?(meta?inlineCompare(q,key,a):`<div class="stem-location-note"><strong>题干定位看任务，选项定位看证据。</strong><p>保留上面的题目要求，依次点击各选项后的“定位原文”，${q.module==='literary'?'逐项核对人物、情节、心理及表达效果。':'逐项核对对象、范围、时间与数量。'}</p></div>`):''}</article>`;
+ }).join('')}</div>`;}
+function guidedStep1(q,a){return `<div class="guided-task-intro"><span class="big-step">01</span><div><strong>先把该看的词，全部圈出来。</strong><p>一键标出题干和选项中的标准提示词。</p></div></div><div class="auto-circle-bar">${btn(a.autoCircled?'✓ 已圈画 · 再次显示标准提示词':'一键圈画标准提示词','auto-circle','accent')}<span>${a.autoCircled?'三类提示词已高亮':'点击后，题干和全部选项同步高亮'}</span></div>${guidedLegend()}${guidedLines(q,a,false)}`;}
+function guidedStep2(q,a){const count=Object.keys(a.locatedLines||{}).filter(i=>q.step1Lines[i]?.label!=='题干').length;return `<div class="guided-task-intro"><span class="big-step">02</span><div><strong>圈好的词不变，逐项找原文。</strong><p>点击“定位原文”，展开左右对照；比对完，在选项后选择答案。</p></div></div>${guidedLegend()}<div class="guided-progress"><span>已定位 ${count}/${q.options?.length||q.step2Evidences.length} 项</span>${q.type==='mcq'?`<strong>${a.choice?'我的选择：'+a.choice:'尚未选择答案'}</strong>`:'<strong>找到依据，再分点表达</strong>'}</div>${guidedLines(q,a,true)}${q.type!=='mcq'?`<h3 class="guided-section-title">逐条定位材料线索</h3>${q.step2Evidences.map((ev,i)=>`<article class="guided-line"><div class="guided-line-head"><span class="line-id">${i+1}</span><span class="line-label">材料线索</span>${btn('定位原文 ↗','guided-evidence','small blue',`data-index="${i}"`)}</div><p class="circled-line">${esc(ev.label)}</p>${a.locatedEvidences?.[i]?`<div class="pair-grid"><div class="source-cell"><strong>原文依据</strong>${ev.spanIds.map(id=>{const r=sourceRecord(id);return r?`<p><small>${r.label}</small>${esc(r.text)}</p>`:'';}).join('')}</div><div class="option-cell"><strong>要解决的任务</strong><p>这些信息说明了什么作用？</p><p>把相近的信息合并成一项，用另一维度组织第二项。</p></div></div>`:''}</article>`).join('')}`:''}`;}
+function inlineCompare(q,key,a,analysis=false){const meta=guidedMeta(q,key),o=q.options.find(o=>o.key===key);if(!meta)return '';return `<div class="inline-compare ${analysis?'analyzed':''}"><div class="pair-caption"><span>↔ 横向比对</span><small>蓝色看原文，橙色看选项</small></div><div class="pair-grid"><div class="source-cell"><strong>原文依据</strong><p>${markTerms(o.origQuote,meta.source,'source-key')}</p></div><div class="option-cell"><strong>选项 ${key}</strong><p>${markTerms(o.text,meta.option,analysis&&!meta.match?'wrong-key':'option-key')}</p></div></div>${analysis&&meta.bars?`<div class="data-compare"><strong>同单位数据比较 · TB</strong>${meta.bars.map(([name,v])=>`<div class="data-bar"><span>${name}</span><i style="width:${v/160*65}%"></i><b>${v}</b></div>`).join('')}<p>120 &lt; 160　≠　“多于”</p></div>`:''}${analysis?`<div class="trap-explanation ${meta.match?'match':'mismatch'}"><span>${meta.match?'✓ 表述相符':'! 发现偏差'}</span><strong>${meta.trap}</strong><p>${meta.note}</p></div>`:`<div class="pair-choice"><small>结合题干要求，是否选这一项？</small>${btn(a.choice===key?'✓ 我选 '+key:'选这一项 '+key,'guided-choice',a.choice===key?'primary small':'small',`data-id="${key}" aria-pressed="${a.choice===key}"`)}</div>`}</div>`;}
+function selectionExplanation(q,key){const m=guidedMeta(q,key);if(!m)return '';const asksWrong=q.id!=='q12';return `本题要求选“${asksWrong?(q.id==='q14'?'不合理':q.id==='q16'?'不正确':'不相符'):'相符'}”的一项。${key}项${m.match?'有原文支持，表述相符':'与材料存在偏差'}，所以${key===q.answer?'符合':'不符合'}题干要求。`;}
+function guidedMcq(q,a){const selected=q.options.find(o=>o.key===a.choice),reveal=!!a.refs.traps;return `<div class="guided-task-intro"><span class="big-step">03</span><div><strong>作出选择，再看清踩坑点。</strong><p>检查题干的正选或反选要求，再提交核对。</p></div></div>${q.options.map(o=>{const meta=guidedMeta(q,o.key);return `<button class="option ${a.choice===o.key?'selected':''} ${a.submitted?(o.key===q.answer?'correct':a.choice===o.key?'wrong':''):''}" data-action="choice" data-id="${o.key}" ${a.submitted?'disabled':''}><span class="letter">${o.key}</span><span>${markTerms(o.text,a.autoCircled?meta.option:[],'option-key')}</span>${a.submitted&&o.key===q.answer?'<b class="answer-badge">正确答案</b>':''}</button>`;}).join('')}${a.submitted?`<section class="result-callout ${a.choice===q.answer?'right':'error'}"><span class="result-icon">${a.choice===q.answer?'✓':'×'}</span><div><h3>${a.choice===q.answer?'选对了，依据也要对得上。':'这次选错了，先看错在哪里。'}</h3><p>你的选择 <b>${esc(a.choice)}</b>　参考答案 <b>${q.answer}</b></p><p>${selectionExplanation(q,a.choice)}</p>${a.choice!==q.answer?`<strong>${guidedMeta(q,a.choice).match?'容易踩的坑：把“内容相符”与“符合题干要求”混淆了。':'容易踩的坑：看到了定位词，却忽略了范围、时间、数量等限定。'}</strong>`:''}</div></section>`:''}<div class="trap-toolbar">${btn(reveal?'收起全部踩坑点':'一键显示所有踩坑点','all-traps','accent small')}<small>${a.submitted?'蓝色原文 × 橙红色选项，直接看差异':'需要时可直接展开全部参考解析'}</small></div>${reveal&&!a.submitted?`<div class="feedback warn">已展开参考解析。先注意题干要求：${q.id==='q12'?'选相符项':'选不相符或不合理项'}。参考答案：${q.answer}。</div>`:''}${q.options.filter(o=>reveal||(a.submitted&&(o.key===a.choice||o.key===q.answer))).map(o=>{const m=guidedMeta(q,o.key);return `<article class="trap-card ${m.match?'is-match':'is-trap'}"><div class="trap-card-head"><span class="line-id">${o.key}</span><div><strong>${m.match?'表述相符':'踩坑点：'+m.trap}</strong><small>${o.key===q.answer?'这是本题应选项':a.choice===o.key?'这是你的选择':'逐项对照'}</small></div>${btn('定位原文 ↗','trap-locate','small blue',`data-id="${o.key}"`)}</div>${inlineCompare(q,o.key,a,true)}</article>`;}).join('')}${a.submitted?btn('重新选择','retry','small ghost')+takeaway(q,a):''}`;}
+function practicalGuide(){return `<div class="modal-top"><div><span class="eyebrow">本材料所属类型</span><h2>实用类 · 非连续性文本</h2></div>${btn('关闭 ×','close-modal','small')}</div><div class="genre-definition"><strong>这是一类什么材料？</strong><p>由多则文字、图表等材料组成，从不同角度呈现同一主题。阅读时，既要理解每则材料，也要找到它们之间的联系。</p></div><div class="guide-document-title"><span>《阅读理解7.18》</span><h3>实用类文本整体答题原则</h3><small>以下整理自文档书内第64—65页，仅讲这类材料的通用读法。</small></div><div class="principle-list"><div><b>01</b><p><strong>答案在原文里</strong>优先依据原词、原句、原意，不凭自己的常识补充结论。</p></div><div><b>02</b><p><strong>先题干，后材料</strong>先看要求，再带着关键词定位，最后比对选项。</p></div><div><b>03</b><p><strong>多材料先分清中心</strong>先概括每则材料在讲什么，再找不同材料之间的关联。</p></div><div><b>04</b><p><strong>图表先看表头与比较对象</strong>注意横向比较，核对单位、时间与数据，关注“表明”“显示”等结论性语句。</p></div></div><div class="guide-traps"><strong>比对时，重点排查这些变化</strong><div><span>无中生有</span><span>强加因果</span><span>以偏概全</span><span>张冠李戴</span><span>时间错位</span></div><p>遇到“最、都、完全、一定”等绝对词，或“因为、所以、主要原因”等因果表述，以及“全部、所有、唯一”等范围词，都要回原文核实。</p></div><div class="guide-flow"><span><b>①</b> 圈要求、对象、限定词</span><i>→</i><span><b>②</b> 定位原文，横排对照</span><i>→</i><span><b>③</b> 选择答案，核对踩坑点</span></div>${btn('知道怎么做了，开始圈画 →','close-modal','primary')}`;}
+function renderPracticalGuide(){
+ document.getElementById('modal')?.remove();lastFocus=document.activeElement;
+ document.body.insertAdjacentHTML('beforeend',`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="实用类非连续性文本做题方法"><section class="modal-card practical-guide">${practicalGuide()}</section></div>`);
+ document.querySelector('#modal button')?.focus();
+}
+
+'use strict';
+function isGuided(q){return q.module==='practical'||q.type==='mcq';}
+GUIDED_COMPARE.q16={
+ A:{ids:['l6_a','l6_b','l6_c','l3_b','l3_c','l4_a'],match:false,source:['表姐','告诉他的','黑麻鸡','孵蛋'],option:['表姐','黑麻鸡','典型形象'],trap:'把“提及”当成“塑造典型形象”',note:'表姐只是用来交代鸟蛋种类，黑麻鸡参与孵蛋情节。出现过这些对象，不等于都进行了充分的形象刻画。'},
+ B:{ids:['l7_c','l7_d','l8_a','l28_a'],match:true,source:['老母亲','脚伤慢一点好','围观','摔坏','小窗'],option:['天真情态','所思所想','童趣'],trap:'心理与情节相互印证',note:'联系人物的想法和行为理解童趣，不能只凭一句抽象评价判断。'},
+ C:{ids:['l4_b','l14_b','l21_d'],match:true,source:['伸手摸过去','细碎的菜叶','搓了搓手','轻轻地接过'],option:['手','细节','具体可感','真实鲜活'],trap:'具体细节支撑表达效果',note:'几处手部动作和状态写得具体，能与选项中的“具体可感、真实鲜活”对应。'},
+ D:{ids:['l1_a','l15_a','l16_a','l23_a'],match:true,source:['阿嬷啦','看、看、看','听、听、听','积蓄力量'],option:['对话','生动贴切','明快活泼','生活气息'],trap:'联系语言实例判断风格',note:'称呼、短句和重复表达与日常交流相贴近，选项对语言风格的分析有文本支撑。'}
+};
+function literaryGuide(){return `<div class="modal-top"><div><span class="eyebrow">本材料所属类型</span><h2>文学类 · 叙事文本</h2></div>${btn('关闭 ×','close-modal','small')}</div><div class="genre-definition"><strong>这类文章，先读懂什么？</strong><p>以人物和事件为主要阅读线索。先理清人物经历与处境，再联系细节、情感变化和关键语句理解人物与主旨。</p></div><div class="guide-document-title"><span>《阅读理解7.18》</span><h3>文学类阅读：三种读文方法</h3><small>整理自书内第1、3—4页。这里讲通用读法，不提前概括本篇内容。</small></div><div class="method-grid">${[['抓词组，串起全文','圈人物、事件或状态、处境或结果；关注反复出现的词和情感词。用“谁—经历什么—发生什么变化”串联。'],['抓重点语段，读清依据','结合题目，精读细节丰富、矛盾突出、情感集中、推动情节或体现人物的语段。不要只按段落位置机械判断。'],['抓反常细节，追问原因','先找看似矛盾或不合常理的言行，再联系前后文解释人物心理、情感及其与主旨的关系。']].map((m,i)=>`<article class="method-block"><span class="n">0${i+1}</span><h3>${m[0]}</h3><p>${m[1]}</p></article>`).join('')}</div><div class="guide-traps"><strong>不同题型，采用对应的答题路线</strong><div><span>选择：定位语句 → 核对分析</span><span>填表：表头定对象 → 范围找动作</span><span>赏析：具体内容 → 情感与效果</span><span>标题：具体事件 → 深层意义</span></div><p>选择题警惕：把提及当刻画、把猜测当事实、脱离上下文拔高主旨。填表题注意：主语不串列、段落不越界、动作与结果不漏写。</p></div><div class="guide-flow"><span><b>①</b> 一键圈画题目要求</span><i>→</i><span><b>②</b> 定位原文，横排比对</span><i>→</i><span><b>③</b> 核对答案，记住方法</span></div>${btn('知道怎么做了，开始训练 →','close-modal','primary')}`;}
+function renderLiteraryGuide(){document.getElementById('modal')?.remove();lastFocus=document.activeElement;document.body.insertAdjacentHTML('beforeend',`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="文学类叙事文本做题方法"><section class="modal-card">${literaryGuide()}</section></div>`);document.querySelector('#modal button')?.focus();}
+
+const FILL_TASKS=[
+ {range:[21,25],rangeText:'㉑至㉕',subject:'小黑颈鹤',need:'破壳动作',ids:['l21_b'],terms:['轻微撞击声'],
+  distract:{l21_d:'这处写奶奶的动作，不是小黑颈鹤的破壳动作。',l21_c:'这处主要写祖孙的反应，不是小黑颈鹤的动作。',l24_b:'这处是多吉对奶奶的叮嘱，应放在另一列。',l24_d:'这处是多吉的行为，应放在另一列。'},
+  chunks:['发出','轻微撞击声','搓了搓手','接过鸟蛋'],keep:[0,1],concepts:[['撞击表现',['撞','叩击','敲击']]],prompt:'先辨清谁在动作，再把声音表现压缩成动作短语。'},
+ {range:[21,25],rangeText:'㉑至㉕',subject:'多吉',need:'相应行为',ids:['l24_b','l24_d','l25_a'],terms:['你盯着点','准备一个家','泡沫箱','跑过来'],
+  distract:{l21_b:'这是小黑颈鹤的破壳表现，应放在左侧动作列。',l21_d:'“搓手、接过鸟蛋”的主语是奶奶。'},
+  chunks:['叮嘱奶奶盯着鸟蛋','为小黑颈鹤准备家','奶奶一动不动'],keep:[0,1],concepts:[['叮嘱照看',['盯','看着','照看','照顾','守着']],['准备家',['家','泡沫箱','住处','窝']]],prompt:'按顺序找行为，检查是否只写了一件事而漏掉另一件。'},
+ {range:[26,28],rangeText:'㉖至㉘',subject:'小黑颈鹤',need:'破壳动作',ids:['l26_b','l27_b','l27_d'],terms:['卵齿','顶破卵壳','蛋壳裂了','又顶了两下','裂纹未能继续扩大','依旧闭合'],
+  distract:{l28_a:'这是多吉想帮助小鹤的行为，应放在另一列。'},
+  chunks:['用卵齿顶破卵壳','蛋壳开裂','再次顶壳，裂纹未扩大','多吉伸手帮忙'],keep:[0,1,2],concepts:[['顶壳动作',['顶','卵齿']],['蛋壳开裂',['裂','开裂']],['再次尝试及结果',['未','没','闭合','不能','没有扩大']]],prompt:'动作有先后，还要保留再次尝试后的结果。'},
+ {range:[26,28],rangeText:'㉖至㉘',subject:'多吉',need:'相应行为',ids:['l28_a'],terms:['着急','伸手','想','顺着裂纹','打开一扇小小的窗'],
+  distract:{l26_b:'这是小鹤的动作，不是多吉的行为。',l27_d:'这是小鹤的再次尝试和结果，应放在另一列。'},
+  chunks:['着急，伸手想帮忙','顺裂纹打开小窗','已经帮小鹤破壳'],keep:[0,1],concepts:[['想帮助的动作',['伸手','帮','帮助']],['动作意图',['想','要','试图','准备','打算']],['具体方式',['裂纹','小窗','窗','打开']]],prompt:'注意“想、要”等词，不能把尚未做成的动作写成已经完成。'}
+];
+function fillState(){const a=qs('q17');a.fill||={index:0,stage:1,schema:false,marks:{},support:{},located:{},chunks:{},scaffold:{},checked:{},complete:{},selectionChecked:{}};return a.fill;}
+function fillTask(){return FILL_TASKS[fillState().index];}
+function fillIsComplete(){return FILL_TASKS.every((_,i)=>fillState().complete[i]);}
+function fillRangeIds(t){return LITERARY_PARAGRAPHS.slice(t.range[0]-1,t.range[1]).flatMap(p=>p.parts.map(x=>x.id));}
+function fillTable(a,f,interactive=true){const cell=i=>{const active=f.index===i,answer=a.answers[i];return `<td class="fill-cell ${active?'current-cell':''} ${f.complete[i]?'completed-cell':''}">${interactive?`<button class="fill-cell-button" data-action="fill-blank" data-index="${i}"><span>（${i+1}）${f.complete[i]?'✓':''}</span><p>${answer?esc(answer):active?'当前空 · 点击训练':'点击训练此空'}</p></button>`:`<span>（${i+1}）</span><p>${esc(answer||'尚未填写')}</p>`}</td>`;};return `<div class="fill-table-wrap"><table class="fill-table ${f.schema?'schema-marked':''}"><thead><tr><th scope="col" style="width:18%">段落范围</th><th scope="col" class="${f.index%2===0?'active-header':''}" style="width:41%">小黑颈鹤的<br>破壳动作</th><th scope="col" class="${f.index%2===1?'active-header':''}" style="width:41%">多吉的<br>相应行为</th></tr></thead><tbody><tr class="example-row"><th scope="row">⑩至⑳<br><small>已填示范</small></th><td>叩击，冲撞</td><td>喊奶奶，捧起鸟蛋，手抖个不停</td></tr><tr><th scope="row" class="${f.index<2?'active-range':''}">㉑至㉕</th>${cell(0)}${cell(1)}</tr><tr><th scope="row" class="${f.index>=2?'active-range':''}">㉖至㉘</th>${cell(2)}${cell(3)}</tr></tbody></table></div>`;}
+function fillSelected(f){return Object.keys(f.marks[f.index]||{});}
+function fillSpan(part){const f=fillState(),t=fillTask(),marked=!!f.marks[f.index]?.[part.id],inRange=fillRangeIds(t).includes(part.id),bad=f.selectionChecked[f.index]&&marked&&(!inRange||t.distract[part.id]);return `<span class="span ${marked?'selected':''} ${bad?'fill-discard':''}" role="button" tabindex="0" aria-pressed="${marked}" data-action="span" data-id="${part.id}" id="span-${part.id}">${materialText(part,f.support[f.index]&&t.ids.includes(part.id)?markTerms(part.text,t.terms,'source-key'):esc(part.text))}</span>`;}
+function fillMission(f,t){return `<div class="fill-mission"><span>当前第 ${f.index+1} 空</span><strong>找 ${t.rangeText} 段中“${t.subject}”的${t.need}</strong><small>${f.index===0?'第一空完整引导：看清任务，再找信息。':'沿用上一空的方法；需要时再展开提示。'}</small></div>`;}
+function fillSelections(f,t){const selected=fillSelected(f);return selected.length?`<div class="fill-selected">${selected.map(id=>{const r=sourceRecord(id),bad=!fillRangeIds(t).includes(id),reason=bad?'不在本空指定段落范围内。':t.distract[id];return `<div class="selected-fragment ${f.selectionChecked[f.index]&&reason?'discarded':''}"><div><small>${esc(r?.label||id)}</small>${esc(r?.text||'')}</div>${btn('移除','fill-remove','small ghost',`data-id="${id}" aria-label="移除${esc(r?.label||'这处信息')}"`)}${f.selectionChecked[f.index]&&reason?`<p class="selection-reason">${esc(reason)}</p>`:''}</div>`;}).join('')}</div>`:'<div class="empty">尚未选取信息。点击原文中的句块即可圈选。</div>';}
+function fillContent(q,a,f){const t=fillTask();if(fillIsComplete()&&!f.reviewMode)return `<div class="feedback">四个空均已完成对照检查。分数由你对照参考要点自评。</div>${fillTable(a,f)}<div class="method-card"><span class="eyebrow">同类型题，下次也这样做</span><h3>表头定对象，范围找动作，照示例压缩表达。</h3><p>先确认“写谁、写什么、去哪里找”，再筛选原文。一个空包含几个动作，就按顺序保留必要要点；写完放回表格检查。</p></div><div class="fill-transfer"><h3>遇到另一种表格，换“要找的信息”</h3><p>情节表找人物动作；因果表分清原因与结果；特点表提炼共同特征。看表头、守范围、按类别整理的方法可以继续用。</p></div>${btn('回到本空修改','fill-reopen','small ghost')}`;
+ if(f.stage===1)return `${fillMission(f,t)}<div class="auto-circle-bar">${btn(f.schema?'✓ 表头、范围与示范已标出':'一键标出表头、范围与示范','fill-schema','accent')}<span>读懂表格怎么分类，先不急着写答案。</span></div>${fillTable(a,f)}<div class="fill-rule"><b>先回答三个问题</b><p>① 写谁？<strong>${t.subject}</strong>　② 写什么？<strong>${t.need}</strong><br>③ 去哪里找？<strong>${t.rangeText}段</strong></p><small>同一段落里有不同角色，不能看到动作就填；答案要放进对应的列。</small></div>`;
+ if(f.stage===2)return `${fillMission(f,t)}<div class="help-row">${btn(f.located[f.index]?'再次定位指定段落 ↗':'定位指定段落 ↗','fill-locate','blue small')}${btn(f.support[f.index]?'✓ 本空动作已摘取':'一键摘取本空动作','fill-auto','small')}</div><p class="task-help">在原文中点击句块，选取与当前主语和任务有关的信息。再次点击可取消。蓝色为已选，红色提示需要移除的信息。</p>${fillSelections(f,t)}<div class="help-row">${btn('核对信息筛选','fill-check-selection','small blue')}</div>${f.selectionChecked[f.index]?`<div class="feedback ${fillSelected(f).some(id=>!fillRangeIds(t).includes(id)||t.distract[id])?'warn':''}">${fillSelected(f).some(id=>!fillRangeIds(t).includes(id)||t.distract[id])?'先检查上面标红的信息：是否越过范围，或混入另一角色？':'继续检查是否覆盖当前任务。参考句块并非唯一切分，不凭选中数量判断答案是否正确。'}</div>`:''}${f.index===0||f.scaffold[f.index]?`<div class="fill-rule"><b>筛选口诀</b><p>主语一致，才往这一列放；只保留与本空任务有关的信息。</p><small>${t.prompt}</small></div>`:btn('我需要一点方法提示','fill-scaffold','small ghost')}`;
+ if(f.stage===3)return `${fillMission(f,t)}<div class="fill-process"><span>保留核心动作</span><i>→</i><span>补足必要信息</span><i>→</i><span>删去无关修饰</span></div>${fillSelections(f,t)}<div class="answer-field"><label for="fill-answer">把原文压缩成适合填入表格的表达</label><textarea id="fill-answer" data-fill-answer="${f.index}" placeholder="用自己的话概括，不必逐字照抄。">${esc(a.answers[f.index]||'')}</textarea></div><p class="task-help">表头已经交代主语，可用简洁动作短语；必要的先后、结果和语气不能删掉。</p>${f.index===0||f.scaffold[f.index]?`<div class="fill-chunks"><strong>需要时，用词块整理草稿</strong><p>选出应保留的信息，再自行改写；混入的其他角色动作或改变原意的信息要排除。</p><div>${t.chunks.map((chunk,i)=>`<button data-action="fill-chunk" data-index="${i}" aria-pressed="${!!f.chunks[f.index]?.[i]}" class="${f.chunks[f.index]?.[i]?'active':''}">${esc(chunk)}</button>`).join('')}</div>${btn('把选中信息放入草稿','fill-draft','small blue')}</div>`:btn('展开表达支架','fill-scaffold','small ghost')}`;
+ const answer=String(a.answers[f.index]||''),missing=t.concepts.filter(([label,words])=>!words.some(w=>answer.includes(w))).map(([label])=>label);
+ return `${fillMission(f,t)}${fillTable(a,f)}<h3 class="guided-section-title">放回原表，再逐项对照</h3><div class="fill-answer-compare"><section><strong>原文关键内容</strong>${t.ids.filter(id=>id!=='l25_a').map(id=>{const r=sourceRecord(id);return `<p><small>${r.label}</small>${markTerms(r.text,t.terms,'source-key')}</p>`;}).join('')}</section><section><strong>我的回答</strong><p class="student-answer">${esc(answer)}</p><strong>参考答案</strong><p>${esc(q.rubric[f.index].answer)}</p></section></div>${missing.length?`<div class="hint">表达自查线索：文字中未直接检出“${missing.join('、')}”的常见表述。请自行确认是否用其他方式表达；这不代表判错，也不据此自动扣分。</div>`:''}${f.index===3?'<div class="hint">注意原文是“想、要去帮忙”，不要把动作意图改成“已经帮它破壳”。</div>':''}<div class="fill-checklist"><h3>回表检查 · 四个问题</h3>${['主语一致：回答的是这一列的对象','范围正确：依据来自指定段落','要点齐全：必要动作、结果没有遗漏','表达合适：简洁，并与同列示范一致'].map((text,i)=>`<label><input type="checkbox" data-fill-check="${i}" ${f.checked[f.index]?.[i]?'checked':''}>${text}</label>`).join('')}<label class="fill-self-score"><input type="checkbox" data-check="${q.rubric[f.index].id}" ${a.checks[q.rubric[f.index].id]?'checked':''}>对照后，我认为本空已表达参考要点（自评1分）</label><small>同义表达可以成立，不要求与参考答案逐字一致。自评不等于正式阅卷评分。</small></div>${btn('修改这一空的回答','fill-edit','small ghost')}`;
+}
+function fillWork(q,a){return compactFillWork(q,a);}
+function setFillStage(stage){const a=qs('q17'),f=fillState();if(stage>=3&&!fillSelected(f).length){toast('先选择原文信息，或使用关键动作圈画。');return;}if(stage>=3&&fillSelected(f).some(id=>!fillRangeIds(fillTask()).includes(id)||fillTask().distract[id])){f.selectionChecked[f.index]=true;save();redrawTask();toast('先排除越界或属于其他角色的信息，再概括填空。');return;}if(stage===4&&!String(a.answers[f.index]||'').trim()){toast('先写出这一空的回答，再回表核对。');return;}f.stage=stage;save();render();if(stage>=2){locate(fillRangeIds(fillTask())[0]);}}
+function handleFillSpan(id){const f=fillState();if(f.stage!==2)return;f.marks[f.index]||={};if(f.marks[f.index][id])delete f.marks[f.index][id];else f.marks[f.index][id]=true;f.selectionChecked[f.index]=false;save();redrawTask();}
+function handleFillAction(action,el){const a=qs('q17'),f=fillState(),t=fillTask();switch(action){
+ case 'fill-blank':f.reviewMode=fillIsComplete();f.index=Number(el.dataset.index);f.stage=f.complete[f.index]?4:1;save();render();if(f.stage>=2)locate(fillRangeIds(fillTask())[0]);break;
+ case 'fill-schema':f.schema=true;save();redrawTask();break;
+ case 'fill-locate':f.located[f.index]=true;save();redrawTask();locate(fillRangeIds(t)[0]);break;
+ case 'fill-auto':f.marks[f.index]||={};for(const id of t.ids)f.marks[f.index][id]=true;f.support[f.index]=true;a.refs.fill=true;f.located[f.index]=true;save();redrawTask();locate(t.ids[0]);break;
+ case 'fill-remove':delete f.marks[f.index]?.[el.dataset.id];save();redrawTask();break;
+ case 'fill-check-selection':f.selectionChecked[f.index]=true;save();redrawTask();break;
+ case 'fill-scaffold':f.scaffold[f.index]=true;a.refs.fill=true;save();redrawTask();break;
+ case 'fill-chunk':f.chunks[f.index]||={};f.chunks[f.index][el.dataset.index]=!f.chunks[f.index][el.dataset.index];save();redrawTask();break;
+ case 'fill-draft':{const selected=Object.keys(f.chunks[f.index]||{}).filter(i=>f.chunks[f.index][i]).map(Number);if(!selected.length){toast('先选出要保留的词块。');return;}if(selected.some(i=>!t.keep.includes(i))){toast('有词块写了其他角色，或把动作意图写成已经完成，请再检查。');return;}a.answers[f.index]=selected.map(i=>t.chunks[i]).join('，');f.checked[f.index]={};f.complete[f.index]=false;delete a.checks[QUESTIONS.q17.rubric[f.index].id];a.submitted=false;a.reviewed=false;save();redrawTask();break;}
+ case 'fill-stage':setFillStage(Number(el.dataset.stage));break;
+ case 'fill-edit':f.complete[f.index]=false;a.submitted=false;a.reviewed=false;f.stage=3;f.checked[f.index]={};delete a.checks[QUESTIONS.q17.rubric[f.index].id];save();render();break;
+ case 'fill-reopen':f.complete[f.index]=false;a.submitted=false;a.reviewed=false;f.stage=3;f.checked[f.index]={};delete a.checks[QUESTIONS.q17.rubric[f.index].id];save();render();break;
+ case 'fill-next':if(f.stage===1){if(!f.schema){toast('先标出表头、范围和示范，读清本空任务。');return;}setFillStage(2);}else if(f.stage===2){const selected=fillSelected(f);if(!selected.length){toast('先在原文中圈选信息。');return;}if(selected.some(id=>!fillRangeIds(t).includes(id)||t.distract[id])){f.selectionChecked[f.index]=true;save();redrawTask();toast('先移除范围之外或属于其他角色的信息。');return;}setFillStage(3);}else if(f.stage===3)setFillStage(4);else{f.checked[f.index]={0:true,1:true,2:true,3:true};f.complete[f.index]=true;if(fillIsComplete()){a.submitted=true;a.reviewed=true;f.reviewMode=false;}else{f.index=FILL_TASKS.findIndex((_,i)=>!f.complete[i]);f.stage=1;}save();render();}break;
+ }}
+
+'use strict';
+const MATERIAL_CATEGORIES={practical:[['object','概念 / 对象'],['effect','功能 / 作用'],['data','时间 / 数据'],['limit','范围 / 限定']],literary:[['person','人物'],['action','事件 / 结果'],['feeling','情感 / 主旨'],['unusual','反常细节']]};
+const PRACTICAL_EFFECTS={p1_1_c:['存放和保管','文化种子基因库'],p1_2_a:['集图书馆、博物馆、档案馆、文化馆等各项功能为一体'],p1_2_c:['收集全、保护好、展示好','继续传承下去'],p2_1_a:['中华版本保藏传承体系'],p2_1_b:['规划协调职能','异地灾备中心','区域性版本资源聚集中心'],p2_2_a:['展示马克思主义中国化时代化的光辉历程'],p2_3_c:['讲好版本里的丝路故事','展现丝路文明'],p2_4_a:['寻迹江南文脉'],p2_5_a:['文明交流互鉴史'],p2_6_b:['讲好中国故事','展示中国形象'],p3_1_a:['数字化加工平台','线上展示平台'],p3_2_a:['数字技术让馆藏版本“活”了'],p3_2_b:['收藏、保护、利用与展示'],p3_2_c:['实物版本数字化','经典古籍活化','科技展陈','让文明成果走近大众'],p4_1_a:['以水克火'],p4_1_b:['中华文明传播','民族文脉绵延'],p4_2_a:['解读和展示博大精深的中华文明','促进文明交流互鉴'],p4_2_b:['赓续中华文脉','坚定文化自信','展示大国形象','推动文明对话','中外交流互鉴桥梁']};
+const LITERARY_ACTIONS={l1_c:['从桑葚树上摔了下来'],l1_d:['脚受伤了'],l1_f:['捡到了一颗那么大那么大的鸟蛋'],l2_b:['接过鸟蛋'],l3_c:['帮帮忙'],l4_a:['捧着蛋出去了','进来的时候空着手','揽在自己怀里'],l4_b:['伸手摸过去'],l5_a:['破壳而出','还不见动静','捧出'],l5_d:['放在自己胸前','时刻贴身温暖着它'],l7_e:['摸了摸胸前的那颗鸟蛋','还没有出生'],l8_a:['带到学校','鸟蛋摔坏'],l10_a:['轻微的响动','捧在手心里','微微起伏','它真的在动'],l11_b:['小生命在动'],l11_d:['叩击','冲撞'],l13_a:['吓了一跳','弹了起来'],l14_b:['手上还沾着细碎的菜叶'],l15_b:['捧起鸟蛋','举在奶奶的面前','抖个不停'],l16_a:['要破壳了'],l17_a:['直点头'],l18_a:['复归于平静'],l19_a:['去洗个手'],l20_a:['又叫了起来'],l21_b:['轻微撞击声'],l21_d:['搓了搓手','蹲了下来','轻轻地接过'],l22_a:['又不动了'],l23_a:['积蓄力量'],l24_b:['你盯着点'],l24_d:['准备一个家'],l25_a:['抱着一个白色的泡沫箱跑过来','一动不动地盯着'],l26_b:['用卵齿来顶破卵壳'],l27_b:['蛋壳裂了'],l27_d:['又顶了两下','裂纹未能继续扩大','蛋壳依旧闭合'],l28_a:['伸手就要去帮','顺着裂纹','打开一扇小小的窗'],l30_a:['轻轻捧起','举在自己的耳边','贴在自己的脸颊上'],l31_b:['晚上九点半出生','凭借着自己的力量','彻底啄破了蛋壳']};
+function materialState(){state.material||={};state.material[state.module]||={on:false,filter:'all'};return state.material[state.module];}
+function literalRanges(text,words,type,priority){const result=[];for(const word of words||[]){if(!word)continue;let start=0;while((start=text.indexOf(word,start))>=0){result.push({start,end:start+word.length,type,priority});start+=word.length;}}return result;}
+function materialRanges(part){const text=String(part.text),r=[];if(state.module==='practical'){
+ r.push(...literalRanges(text,['中国国家版本馆','文化种子基因库','中央总馆','西安分馆','杭州分馆','广州分馆','版本资源','版本馆','数字版本馆','版本','四库全书','共产党宣言','一总三分','七阁'],'object',1));
+ r.push(...literalRanges(text,PRACTICAL_EFFECTS[part.id],'effect',2));
+ for(const m of text.matchAll(/20\d{2}年(?:\d{1,2}月)?(?:全年)?|\d+(?:\.\d+)?(?:余|多)?(?:万册\/件|万册|万平方米|TB)|三百余个|千余个|开馆初期|开馆近四年来|截至|累计/g))r.push({start:m.index,end:m.index+m[0].length,type:'data',priority:3});
+ if(part.id.startsWith('tbl_'))for(const m of text.matchAll(/\d+(?:\.\d+)?(?:余)?/g))r.push({start:m.index,end:m.index+m[0].length,type:'data',priority:3});
+ r.push(...literalRanges(text,['古今中外','都纳入收藏范围','唯一没有中断','聚焦收藏主业','各有侧重','各具特色','均依山而建','其中','约','多语种','异地灾备','区域性'],'limit',4));
+ }else{
+ r.push(...literalRanges(text,LITERARY_ACTIONS[part.id],'action',1));
+ r.push(...literalRanges(text,['小黑颈鹤','黑颈鹤','多吉','奶奶','阿嬷啦','表姐','黑麻鸡','祖孙俩'],'person',2));
+ r.push(...literalRanges(text,['悬着的心放下了','又是欢喜，又是担忧','慈祥的光','老母亲','舍不得','不放心','愁坏了','简单快乐','多愁善感','心绪复杂','纤细而敏感','担心与期待','丰饶与美好','希望与未来','不是在孵蛋，而是在孵光','来自心灵的力量','柔软的心尖','生命最最柔软','很着急','它得靠自己破壳','往后的日子才满是吉祥'],'feeling',3));
+ if(['l7_d','l8_b','l29_b'].includes(part.id))r.push({start:0,end:text.length,type:'unusual',priority:4});
+ }return r;}
+function materialText(part,fallback){const m=materialState();if(!m.on)return fallback;const text=String(part.text),r=materialRanges(part);const points=[...new Set([0,text.length,...r.flatMap(x=>[x.start,x.end])])].sort((a,b)=>a-b);let out='',lastType=null,buffer='';const flush=()=>{out+=lastType?`<mark class="material-mark material-${lastType}" title="${esc(MATERIAL_CATEGORIES[state.module].find(x=>x[0]===lastType)?.[1]||'重点')}">${esc(buffer)}</mark>`:esc(buffer);buffer='';};for(let i=0;i<points.length-1;i++){const a=points[i],b=points[i+1],hit=r.filter(x=>x.start<=a&&x.end>=b).sort((x,y)=>y.priority-x.priority)[0];const type=hit&&(m.filter==='all'||m.filter===hit.type)?hit.type:null;if(type!==lastType){flush();lastType=type;}buffer+=text.slice(a,b);}flush();return out;}
+function materialToolbar(){const m=materialState();return `<div class="material-toolbar"><div>${btn(m.on?'✓ 已分类圈画全部重点':'一键分类圈画重点','material-toggle',m.on?'small primary':'small blue')}${m.on?btn('收起圈画','material-off','small ghost'):'<small>按体裁标出整篇重点</small>'}</div>${m.on?`<div class="material-categories" aria-label="重点分类">${[['all','全部'],...MATERIAL_CATEGORIES[state.module]].map(([id,label])=>`<button type="button" class="${m.filter===id?'active':''} material-chip-${id}" data-action="material-filter" data-id="${id}" aria-pressed="${m.filter===id}">${label}</button>`).join('')}</div>`:''}</div>`;}
+function materialClick(action,el){const m=materialState();if(action==='material-toggle'){m.on=true;m.filter='all';}else if(action==='material-off')m.on=false;else{m.on=true;m.filter=el.dataset.id;}save();redrawTask();}
+
+const RESPONSE_PLAN={
+ q15:{name:'材料概括简答',goal:'写出两项发言要点，每项都要有概括观点和材料解释。',limits:'综合四则材料；写两项；两个要点不要重复。',labels:['第一项：概括观点＋材料解释','第二项：另一维度的观点＋材料解释'],evidenceFields:[0,0,1,1],prompts:['这些事实共同说明什么价值？','这些事实还能说明什么不同的价值？'],method:'作用与意义题：先提取事实，再合并同类信息，分成不同维度，每项“概括＋解释”。'},
+ q18:{name:'心理描写赏析',goal:'解释划线句写出的心理，并联系前后文说明情感变化与表达效果。',limits:'以划线句为中心；联系上下文；不要把所有赏析公式机械写一遍。',labels:['写出什么心理，为什么会这样','表现怎样的情感或人物变化','联系上下文，需要说明什么作用'],evidenceFields:[0,1,2],prompts:['这组看似矛盾的想法说明什么？','前后文写出内心怎样的变化？','这种心理与后续行为有什么联系？'],method:'心理赏析题：从具体矛盾解释心理，再用前后文说明情感、变化与必要的结构作用。'},
+ q19:{name:'标题意蕴分析',goal:'联系全文解释“孵光”的不同含义，每一层都有具体文本支撑。',limits:'解释标题中的关键词；由具体事件联系人物与主旨；避免只写抽象赞美。',labels:['具体事件：字面上发生了什么','人物层面：寄托怎样的希望','主旨层面：体现怎样的成长'],evidenceFields:[0,1,2],prompts:['标题与什么具体事件相联系？','原文如何解释人物的希望？','经历使人物获得了什么？'],method:'标题意蕴题：从字面事件出发，联系人物情感与主旨，层层解释，层层有据。'}
+};
+function responseState(q=current()){const a=qs(q.id);a.response||={stage:a.submitted?4:1,taskRead:false,excerpts:{},notes:{},complete:!!a.reviewed};return a.response;}
+function responseContent(q,a,r){const plan=RESPONSE_PLAN[q.id];if(r.stage===1)return `<div class="fill-mission"><span>本题要完成的任务</span><strong>${plan.goal}</strong><small>${plan.limits}</small></div><div class="stem">${esc(q.stem)}${q.quote?`<div class="quote">赏析句：${esc(q.quote)}</div>`:''}</div><div class="response-task-parts">${plan.labels.map((label,i)=>`<section><b>0${i+1}</b><div><strong>${label}</strong><p>${plan.prompts[i]}</p></div></section>`).join('')}</div><div class="fill-rule"><b>先拆任务，再摘材料</b><p>明确写什么、写几项、从哪里找；按题干要求组织文字，明确每一项的答题任务。</p></div>`;
+ if(r.stage===2)return `<div class="fill-mission"><span>摘录与归类</span><strong>找到支撑每个要点的原文，再用自己的话解释它。</strong><small>点击定位并摘录，原文同步显示；摘录不等于最终答案。</small></div>${q.step2Evidences.map((ev,i)=>{const field=plan.evidenceFields[i];return `<article class="response-excerpt ${r.excerpts[i]?'saved':''}"><div><span>线索 ${i+1} → 要点 ${field+1}</span>${btn(r.excerpts[i]?'已摘录 · 再次定位':'定位并摘录原文','response-excerpt','small blue',`data-index="${i}"`)}</div>${r.excerpts[i]?ev.spanIds.map(id=>{const rec=sourceRecord(id);return `<p><small>${esc(rec.label)}</small>${esc(rec.text)}</p>`;}).join(''):'<p class="task-help">先回原文阅读，再归入对应的答题要点。</p>'}</article>`;}).join('')}<h3 class="guided-section-title">摘录之后，用一句话说清它说明什么</h3>${plan.labels.map((label,i)=>`<div class="answer-field"><label for="response-note-${i}">要点 ${i+1} · ${label}</label><textarea id="response-note-${i}" data-response-note="${i}" placeholder="${plan.prompts[i]}">${esc(r.notes[i]||'')}</textarea></div>`).join('')}`;
+ if(r.stage===3)return `<div class="fill-mission"><span>从材料到答案</span><strong>把摘录转化为分点表达。</strong><small>${plan.limits}</small></div>${plan.labels.map((label,i)=>`<section class="response-writing"><div class="response-note"><strong>要点 ${i+1} · 已整理的意思</strong><p>${esc(r.notes[i]||'尚未写概括，可返回上一步补充。')}</p>${r.notes[i]?btn('用这句概括起草回答','response-draft','small blue',`data-index="${i}"`):''}</div><div class="answer-field"><label for="response-answer-${i}">${label}</label><textarea id="response-answer-${i}" data-response-answer="${i}" placeholder="结合已摘录的原文，用完整语句写清这一点。">${esc(a.answers[i]||'')}</textarea></div></section>`).join('')}<div class="fill-rule"><b>写完检查</b><p>是否回应题干？每点有事实支撑吗？两点是否重复？有没有把原文没有的意思写进去？</p></div>`;
+ return `<div class="feedback">先看自己的表达，再对照参考要点。同义表述可以成立；不按关键词命中自动评分。</div>${q.rubric.map((item,i)=>`<section class="rubric"><strong>要点 ${i+1} · ${plan.labels[i]}</strong><div class="response-review-grid"><div><small>我的回答</small><p>${esc(a.answers[i]||'未填写')}</p></div><div><small>参考答案</small><p>${esc(item.answer)}</p></div></div><label class="check"><input type="checkbox" data-check="${item.id}" ${a.checks[item.id]?'checked':''}>我认为已表达这一要点（自评${item.pts}分）</label>${btn('回到支撑原文','locate','small blue',`data-ids="${item.focusSpan}"`)}</section>`).join('')}<div class="method-card"><span class="eyebrow">同类题，下次也这样想</span><h3>${plan.name}</h3><p>${plan.method}</p></div>${btn('返回修改回答','response-edit','small ghost')}`;
+}
+function responseWork(q,a){if(['q18','q19'].includes(q.id))return compactResponseWork(q,a);const r=responseState(q),titles=['拆清任务','摘录归类','组织答案','自查核对'];return `<main class="work response-work"><header class="work-head"><div class="head-title">${btn('← 目录','home','small ghost')}<span>${META[state.module].name}</span><span class="version">V5</span></div><div class="head-actions">${btn('本体裁怎么读','method','small blue')}${btn('训练复盘','report','small')}</div></header><nav class="stepnav fill-stepnav" aria-label="简答题四步训练">${titles.map((title,i)=>`<button type="button" data-action="response-stage" data-stage="${i+1}" class="${r.stage===i+1?'active':''}" ${r.stage===i+1?'aria-current="step"':''}><span class="n">0${i+1}</span><b>${title}</b></button>`).join('')}</nav><div class="work-grid"><section class="reading" aria-label="原文区"><div class="pane-head"><div><h2>《${META[state.module].title}》</h2><small>先摘取事实，再把事实组织成答案</small></div>${btn('回到开头','top','small ghost')}</div>${materialToolbar()}<div id="passage" class="passage">${passage()}</div></section><div class="resize-bar" tabindex="0" role="separator" aria-label="调整原文区高度，方向键可调整" aria-orientation="horizontal" aria-valuemin="22" aria-valuemax="57" aria-valuenow="${state.height}">拖动调整原文高度</div><section class="task" aria-label="简答训练区"><div class="pane-head"><div><h2>分点表达训练</h2><small>${q.typeLabel}</small></div><nav class="question-tabs">${META[state.module].ids.map(id=>`<button class="qtab ${id===q.id?'active':''} ${done(id)?'done':''}" data-action="question" data-id="${id}" aria-label="第${id.slice(1)}题">${id.slice(1)}${done(id)?'✓':''}</button>`).join('')}</nav></div><div id="task-scroll" class="task-scroll"><div class="task-title"><div><span class="eyebrow">${q.typeLabel}</span><h2>${titles[r.stage-1]}</h2></div><span class="task-number">${q.id.slice(1)}</span></div>${responseContent(q,a,r)}</div><footer class="task-footer"><small>第${r.stage}步 · ${storageOK?'自动保存进度':'暂时无法保存'}</small>${r.complete&&r.stage===4?btn(nextLabel(q),'next-question','accent'):btn(['读清任务，去摘录 →','归类好了，组织答案 →','写好了，自查核对 →','我已核对，完成本题 ✓'][r.stage-1],'response-next','primary')}</footer></section></div></main>`;}
+function setResponseStage(next){const q=current(),a=qs(),r=responseState(q),plan=RESPONSE_PLAN[q.id];if(next>=3&&!plan.labels.every((_,field)=>Object.keys(r.excerpts).some(i=>r.excerpts[i]&&plan.evidenceFields[i]===field))){toast('先为每个要点摘录至少一条原文依据。');return;}if(next>=4&&q.rubric.some((_,i)=>!String(a.answers[i]||'').trim())){toast('先完成各项回答，再展开参考答案。');return;}r.stage=next;if(next===4){a.submitted=true;a.reviewed=!!r.complete;}save();render();}
+function responseClick(action,el){const q=current(),a=qs(),r=responseState(q),plan=RESPONSE_PLAN[q.id];if(action==='response-next'){if(r.stage<4)setResponseStage(r.stage+1);else{r.complete=true;a.submitted=true;a.reviewed=true;save();redrawTask();}}else if(action==='response-stage')setResponseStage(Number(el.dataset.stage));else if(action==='response-edit'){r.stage=3;r.complete=false;a.submitted=false;a.reviewed=false;a.checks={};save();render();}else if(action==='response-draft'){const i=Number(el.dataset.index);if(String(a.answers[i]||'').trim()){toast('这一项已有回答，可在回答框继续修改。');return;}a.answers[i]=r.notes[i]||'';a.submitted=false;a.reviewed=false;r.complete=false;save();redrawTask();}else if(action==='response-excerpt'){const i=Number(el.dataset.index),ev=q.step2Evidences[i];r.excerpts[i]=true;a.focusIds=ev.spanIds;a.focusTerms=[];for(const id of ev.spanIds)a.evidence[id]=true;save();redrawTask();locate(ev.spanIds.join(','));}}
+
+'use strict';
+function compactQuestion(q){return ['q17','q18','q19'].includes(q.id);}
+function compactFillState(){const f=fillState(),a=qs('q17');if(!f.compactVersion){f.compactStep=f.stage>=3?2:1;f.compactChecks={};for(let i=0;i<4;i++)if(f.complete[i]&&String(a.answers[i]||'').trim())f.compactChecks[i]=a.answers[i];f.compactSummary=fillIsComplete()&&a.reviewed;f.compactVersion=1;}f.stage=f.compactStep===1?2:3;return f;}
+function compactFillChecked(){const f=compactFillState(),answer=String(qs('q17').answers[f.index]||'');return !!answer.trim()&&f.compactChecks[f.index]===answer;}
+function compactResponseState(q=current()){const r=responseState(q),a=qs(q.id);if(!r.compactVersion){r.compactStep=r.stage>=3?2:1;r.compactSnapshot=a.submitted?JSON.stringify(q.rubric.map((_,i)=>String(a.answers[i]||''))):null;r.compactVersion=1;}return r;}
+function compactResponseChecked(q=current()){return compactResponseState(q).compactSnapshot===JSON.stringify(q.rubric.map((_,i)=>String(qs(q.id).answers[i]||'')));}
+function compactHeader(q,body,footer,summary=false){const isFill=q.id==='q17',step=isFill?compactFillState().compactStep:compactResponseState(q).compactStep,detail=isFill?`当前第${fillState().index+1}空 · ${fillTask().rangeText}段`:'联系原文作答，参考要点在填写后展开';return `<main class="work compact-work ${isFill?'fill-work':''}"><header class="work-head"><div class="head-title">${btn('← 目录','home','small ghost')}<span>${isFill?'文学类 · 情节填表':META.literary.name}</span><span class="version">V5</span></div><div class="head-actions">${btn('本体裁怎么读','method','small blue')}${btn('训练复盘','report','small')}</div></header><nav class="stepnav compact-stepnav" aria-label="两步答题">${[['看任务 · 找依据','明确要求，定位原文'],['填写 · 对照核对','写清答案，再看参考']].map(([title,sub],i)=>`<button type="button" data-action="compact-stage" data-stage="${i+1}" class="${step===i+1?'active':''}" ${step===i+1?'aria-current="step"':''}><span class="n">0${i+1}</span><span><b>${title}</b><small>${sub}</small></span></button>`).join('')}</nav><div class="work-grid"><section class="reading" aria-label="原文区"><div class="pane-head"><div><h2>《孵光的多吉》</h2><small>${detail}</small></div>${btn(isFill?'定位本空 ↗':'回到开头',isFill?'fill-locate':'top','small blue')}</div>${materialToolbar()}<div id="passage" class="passage">${passage()}</div></section><div class="resize-bar" tabindex="0" role="separator" aria-label="调整原文区高度，方向键可调整" aria-orientation="horizontal" aria-valuemin="22" aria-valuemax="57" aria-valuenow="${state.height}">拖动调整原文高度</div><section class="task" aria-label="两步作答区"><div class="pane-head"><div><h2>第${q.id.slice(1)}题${isFill?' · 一空一任务':''}</h2><small>${q.typeLabel}</small></div><nav class="question-tabs" aria-label="题目切换">${META.literary.ids.map(id=>`<button class="qtab ${id===q.id?'active':''} ${done(id)?'done':''}" data-action="question" data-id="${id}" aria-label="第${id.slice(1)}题">${id.slice(1)}${done(id)?'✓':''}</button>`).join('')}</nav></div><div id="task-scroll" class="task-scroll"><div class="task-title"><div><span class="eyebrow">${isFill?`已完成 ${FILL_TASKS.filter((_,i)=>fillState().complete[i]).length}/4 空`:q.typeLabel}</span><h2>${summary?'四空完成，带走方法':step===1?'看清任务，找到依据':'填写答案，对照核对'}</h2></div><span class="task-number">${isFill?`${fillState().index+1}<small>/4</small>`:q.id.slice(1)}</span></div>${body}</div><footer class="task-footer"><small>只需两步 · 第${step}步<br>${storageOK?'自动保存进度':'暂时无法保存进度'}</small>${footer}</footer></section></div></main>`;}
+function compactFillReview(q,a,f){const t=fillTask(),i=f.index;return `<section class="compact-feedback"><div class="feedback">本空已填写。对照要点，确认主语、必要动作和结果是否完整。</div><div class="fill-answer-compare"><section><strong>我的回答</strong><p class="student-answer">${esc(a.answers[i])}</p></section><section><strong>参考答案</strong><p>${esc(q.rubric[i].answer)}</p></section></div><label class="compact-self-score"><input type="checkbox" data-check="${q.rubric[i].id}" ${a.checks[q.rubric[i].id]?'checked':''}>我认为本空已表达参考要点（自评1分）</label><p class="task-help">同义表达可以成立；自评不等于正式阅卷评分。${i===3?'注意保留“想、要”等动作意图，不能写成已经完成。':''}</p></section>`;}
+function compactFillWork(q,a){const f=compactFillState(),t=fillTask(),checked=compactFillChecked();if(f.compactSummary&&fillIsComplete()){return compactHeader(q,`<div class="feedback">四个空均已完成填写与对照。得分由你自行勾选要点记录。</div>${fillTable(a,f)}<div class="method-card"><span class="eyebrow">下次遇到同类题</span><h3>表头定对象，范围找动作，照示例压缩表达。</h3><p>写的是谁？依据在哪段？动作与必要结果是否完整？这三个问题可以直接用于同类填表题。</p></div>`,btn('进入第18题 →','next-question','accent'),true);}
+ const tabs=`<div class="fill-blank-tabs" aria-label="切换当前空格">${FILL_TASKS.map((_,i)=>`<button data-action="fill-blank" data-index="${i}" class="${i===f.index?'active':''} ${f.complete[i]?'done':''}">第${i+1}空 ${f.complete[i]?'✓':''}</button>`).join('')}</div>`;
+ const mission=`<div class="compact-mission"><strong>第${f.index+1}空：${t.subject}的${t.need}</strong><span>范围 ${t.rangeText}段 · ${t.prompt}</span></div>`;
+ let content;if(f.compactStep===1){f.schema=true;content=`${tabs}${mission}<details class="compact-details" ${f.index===0&&!fillSelected(f).length?'open':''}><summary>原题表格与已填示范</summary>${fillTable(a,f)}</details><div class="help-row">${btn('定位并摘取本空信息 ↗','fill-auto','accent small')}</div><p class="task-help">也可直接点击原文，保留属于当前主语的信息。</p>${fillSelections(f,t)}`;}else{content=`${tabs}${mission}<details class="compact-details"><summary>查看已找到的依据</summary>${fillSelections(f,t)}</details><div class="answer-field"><label for="fill-answer">用简洁的动作短语填写本空</label><textarea id="fill-answer" data-fill-answer="${f.index}" placeholder="只写这一列的对象；保留核心动作和必要结果。">${esc(a.answers[f.index]||'')}</textarea></div><p class="task-help">主语对，范围对，动作与结果不漏，就可以核对答案。</p>${checked?compactFillReview(q,a,f):''}`;}
+ const label=f.compactStep===1?'找到依据，填写答案 →':!checked?'核对并完成本空 ✓':fillIsComplete()?'查看四空总结 →':'完成本空，进入下一空 →';return compactHeader(q,content,btn(label,'compact-next','primary'));}
+function compactResponseReview(q,a){return `<section class="compact-feedback"><div class="feedback">对照参考要点，检查自己的表达；不按关键词命中自动评分。</div>${q.rubric.map((item,i)=>`<section class="rubric"><strong>要点 ${i+1}</strong><div class="response-review-grid"><div><small>我的回答</small><p>${esc(a.answers[i])}</p></div><div><small>参考答案</small><p>${esc(item.answer)}</p></div></div><label class="check"><input type="checkbox" data-check="${item.id}" ${a.checks[item.id]?'checked':''}>我认为已表达这一点（自评${item.pts}分）</label></section>`).join('')}<div class="method-card"><span class="eyebrow">带走一个方法</span><h3>${RESPONSE_PLAN[q.id].name}</h3><p>${RESPONSE_PLAN[q.id].method}</p></div></section>`;}
+function compactResponseWork(q,a){const r=compactResponseState(q),plan=RESPONSE_PLAN[q.id],checked=compactResponseChecked(q);let body;if(r.compactStep===1){body=`<div class="compact-mission"><strong>${plan.goal}</strong><span>${plan.limits}</span></div><div class="stem">${esc(q.stem)}${q.quote?`<div class="quote">赏析句：${esc(q.quote)}</div>`:''}</div><div class="help-row">${btn('一键展开全部依据','compact-all-evidence','small accent')}</div>${plan.labels.map((label,field)=>{const indexes=q.step2Evidences.map((_,i)=>i).filter(i=>plan.evidenceFields[i]===field);return `<article class="compact-evidence"><div><strong>要点${field+1} · ${label}</strong>${btn('定位原文 ↗','compact-locate-field','small blue',`data-field="${field}"`)}</div><p class="task-help">${plan.prompts[field]}</p>${indexes.filter(i=>r.excerpts[i]).map(i=>q.step2Evidences[i].spanIds.map(id=>{const rec=sourceRecord(id);return `<p class="compact-source"><small>${esc(rec.label)}</small>${esc(rec.text)}</p>`;}).join('')).join('')}</article>`;}).join('')}`;}else{body=`<div class="compact-mission"><strong>${plan.goal}</strong><span>直接分点填写；写完在本页核对，无需另做中间概括。</span></div>${plan.labels.map((label,i)=>`<div class="answer-field"><label for="compact-answer-${i}">${i+1}. ${label}</label><textarea id="compact-answer-${i}" data-compact-answer="${i}" placeholder="${plan.prompts[i]}">${esc(a.answers[i]||'')}</textarea></div>`).join('')}${checked?compactResponseReview(q,a):''}`;}
+ const label=r.compactStep===1?'看清了，填写答案 →':checked?(q.id==='q19'?'已核对，查看本篇复盘 →':'已核对，进入下一题 →'):'核对并完成本题 ✓';return compactHeader(q,body,btn(label,'compact-next','primary'));}
+function compactOpenStep(step){const q=current();if(q.id==='q17'){const f=compactFillState(),t=fillTask();if(step===2){if(!fillSelected(f).length){toast('先点击“定位并摘取本空信息”，或自己在原文中标出依据。');return;}if(fillSelected(f).some(id=>!fillRangeIds(t).includes(id)||t.distract[id])){f.selectionChecked[f.index]=true;save();redrawTask();toast('先移除范围之外或属于其他角色的信息。');return;}}f.compactStep=step;f.compactSummary=false;f.stage=step===1?2:3;}else compactResponseState(q).compactStep=step;save();redrawTask();const task=document.getElementById('task-scroll');if(task)task.scrollTop=0;}
+function compactSyncFill(){const a=qs('q17'),f=compactFillState();a.submitted=fillIsComplete();a.reviewed=a.submitted&&FILL_TASKS.every((_,i)=>f.compactChecks[i]===String(a.answers[i]||''));}
+function compactClick(action,el){const q=current(),a=qs();if(action==='compact-stage'){compactOpenStep(Number(el.dataset.stage));return;}if(q.id==='q17'){const f=compactFillState();if(action==='fill-blank'){f.index=Number(el.dataset.index);f.compactStep=f.complete[f.index]?2:1;f.compactSummary=false;save();render();return;}if(action==='compact-next'){if(f.compactStep===1){compactOpenStep(2);return;}if(!String(a.answers[f.index]||'').trim()){toast('先填写这一空，再核对参考答案。');return;}if(!compactFillChecked()){f.compactChecks[f.index]=String(a.answers[f.index]);f.complete[f.index]=true;compactSyncFill();save();redrawTask();document.querySelector('.compact-feedback')?.scrollIntoView({block:'nearest',behavior:'smooth'});return;}if(fillIsComplete())f.compactSummary=true;else{f.index=FILL_TASKS.findIndex((_,i)=>!f.complete[i]);f.compactStep=1;}save();render();}return;}
+ const r=compactResponseState(q),plan=RESPONSE_PLAN[q.id];if(action==='compact-all-evidence'||action==='compact-locate-field'){const selected=q.step2Evidences.map((_,i)=>i).filter(i=>action==='compact-all-evidence'||plan.evidenceFields[i]===Number(el.dataset.field));const ids=[];for(const i of selected){r.excerpts[i]=true;ids.push(...q.step2Evidences[i].spanIds);}a.focusIds=ids;a.focusTerms=[];for(const id of ids)a.evidence[id]=true;save();redrawTask();if(ids.length)locate(ids.join(','));return;}if(action==='compact-next'){if(r.compactStep===1){compactOpenStep(2);return;}if(q.rubric.some((_,i)=>!String(a.answers[i]||'').trim())){toast('先写完各项回答，再核对参考要点。');return;}if(!compactResponseChecked(q)){r.compactSnapshot=JSON.stringify(q.rubric.map((_,i)=>String(a.answers[i]||'')));a.submitted=true;a.reviewed=false;save();redrawTask();document.querySelector('.compact-feedback')?.scrollIntoView({block:'nearest',behavior:'smooth'});return;}a.reviewed=true;r.complete=true;save();const ids=META.literary.ids,index=ids.indexOf(q.id);if(index===ids.length-1){modal='report';renderModal();}else switchQ(ids[index+1]);}}
+function compactEdited(target){if(target.matches('[data-compact-answer]')){const a=qs(),r=compactResponseState();a.answers[target.dataset.compactAnswer]=target.value;a.checks={};a.submitted=false;a.reviewed=false;r.complete=false;r.compactSnapshot=null;}else if(currentId()==='q17'&&target.matches('[data-fill-answer]')){const f=compactFillState();delete f.compactChecks[f.index];f.compactSummary=false;}else return;document.querySelector('.compact-feedback')?.remove();const button=document.querySelector('[data-action="compact-next"]');if(button)button.textContent=currentId()==='q17'?'核对并完成本空 ✓':'核对并完成本题 ✓';save();}
+
+'use strict';
+const KEY='modern-reading-v5-20261210';
+const ORDER=Object.keys(QUESTIONS);
+const META={practical:{name:'实用类 · 非连续性文本',title:'版本馆材料',ids:['q12','q13','q14','q15'],points:13,desc:'四则材料＋统计表，练习信息筛选、比对与观点提炼。',route:['概括材料中心','带词找依据','逐项比差异'],methods:[['先给材料贴标签','每则材料用一句话概括中心，再想它们如何共同说明主题。先分清材料，再按题干回读。'],['定位后核对细节','带着题干关键词找句子。读表先看表头、单位和比较对象，再核对数据与时间。'],['比较表述的边界','逐项核对对象、范围、时间、数量、因果。选项出现“仅、每年、全部”等词，需要回原文确认。']],takeaway:'答案从材料中提取。先找对应信息，再比较表述；简答题把同类信息合并成不同维度。',source:'方法参考《阅读理解7.18》PDF 第70—71页（书内第64—65页），结合本篇题目改编。'},literary:{name:'文学类 · 叙事文本',title:'孵光的多吉',ids:['q16','q17','q18','q19'],points:17,desc:'31段叙事文本，练习情节梳理、心理赏析与标题意蕴。',route:['抓人物与事件','抓重点语段','追问反常细节'],methods:[['抓词组，串起故事','边读边圈人物、事件或状态、处境或结果，再关注反复出现的词与情感词。用“谁—经历什么—有什么变化”串起全文。'],['抓重点，精读证据','重点关注细节丰富、矛盾突出、情感集中、推动情节或体现人物的语段；结合题目判断哪些句段需要细读。'],['抓反常，追问原因','遇到看似矛盾、不合常理的言行，先说清矛盾在哪里，再联系上下文解释人物的心理、情感或成长。']],takeaway:'先读清人物经历和情感变化，再用具体语句说明判断。人物、情节与主旨需要相互印证。',source:'方法参考《阅读理解7.18》PDF 第7、9—10页（书内第1、3—4页），结合本篇题目改编。'}};
+const STRATEGY={
+ q12:['核对概念与限定词','对象是谁？范围多大？发生在什么时候？','核对范围与时间','“特指、仅、每年”都要逐个回原文核对，不能凭印象判断。'],
+ q13:['横向比较四馆信息','先看表头，再核对同一列的数据与各馆特色。','比较必须使用同一标准','比数量，要看相同单位；比特色，要对应同一座馆。'],
+ q14:['区分事实与推断','从材料能推出什么？推断有没有增加原文没有的条件？','推断也要有证据','合理推断需要已有信息支持，不能把“可能”说成“必然”。'],
+ q15:['跨材料合并同类项','先找建设的作用，再把相近信息归为不同维度。','两项要点要有区别','先写概括性观点，再用材料内容解释，不把同一意思拆成两点。'],
+ q16:['用情节校验人物理解','先确认发生了什么，再判断选项对人物心理与主旨的解释。','分析不能离开上下文','看似反常的行为，需要放进人物的经历和变化中理解。'],
+ q17:['按表头提取动作','先确认主语和段落范围，再把动作压缩成短语。','概括时守住主语','小黑颈鹤的动作与多吉的行为分开写，按段落顺序逐项提取。'],
+ q18:['抓反常，解释心理','明知奶奶更有经验，为什么仍不放心？再联系前后文。','心理赏析要说出原因','具体心理＋体现的情感或变化；结合题目与上下文判断是否需要说明结构作用。'],
+ q19:['从具体物象走向深层意义','“孵”指什么行为？“光”联系哪些经历、希望和成长？','标题意蕴要层层有据','由孵化生命的具体事件，联系人物希望与成长，避免只写抽象大词。']
+};
+const QUIZZES={practical:[['材料一的主要作用是什么？',['界定版本与版本馆，说明收藏传承','比较四馆建筑风格','介绍数字资源技术'],0],['核对四馆藏量时，先检查什么？',['哪个数字看起来最大','表头、单位和比较对象','选项的长短'],1]],literary:[['抓词组时，哪条阅读路线更有效？',['人物→经历→处境与情感变化','只数用了多少修辞','只读选项再猜主题'],0],['“明知奶奶更有经验，却起了疑心”，应先追问什么？',['奶奶是否真的不可靠','这组矛盾表现了多吉怎样的心理','这句话有多少个字'],1]]};
+function fresh(){return{view:'home',module:'practical',active:{practical:'q12',literary:'q16'},q:{},stars:{},overview:{},quiz:{},height:39};}
+let state=fresh(),storageOK=true,modal=null,brush='instr',feedback='',lastFocus=null;
+try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&saved.q&&saved.active){state={...fresh(),...saved};if(!META[state.module])state.module='practical';for(const m of Object.keys(META))if(!META[m].ids.includes(state.active[m]))state.active[m]=META[m].ids[0];state.height=Math.max(22,Math.min(57,Number(state.height)||39));state.view=state.view==='work'?'work':'home';}}catch(e){storageOK=false;}
+function qs(id=currentId()){if(!state.q[id])state.q[id]={step:1,tokens:{},evidence:{},hints:{},refs:{},answers:{},checks:{},choice:null,submitted:false,reviewed:false,attempts:[],verified:{}};return state.q[id];}
+function currentId(){return state.active[state.module];}function current(){return QUESTIONS[currentId()];}
+function esc(t){return String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){storageOK=false;}}
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.style.display='none',3400);}
+function done(id){return !!state.q[id]?.submitted;}function count(m){return META[m].ids.filter(done).length;}
+function score(m){return META[m].ids.reduce((n,id)=>{const a=qs(id),q=QUESTIONS[id];if(!a.submitted)return n;return n+(q.type==='mcq'?(a.choice===q.answer?q.points:0):q.rubric.reduce((s,r)=>s+(a.checks[r.id]?r.pts:0),0));},0);}
+function btn(label,action,cls='',extra=''){return `<button type="button" class="btn ${cls}" data-action="${action}" ${extra}>${label}</button>`;}
+function render(){const focus=document.activeElement?.id;document.documentElement.style.setProperty('--read-height',state.height+'vh');document.getElementById('app').innerHTML=state.view==='home'?home():work();if(modal)renderModal();if(focus)document.getElementById(focus)?.focus({preventScroll:true});}
+function home(){return `<main class="wrap"><header class="brandbar"><div class="brand"><span class="brandmark">阅</span>现代文阅读 · 方法训练 <span class="version">V5</span></div><span class="eyebrow">2026 广州中考 · 第12—19题</span></header><section class="hero"><div><span class="eyebrow">把“怎么想”，练成自己的方法</span><h1>现代文阅读，<br><em>练清每一步。</em></h1><p>从看懂题目，到找到证据，再到写清答案。<br>两类文本，两条方法路线，用同一套真题练习。</p></div><div class="hero-stamp"><small>每一个答案，都有来处。</small><strong>审清题目<br>找到依据<br>说清理由 ↗</strong><span>8 道真题 / 30 分 / 分步训练</span></div></section><div class="sectionbar"><h2>选一类文本，开始练习</h2><small>圈画提示词 → 定位原文 → 比对排坑</small></div><section class="module-grid">${Object.entries(META).map(([m,t],i)=>`<article class="module-card ${m}"><span class="module-number">0${i+1}</span><span class="tag">${t.name}</span><h2>《${t.title}》</h2><p>${t.desc}</p><div class="route">${t.route.map((s,j)=>`<span>0${j+1} ${s}</span>`).join('')}</div><div class="card-bottom"><small class="muted">第${m==='practical'?'12—15':'16—19'}题 · ${t.points}分</small>${btn(count(m)?'继续训练 →':'开始训练 →','start',m==='literary'?'accent':'primary',`data-module="${m}"`)}</div></article>`).join('')}</section><section class="home-progress">${Object.entries(META).map(([m,t])=>`<div><div class="sectionbar"><small>${t.name}　${count(m)}/4题完成</small>${btn('查看训练复盘','report','small ghost',`data-module="${m}"`)}</div><div class="mini-progress"><i style="width:${count(m)/4*100}%"></i></div></div>`).join('')}</section><div class="home-note"><span><strong>看得见的依据</strong>　一键圈画，逐项定位，横向比对</span><span><strong>再带走方法</strong>　每题结束提炼可复用的判断步骤</span><span><strong>自动记录</strong>　${storageOK?'同一浏览器可接着练':'当前浏览器无法保存进度，请保持页面打开'}</span></div><footer class="footer-note">文本与题目沿用 gimini V4；方法训练参考《阅读理解7.18》，按本篇题目改编。主观题采用参考答案对照与学生自评，分数为学习记录。 ${btn('重置 V5 记录','reset','small ghost')}</footer></main>`;}
+function work(){if(current().id==='q17')return fillWork(current(),qs());if(current().type!=='mcq')return responseWork(current(),qs());const q=current(),a=qs(),isMC=q.type==='mcq',titles=isGuided(q)?['一键圈画','定位与比对',isMC?'判断与排坑':'分点表达']:['审清题目','找到依据',isMC?'对照作答':'分点表达'],sub=['这题要我做什么？','原文哪里能支持？',isMC?'哪一处表述变了？':'把依据写成答案'];return `<main class="work"><header class="work-head"><div class="head-title">${btn('← 目录','home','small ghost')}<span>${META[state.module].name}</span><span class="version">V5</span></div><div class="head-actions">${btn('本体裁怎么读','method','small blue')}${btn('训练复盘','report','small')}</div></header><nav class="stepnav" aria-label="当前题训练步骤">${titles.map((t,i)=>`<button type="button" data-action="step" data-step="${i+1}" class="${a.step===i+1?'active':''}" ${a.step===i+1?'aria-current="step"':''}><span class="n">0${i+1}</span><span><b>${t}</b><small>${sub[i]}</small></span></button>`).join('')}</nav><div class="work-grid"><section class="reading" aria-label="原文区"><div class="pane-head"><div><h2>《${META[state.module].title}》</h2><small>${isGuided(q)?'点击右侧“定位原文”，此处同步突出对应证据':a.step===2?'点击原文句子选取依据，再到右侧核对':'原文可点选；文学类段落可加星标'}</small></div>${btn('回到开头','top','small ghost')}</div>${materialToolbar()}<div id="passage" class="passage">${passage()}</div></section><div class="resize-bar" tabindex="0" role="separator" aria-label="调整原文区高度，方向键可调整" aria-orientation="horizontal" aria-valuemin="22" aria-valuemax="57" aria-valuenow="${state.height}">拖动调整原文高度</div><section class="task" aria-label="分步训练区"><div class="pane-head"><div><h2>分步训练</h2><small>${q.typeLabel}</small></div><nav class="question-tabs" aria-label="题目切换">${META[state.module].ids.map(id=>`<button type="button" class="qtab ${id===q.id?'active':''} ${done(id)?'done':''}" data-action="question" data-id="${id}" aria-label="第${id.slice(1)}题${done(id)?'已完成':''}" ${id===q.id?'aria-current="true"':''}>${id.slice(1)}${done(id)?'✓':''}</button>`).join('')}</nav></div><div id="task-scroll" class="task-scroll"><div class="task-title"><div><span class="eyebrow">${q.typeLabel}</span><h2>${titles[a.step-1]}</h2></div><span class="task-number">${q.id.slice(1)}</span></div>${isGuided(q)&&a.step<3?'':`<div class="stem">${esc(q.stem)}${q.quote?`<div class="quote">赏析句：${esc(q.quote)}</div>`:''}</div><div class="method-strip"><strong>本题用法 · ${STRATEGY[q.id][0]}</strong><br>${STRATEGY[q.id][1]}</div>`}${a.step===1?step1(q,a):a.step===2?step2(q,a):step3(q,a)}</div><footer class="task-footer"><small>${storageOK?'进度已在本机记录':'进度暂时无法保存'} · ${count(state.module)}/4题</small>${a.step<3?btn(a.step===1?'圈好了，去找依据 →':isGuided(q)?'比对好了，去第三步 →':'找到依据，去作答 →','next-step','primary'):a.submitted?btn(a.reviewed?nextLabel(q):'已对照，记住方法 ✓',a.reviewed?'next-question':'review','accent'):btn(isMC?'提交我的选择':'提交并核对答案','submit','primary')}</footer></section></div></main>`;}
+function pspan(part){if(currentId()==='q17')return fillSpan(part);const a=qs(),classes=['span'];if(a.focusIds?.includes(part.id))classes.push('guided-focus');if(a.evidence[part.id]&&(!isGuided(current())||a.focusIds?.includes(part.id)))classes.push('selected');if(a.refs[2]&&current().step2Evidences.some(e=>e.spanIds.includes(part.id)))classes.push('reference');if(a.refs.coach&&state.module==='literary'&&LITERARY_REF_SPAN_TAGS[part.id])classes.push('coach-'+LITERARY_REF_SPAN_TAGS[part.id]);if(part.id==='l8_b')classes.push('underlined');return `<span role="button" tabindex="0" aria-pressed="${!!a.evidence[part.id]}" class="${classes.join(' ')}" data-action="span" data-id="${part.id}" id="span-${part.id}">${materialText(part,isGuided(current())&&a.focusIds?.includes(part.id)?markTerms(part.text,a.focusTerms||[],'source-key'):esc(part.text))}</span>`;}
+function para(p,index){return `<div class="para ${currentId()==='q17'&&index>=fillTask().range[0]&&index<=fillTask().range[1]?'fill-range':''}"><div class="para-num">${p.num}${state.module==='literary'?`<button class="star ${state.stars[index]?'on':''}" data-action="star" data-id="${index}" aria-label="${state.stars[index]?'取消':'添加'}第${index}段星标" aria-pressed="${!!state.stars[index]}">${state.stars[index]?'★':'☆'}</button>`:''}</div><p>${p.parts.map(pspan).join('')}</p></div>`;}
+function passage(){if(state.module==='literary')return `<h3>孵光的多吉（节选）</h3><div class="source">舒辉波</div>${LITERARY_PARAGRAPHS.map((p,i)=>para(p,i+1)).join('')}`;return `<p class="task-help">小文整理了“版本馆”相关材料，并进行了研究。</p>${PRACTICAL_MATERIALS.map(m=>`<article><h3>${m.label}</h3>${m.paragraphs.map(p=>para(p)).join('')}${m.tableAfterPara?`<div class="table-wrap"><table class="source-table"><caption>${esc(m.tableAfterPara.caption)}</caption><thead><tr>${m.tableAfterPara.headers.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${m.tableAfterPara.rows.map(r=>`<tr class="span ${qs().evidence[r.id]?'selected':''} ${qs().refs[2]&&current().step2Evidences.some(e=>e.spanIds.includes(r.id))?'reference':''}" role="button" tabindex="0" aria-pressed="${!!qs().evidence[r.id]}" data-action="span" data-id="${r.id}" id="span-${r.id}">${r.cells.map(c=>`<td>${materialText({id:r.id,text:c},esc(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:''}${(m.afterParagraphs||[]).map(p=>para(p)).join('')}<div class="source">${esc(m.credit)}</div></article>`).join('')}`;}
+function hintControls(step,a){const level=a.hints[step]||0;return `<div class="help-row">${btn(level?'再给一点提示':'给我一点提示','hint','small',`data-step="${step}" ${level>=2?'disabled':''}`)}${level?btn(a.refs[step]?'收起示范':'查看示范','reference','small ghost',`data-step="${step}"`):''}</div>${level?`<div class="hint"><small>${level===1?'提示 1 · 先想方向':'提示 2 · 缩小范围'}</small>${hintText(step,level)}</div>`:''}`;}
+function hintText(step,level){const q=current();if(step===1)return level===1?(q.type==='mcq'?'先找题干要求：选择“相符”还是“不相符”？再找对象和范围。':'先拆任务：答什么、依据哪部分内容、需要几个要点？') :esc(q.step1RefNote.replace(/^审题核心：/,''));if(step===2)return level===1?(state.module==='practical'?'先用题干中的对象定位对应材料，再检查前后句；图表信息要看表头和单位。':'结合题干指定的段落或语句，向前后寻找人物动作、心理与情感变化。'):q.step2Chips.map(esc).join('；');return level===1?STRATEGY[q.id][1]:(q.type==='mcq'?'将选项中的对象、范围、时间、数量逐项与依据句比较。':'先用简短词语列要点，再补具体依据。结合题意决定要点数量，不机械套用模板。');}
+function tokenStats(q,a){const tokens=q.step1Lines.flatMap(l=>l.tokens).filter(t=>t.ref);return {total:tokens.length,right:tokens.filter(t=>a.tokens[t.id]===t.ref).length};}
+function step1(q,a){if(isGuided(q))return guidedStep1(q,a);const tags={instr:'要求 / 指令',noun:'对象 / 定位',trap:'范围 / 限定'};return `<p class="task-help">先选一种画笔，再点击题干或选项中的词组。再次点击可取消。颜色用于整理判断方向。</p><div class="brushes">${Object.entries(tags).map(([k,t])=>`<button class="brush ${brush===k?'active':''}" data-action="brush" data-id="${k}" aria-pressed="${brush===k}"><span class="dot ${k}"></span>${t}</button>`).join('')}</div>${q.step1Lines.map(l=>`<div class="exam-line"><span class="exam-label">${l.label}</span>${l.tokens.map(t=>`<button class="token ${a.tokens[t.id]||''} ${a.refs[1]&&t.ref&&a.tokens[t.id]!==t.ref?'missed':''}" data-action="token" data-id="${t.id}" aria-label="${esc(t.text)}，${tags[a.tokens[t.id]]||'未圈画'}">${esc(t.text)}</button>`).join('')}</div>`).join('')}${btn('核对我的圈画','check-tokens','small blue')}${feedback?`<div class="feedback ${tokenStats(q,a).right<tokenStats(q,a).total?'warn':''}">${feedback}</div>`:''}${hintControls(1,a)}${a.refs[1]?`<div class="hint"><strong>圈画示范 · 虚线表示可补充或调整的位置</strong><p>${esc(q.step1RefNote)}</p>${q.step1Lines.map(l=>`<div class="exam-line"><span class="exam-label">${l.label}</span>${l.tokens.map(t=>`<span class="token ${t.ref||''}">${esc(t.text)}</span>`).join('')}</div>`).join('')}</div>`:''}`;}
+function evidenceStats(q,a){const ids=new Set(q.step2Evidences.flatMap(e=>e.spanIds));return {found:q.step2Evidences.filter(e=>e.spanIds.some(id=>a.evidence[id])).length,total:q.step2Evidences.length,extra:Object.keys(a.evidence).filter(id=>!ids.has(id)).length};}
+function step2(q,a){if(isGuided(q))return guidedStep2(q,a);const s=evidenceStats(q,a);return `<p class="task-help">在${matchMedia('(max-width:680px)').matches?'上方':'左侧'}原文中点击证据句，再点“核对依据”。一条依据可能需要结合前后句，示范位置仅供对照。</p><div class="evidence-counter"><span>已选 <strong>${Object.keys(a.evidence).length}</strong> 处原文</span>${btn('清空本题标记','clear-evidence','small ghost')}</div>${btn('核对依据','check-evidence','blue','style="margin-top:14px"')}${a.verified.evidence?`<div class="feedback ${s.found<s.total?'warn':''}">已覆盖参考证据组 ${s.found}/${s.total}。${s.extra?`另外 ${s.extra} 处未列入参考，请检查是否与题目相关；不代表一定无效。`:''}${s.found===s.total?'继续确认这些句子怎样支持判断。':'可以再找一找，或按需查看提示。'}</div>`:''}${hintControls(2,a)}${a.refs[2]?`<h3 style="font-size:14px;margin-top:18px">参考证据 · 点击定位后，读清上下文</h3>${q.step2Evidences.map((e,i)=>`<div class="evidence-item ${e.spanIds.some(id=>a.evidence[id])?'found':''}"><span><b>${String(i+1).padStart(2,'0')}</b>　${esc(e.label)}</span>${btn('定位','locate','small ghost',`data-ids="${e.spanIds.join(',')}"`)}</div>`).join('')}`:''}`;}
+function step3(q,a){return q.type==='mcq'?mcq(q,a):shortAnswer(q,a);}
+function mcq(q,a){if(isGuided(q))return guidedMcq(q,a);return `<p class="task-help">先根据证据作出判断。提交后，再逐项比较原文与选项。</p>${q.options.map(o=>`<button class="option ${a.choice===o.key?'selected':''} ${a.submitted?(o.key===q.answer?'correct':a.choice===o.key?'wrong':''):''}" data-action="choice" data-id="${o.key}" ${a.submitted?'disabled':''}><span class="letter">${o.key}</span><span>${esc(o.text)}</span></button>`).join('')}${a.submitted?`<div class="feedback ${a.choice===q.answer?'':'warn'}">${a.choice===q.answer?'本次判断正确。':'本次选择 '+esc(a.choice)+'，参考答案是 '+q.answer+'。'} 对照下面的依据，说明为什么选它。</div><h3 style="font-size:15px;margin:20px 0 12px">看清楚，差别在哪里</h3>${q.options.map(o=>comparison(o,a)).join('')}${btn('再试一次','retry','small ghost')}${takeaway(q,a)}`:hintControls(3,a)}`;}
+function highlighted(text,other){const words=['古今中外','特指古代','2025年全年','每年','约100TB','100TB','仅','全部','多于','少于','侧重','相同'];let s=esc(text);for(const w of words){if(s.includes(w)&&!other.includes(w))s=s.split(w).join(`<mark>${w}</mark>`);}return s;}
+function comparison(o,a){return `<details class="compare" ${a.choice===o.key?'open':''}><summary>${o.key} · ${esc(o.trapType)}</summary><div class="compare-head">${btn('回到依据句','locate','small blue',`data-ids="${Array.isArray(o.focusSpan)?o.focusSpan.join(','):o.focusSpan}"`)}</div><div class="compare-grid"><div><strong>原文依据</strong>${highlighted(o.origQuote,o.text)}</div><div><strong>选项表述</strong>${highlighted(o.text,o.origQuote)}</div></div><p class="diff-note">${esc(o.optDiff)}</p></details>`;}
+const FIELD_LABELS={q15:['要点一：概括观点，并结合材料分析','要点二：另一维度的观点与分析'],q18:['写出了怎样的心理与情感？','表现了怎样的人物变化？','结合上下文，还起到什么作用？'],q19:['联系孵化鸟蛋的具体事件','联系多吉的希望与未来','联系人物成长与文章主旨']};
+function field(q,a,i,label){return `<div class="answer-field"><label for="answer-${i}">${esc(label)}</label><textarea id="answer-${i}" data-field="${i}" placeholder="用自己的话写，尽量结合原文。">${esc(a.answers[i]||'')}</textarea></div>`;}
+function shortAnswer(q,a){let form;if(q.id==='q17'){form=`<div class="table-wrap"><table class="q17"><thead><tr><th scope="col" style="width:18%">段落</th><th scope="col" style="width:41%">小黑颈鹤的破壳动作</th><th scope="col" style="width:41%">多吉的相应行为</th></tr></thead><tbody><tr><td>⑩至⑳<br>示范</td><td>叩击，冲撞</td><td>喊奶奶，捧起鸟蛋，手抖个不停</td></tr>${[0,1].map(row=>`<tr><td>${row===0?'㉑至㉕':'㉖至㉘'}</td>${[0,1].map(col=>{const i=row*2+col;return `<td><label for="answer-${i}">（${i+1}）</label><textarea id="answer-${i}" data-field="${i}" aria-label="${esc(q.rubric[i].title)}" placeholder="按表头提取动作">${esc(a.answers[i]||'')}</textarea></td>`;}).join('')}</tr>`).join('')}</tbody></table></div>`;}else form=q.rubric.map((r,i)=>field(q,a,i,FIELD_LABELS[q.id][i])).join('');return `${!a.submitted?`<p class="task-help">按当前题型分点表达。下面的分栏是训练支架，完成后再与参考要点对照。</p>${form}${hintControls(3,a)}`:`<div class="feedback">已提交。请逐项对照自己的答案，再勾选真正表达完整的要点。系统不以关键词命中自动判分。</div>${q.rubric.map((r,i)=>`<div class="rubric"><div class="own"><small class="muted">我的回答 ${i+1}</small><br>${esc(a.answers[i]||'未填写')}</div><p><strong>参考要点</strong><br>${esc(r.answer)}</p><label class="check"><input type="checkbox" data-check="${r.id}" ${a.checks[r.id]?'checked':''}>我已表达这一要点（自评 ${r.pts}分）</label><div style="margin-top:12px">${btn('定位原文支撑','locate','small blue',`data-ids="${r.focusSpan}"`)}</div></div>`).join('')}<p class="task-help">自评不等于阅卷评分；存在不同表述时，可与老师讨论是否符合题意。</p>${btn('修改我的回答','edit-answer','small ghost')}${takeaway(q,a)}`}`;}
+function takeaway(q,a){return `<div class="method-card"><span class="eyebrow">这题带走一个方法</span><h3>${STRATEGY[q.id][2]}</h3><p>${STRATEGY[q.id][3]}</p></div><p class="task-help">${a.reviewed?'✓ 已完成对照。下次遇到同类题，再试着独立使用这个方法。':'读完对照后，点击下方“已对照，记住方法”，再进入下一题。'}</p>`;}
+function nextLabel(q){return META[state.module].ids.at(-1)===q.id?'查看本篇训练复盘 →':'进入下一题 →';}
+function openMethod(){modal='method';renderModal();}
+function renderModal(){if(modal!=='report'){if(state.module==='practical')renderPracticalGuide();else renderLiteraryGuide();return;}document.getElementById('modal')?.remove();lastFocus=document.activeElement;const t=META[state.module];let html;if(modal==='report'){const ids=t.ids,submitted=ids.filter(done),ind=ids.filter(id=>done(id)&&!qs(id).autoCircled&&!Object.values(qs(id).hints).some(Boolean)&&!Object.values(qs(id).refs).some(Boolean)).length;html=`<div class="modal-top"><div><span class="eyebrow">练完之后，看看自己怎么想</span><h2>《${t.title}》训练复盘</h2></div>${btn('关闭 ×','close-modal','small')}</div><div class="summary-row"><div class="summary-stat"><strong>${submitted.length}/4</strong>已提交题目</div><div class="summary-stat"><strong>${ind}</strong>未使用提示完成</div><div class="summary-stat"><strong>${score(state.module)}/${t.points}</strong>客观得分＋主观自评</div></div><p class="task-help">未使用提示仅表示本次没有展开帮助，不等于已经掌握。回看参考答案、使用提示后的训练也有价值。</p>${ids.map(id=>{const a=qs(id),s=a.autoCircled||Object.values(a.hints).some(Boolean)||Object.values(a.refs).some(Boolean);return `<div class="report-row"><div><strong>${QUESTIONS[id].numLabel} · ${STRATEGY[id][2]}</strong><small>${!a.submitted?'尚未完成':s?(a.autoCircled?'标准圈画辅助完成':'使用帮助后完成'):'未展开提示完成'}${a.submitted?` · ${a.reviewed?'已对照方法':'待对照方法'}`:''}</small></div>${btn('回到这题','question','small',`data-id="${id}"`)}</div>`;}).join('')}<div class="method-card"><span class="eyebrow">下一次怎么练</span><h3>先找依据，再检查自己的理由</h3><p>${t.takeaway}</p></div><p class="task-help">V5 的记录保存在当前浏览器。清理浏览器数据、换设备或换访问地址后不会自动同步。</p>`;}else{html=`<div class="modal-top"><div><span class="eyebrow">${t.name} · 阅读方法</span><h2>${state.module==='literary'?'先读懂人物，再答清问题。':'先分清材料，再核对信息。'}</h2></div>${btn('关闭 ×','close-modal','small')}</div><p>${t.takeaway}</p><div class="method-grid">${t.methods.map((m,i)=>`<article class="method-block"><span class="n">0${i+1}</span><h3>${m[0]}</h3><p>${m[1]}</p></article>`).join('')}</div><div class="coach-area"><h3>用本篇试一下 · 两个小判断</h3><p>把阅读方法放到具体文本中。可以先略读原文，再回来判断。</p>${QUIZZES[state.module].map((quiz,i)=>{const v=state.quiz[state.module]?.[i];return `<div class="coach-quiz"><strong>${i+1}. ${quiz[0]}</strong><div class="quiz-options">${quiz[1].map((op,j)=>`<button class="${v===j?(j===quiz[2]?'right':'error'):''}" data-action="quiz" data-quiz="${i}" data-id="${j}" aria-pressed="${v===j}">${esc(op)}</button>`).join('')}</div>${v!==undefined?`<div class="coach-result">${v===quiz[2]?'✓ 方向正确。':'再想一想：'+(state.module==='practical'?'先关注材料的主要内容和信息可比性。':'把人物经历与上下文联系起来。')}</div>`:''}</div>`;}).join('')}<label for="overview" style="font-size:12px;font-weight:700">${state.module==='literary'?'用一句话串联：谁，经历了什么，发生了怎样的变化？':'给材料贴标签：四则材料分别介绍什么，共同说明什么？'}</label><textarea id="overview" class="overview-input" placeholder="先写自己的阅读概括，系统会自动保留。">${esc(state.overview[state.module]||'')}</textarea><div class="help-row">${btn('看看本篇示范','coach-example','small blue')}</div>${qs().refs.coach?`<div class="hint">${state.module==='literary'?'示范：多吉捡到鸟蛋，在守护与孵化中经历担心和期待，见证小鹤破壳，也收获希望与成长。原文已用颜色示意人物、事件、情感和反常细节；这是一种读法，不能替代自己的理解。':'示范：材料一介绍概念和收藏；材料二介绍四馆布局、特色与作用；材料三介绍数字版本；材料四联系历史保藏与文化价值。四则材料共同呈现版本馆的文明传承与传播价值。'}</div>`:''}</div><div class="footer-note">${t.source} 这里呈现的是适用于本篇的阅读支架，答题仍需以题干和原文为准。</div>${btn('带着方法，开始本题 →','close-modal','primary')}`;}document.body.insertAdjacentHTML('beforeend',`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="${modal==='report'?'训练复盘':'本体裁阅读方法'}"><section class="modal-card">${html}</section></div>`);document.querySelector('#modal button')?.focus();}
+function closeModal(){modal=null;document.getElementById('modal')?.remove();if(lastFocus?.isConnected)lastFocus.focus();}
+function redrawTask(){const read=document.getElementById('passage')?.scrollTop||0,task=document.getElementById('task-scroll')?.scrollTop||0;render();const p=document.getElementById('passage'),t=document.getElementById('task-scroll');if(p)p.scrollTop=read;if(t)t.scrollTop=task;}
+function locate(ids){const first=ids.split(',').find(id=>document.getElementById('span-'+id));if(!first)return;const el=document.getElementById('span-'+first),container=document.getElementById('passage');container.scrollTo({top:container.scrollTop+el.getBoundingClientRect().top-container.getBoundingClientRect().top-container.clientHeight/3,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});ids.split(',').forEach(id=>{const e=document.getElementById('span-'+id);if(e){e.classList.add('flash');setTimeout(()=>e.classList.remove('flash'),1800);}});}
+function switchQ(id){if(!QUESTIONS[id])return;closeModal();state.module=QUESTIONS[id].module;state.active[state.module]=id;state.view='work';feedback='';save();render();}
+document.addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el||el.disabled)return;const action=el.dataset.action,a=qs(),q=current();if(action.startsWith('compact-')||(q.id==='q17'&&action==='fill-blank')){compactClick(action,el);return;}if(action.startsWith('material-')){materialClick(action,el);return;}if(action.startsWith('response-')){responseClick(action,el);return;}if(action.startsWith('fill-')){handleFillAction(action,el);return;}switch(action){
+case 'start':state.module=el.dataset.module;state.view='work';feedback='';save();render();openMethod();break;
+case 'home':state.view='home';feedback='';save();render();break;
+case 'question':switchQ(el.dataset.id);break;
+case 'method':openMethod();break;
+case 'report':if(el.dataset.module)state.module=el.dataset.module;modal='report';renderModal();break;
+case 'close-modal':closeModal();break;
+case 'step':a.step=Number(el.dataset.step);feedback='';save();render();break;
+case 'next-step':if(isGuided(q)&&a.step===1&&!a.autoCircled){toast('先点击“一键圈画标准提示词”。');return;}if(isGuided(q)&&a.step===2){if(q.type==='mcq'&&(!a.choice||!Object.keys(a.locatedLines||{}).some(i=>Number(i)>0))){toast('先定位并比对原文，再选一个答案。');return;}if(q.type!=='mcq'&&!Object.keys(a.locatedEvidences||{}).length){toast('先定位至少一条材料线索。');return;}}if(a.step===1&&!Object.keys(a.tokens).length&&!a.refs[1]){toast('先圈出题目要求或定位词，再进入下一步。');return;}if(!isGuided(q)&&a.step===2&&!Object.keys(a.evidence).length&&!a.refs[2]){toast('先在原文中选取依据；需要帮助时可展开提示。');return;}a.step++;feedback='';save();render();if(isGuided(q)&&a.focusIds?.length)locate(a.focusIds.join(','));break;
+case 'auto-circle':for(const line of q.step1Lines)for(const t of line.tokens)if(t.ref)a.tokens[t.id]=t.ref;a.autoCircled=true;save();redrawTask();break;
+case 'guided-locate':{const index=Number(el.dataset.index),key=q.step1Lines[index]?.label.match(/选项\s*([A-D])/)?.[1],meta=key?guidedMeta(q,key):null;let ids=meta?.ids||q.step2Evidences[0].spanIds;a.locatedLines||={};a.locatedLines[index]=true;a.focusIds=ids;a.focusTerms=meta?.source||[];for(const id of ids)a.evidence[id]=true;save();redrawTask();locate(ids.join(','));break;}
+case 'guided-evidence':{const index=Number(el.dataset.index),ids=q.step2Evidences[index].spanIds;a.locatedEvidences||={};a.locatedEvidences[index]=true;a.focusIds=ids;a.focusTerms=[];for(const id of ids)a.evidence[id]=true;save();redrawTask();locate(ids.join(','));break;}
+case 'guided-choice':a.choice=el.dataset.id;save();redrawTask();toast('已选择 '+a.choice+'，比对完成后进入第三步核对。');break;
+case 'all-traps':a.refs.traps=!a.refs.traps;save();redrawTask();break;
+case 'trap-locate':{const m=guidedMeta(q,el.dataset.id);a.focusIds=m.ids;a.focusTerms=m.source;save();redrawTask();locate(m.ids.join(','));break;}
+case 'brush':brush=el.dataset.id;redrawTask();break;
+case 'token':if(a.tokens[el.dataset.id]===brush)delete a.tokens[el.dataset.id];else a.tokens[el.dataset.id]=brush;feedback='';save();redrawTask();break;
+case 'check-tokens':{const s=tokenStats(q,a);a.verified.tokens=true;feedback=`参考圈画对应 ${s.right}/${s.total} 处。${s.right===s.total?'已抓住本题关键要求与定位词。':'圈画可以有不同切分；先确认是否读清要求、对象和范围，再按需看示范。'}`;save();redrawTask();break;}
+case 'hint':{const s=Number(el.dataset.step);a.hints[s]=Math.min(2,(a.hints[s]||0)+1);save();redrawTask();break;}
+case 'reference':{const s=Number(el.dataset.step);a.refs[s]=!a.refs[s];save();redrawTask();break;}
+case 'span':if(q.id==='q17'){handleFillSpan(el.dataset.id);break;}if(a.evidence[el.dataset.id])delete a.evidence[el.dataset.id];else a.evidence[el.dataset.id]=true;save();redrawTask();break;
+case 'star':state.stars[el.dataset.id]=!state.stars[el.dataset.id];save();redrawTask();break;
+case 'clear-evidence':a.evidence={};a.verified.evidence=false;save();redrawTask();break;
+case 'check-evidence':a.verified.evidence=true;save();redrawTask();break;
+case 'locate':locate(el.dataset.ids);break;
+case 'top':document.getElementById('passage').scrollTo({top:0,behavior:'smooth'});break;
+case 'choice':a.choice=el.dataset.id;save();redrawTask();break;
+case 'submit':if(q.type==='mcq'&&!a.choice){toast('先选择一个选项。');return;}if(q.type!=='mcq'&&q.rubric.some((r,i)=>!String(a.answers[i]||'').trim())){toast('请先完成各个答题栏，再提交核对。');return;}a.submitted=true;a.reviewed=false;if(q.type==='mcq')a.attempts.push(a.choice);save();redrawTask();setTimeout(()=>document.getElementById('task-scroll')?.querySelector('.feedback')?.scrollIntoView({block:'nearest',behavior:'smooth'}),50);break;
+case 'retry':a.submitted=false;a.reviewed=false;a.choice=null;save();redrawTask();break;
+case 'edit-answer':a.submitted=false;a.reviewed=false;a.checks={};save();redrawTask();break;
+case 'review':a.reviewed=true;save();redrawTask();toast('已记录。下次遇到同类题，试着独立使用这个方法。');break;
+case 'next-question':{const list=META[state.module].ids,i=list.indexOf(q.id);if(i===list.length-1){modal='report';renderModal();}else switchQ(list[i+1]);break;}
+case 'quiz':{if(!state.quiz[state.module])state.quiz[state.module]={};state.quiz[state.module][el.dataset.quiz]=Number(el.dataset.id);save();const scroll=document.querySelector('.modal-card').scrollTop;renderModal();document.querySelector('.modal-card').scrollTop=scroll;break;}
+case 'coach-example':a.refs.coach=true;save();const scroll=document.querySelector('.modal-card').scrollTop;const p=document.getElementById('passage');if(p){const top=p.scrollTop;p.innerHTML=passage();p.scrollTop=top;}renderModal();document.querySelector('.modal-card').scrollTop=scroll;break;
+case 'reset':if(confirm('只清除 V5 在当前浏览器里的训练记录，确定吗？')){state=fresh();save();render();}break;
+}});
+document.addEventListener('input',e=>{compactEdited(e.target);if(e.target.matches('[data-response-note]')){responseState().notes[e.target.dataset.responseNote]=e.target.value;save();}if(e.target.matches('[data-response-answer]')){const a=qs(),r=responseState();a.answers[e.target.dataset.responseAnswer]=e.target.value;a.submitted=false;a.reviewed=false;a.checks={};r.complete=false;save();}if(e.target.matches('[data-fill-answer]')){const f=fillState(),a=qs('q17');a.answers[f.index]=e.target.value;f.checked[f.index]={};f.complete[f.index]=false;delete a.checks[QUESTIONS.q17.rubric[f.index].id];a.submitted=false;a.reviewed=false;save();}if(e.target.matches('[data-field]')){qs().answers[e.target.dataset.field]=e.target.value;save();}if(e.target.id==='overview'){state.overview[state.module]=e.target.value;save();}});
+document.addEventListener('change',e=>{if(e.target.matches('[data-fill-check]')){const f=fillState();f.checked[f.index]||={};f.checked[f.index][e.target.dataset.fillCheck]=e.target.checked;save();}if(e.target.matches('[data-check]')){qs().checks[e.target.dataset.check]=e.target.checked;save();}});
+document.addEventListener('keydown',e=>{if(modal){if(e.key==='Escape'){closeModal();return;}if(e.key==='Tab'){const focusables=[...document.querySelectorAll('#modal button:not(:disabled),#modal textarea,#modal input,#modal [tabindex="0"]')];const first=focusables[0],last=focusables.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}}if(e.target.matches('.span')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.target.click();}if(e.target.matches('.resize-bar')&&['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();state.height=Math.max(22,Math.min(57,state.height+(e.key==='ArrowUp'?-2:2)));document.documentElement.style.setProperty('--read-height',state.height+'vh');e.target.setAttribute('aria-valuenow',state.height);save();}});
+let drag=null;
+document.addEventListener('pointerdown',e=>{if(!e.target.matches('.resize-bar'))return;drag={y:e.clientY,height:state.height};e.target.setPointerCapture(e.pointerId);});
+document.addEventListener('pointermove',e=>{if(!drag)return;state.height=Math.max(22,Math.min(57,drag.height+(e.clientY-drag.y)/innerHeight*100));document.documentElement.style.setProperty('--read-height',state.height+'vh');document.querySelector('.resize-bar')?.setAttribute('aria-valuenow',Math.round(state.height));});
+document.addEventListener('pointerup',()=>{if(drag){save();drag=null;}});document.addEventListener('pointercancel',()=>{drag=null;save();});
+render();
+
+/* Mobile presentation only. Answers, evidence and desktop workflows stay shared. */
+'use strict';
+const mobileMedia=matchMedia('(max-width:680px)');
+const mobileUI={collapsed:false,expanded:false,keyboard:false,positions:new Map(),key:null};
+function mobileKey(){return state.view==='work'?currentId():null;}
+function mobileRemember(){const key=mobileUI.key;if(!key)return;const p=document.getElementById('passage'),t=document.getElementById('task-scroll');if(p&&t)mobileUI.positions.set(key,{read:p.scrollTop,task:t.scrollTop,stage:document.querySelector('.stepnav .active')?.textContent});}
+function mobileViewport(){const vv=window.visualViewport;const keyboard=mobileMedia.matches&&/^(TEXTAREA|INPUT)$/.test(document.activeElement?.tagName||'')&&vv&&innerHeight-vv.height>120;mobileUI.keyboard=!!keyboard;document.documentElement.style.setProperty('--mobile-height',(vv?.height||innerHeight)+'px');document.body.classList.toggle('mobile-keyboard',!!keyboard);}
+function mobileDecorate(){const reading=document.querySelector('.reading');if(!reading)return;const header=reading.querySelector('.pane-head');if(!header.querySelector('[data-mobile="toggle"]'))header.insertAdjacentHTML('beforeend','<button type="button" class="btn small mobile-only mobile-read-toggle" data-mobile="toggle" aria-controls="passage"></button>');const toggle=header.querySelector('[data-mobile="toggle"]');toggle.textContent=mobileUI.collapsed?'展开原文':'收起';toggle.setAttribute('aria-expanded',String(!mobileUI.collapsed));document.querySelector('.work')?.classList.toggle('mobile-read-collapsed',mobileUI.collapsed);document.querySelector('.work')?.classList.toggle('mobile-read-expanded',mobileUI.expanded);const bar=document.querySelector('.resize-bar');if(bar&&!bar.querySelector('[data-mobile]'))bar.innerHTML='<span>拖动调整原文高度</span><button type="button" class="mobile-size-button" data-mobile="size">放大原文</button>';if(bar)bar.querySelector('button').textContent=mobileUI.expanded?'恢复高度':'放大原文';if(mobileMedia.matches){document.querySelectorAll('.pair-caption span').forEach(e=>e.textContent='↕ 原文与选项 · 就地对照');document.querySelectorAll('.guided-task-intro p').forEach(e=>{e.textContent=e.textContent.replace('展开左右对照','在本项下展开对照');});}mobileViewport();}
+const mobileOriginalRender=render;
+render=function(){mobileRemember();const previous=mobileUI.key;mobileOriginalRender();mobileUI.key=mobileKey();if(previous!==mobileUI.key){mobileUI.collapsed=false;mobileUI.expanded=false;}mobileDecorate();const saved=mobileUI.positions.get(mobileUI.key);if(saved){const p=document.getElementById('passage'),t=document.getElementById('task-scroll');if(p)p.scrollTop=saved.read;if(t&&saved.stage===document.querySelector('.stepnav .active')?.textContent)t.scrollTop=saved.task;}};
+document.addEventListener('click',e=>{const button=e.target.closest('[data-mobile]');if(button){e.preventDefault();e.stopImmediatePropagation();mobileRemember();if(button.dataset.mobile==='toggle'){mobileUI.collapsed=!mobileUI.collapsed;mobileUI.expanded=false;}else{mobileUI.expanded=!mobileUI.expanded;mobileUI.collapsed=false;}mobileDecorate();const saved=mobileUI.positions.get(mobileUI.key);if(saved)document.getElementById('passage').scrollTop=saved.read;return;}if(!mobileMedia.matches)return;const action=e.target.closest('[data-action]');if(action&&['guided-locate','trap-locate','compact-locate-field','fill-locate','fill-auto','locate','top'].includes(action.dataset.action)){mobileUI.collapsed=false;mobileUI.expanded=false;mobileDecorate();if(action.dataset.action==='guided-locate'){const card=document.querySelector(`.guided-line[data-line="${action.dataset.index}"]`),scroller=document.getElementById('task-scroll');if(card&&scroller)scroller.scrollTo({top:card.offsetTop-scroller.offsetTop-8,behavior:'smooth'});}}});
+document.addEventListener('focusin',e=>{if(mobileMedia.matches&&e.target.matches('textarea,input:not([type="checkbox"])')){mobileUI.collapsed=true;mobileUI.expanded=false;mobileDecorate();setTimeout(()=>{mobileViewport();if(e.target.isConnected)e.target.scrollIntoView({block:'nearest'});},180);}});
+document.addEventListener('focusout',()=>setTimeout(mobileViewport,80));
+window.visualViewport?.addEventListener('resize',mobileViewport);window.addEventListener('resize',mobileViewport);mobileMedia.addEventListener('change',()=>{mobileDecorate();});
+mobileUI.key=mobileKey();mobileDecorate();
+</script></body>
+</html>
