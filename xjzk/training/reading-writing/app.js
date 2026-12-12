@@ -24,7 +24,7 @@ const MASTERED_KEY = 'rw_supabase_mastered_cache_20260710';
 const PRACTICE_DONE_KEY = 'rw_supabase_completed_practice_cache_20260710';
 const PRACTICE_ATTEMPTS_KEY = 'rw_supabase_practice_attempts_20260828';
 const SUPABASE_CONFIG = {
-  url: 'https://gbjmylxohacppnybfssh.supabase.co',
+  url: (location.protocol === "file:" ? "https://gbjmylxohacppnybfssh.supabase.co" : location.origin + "/training-backend"),
   anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imdiam15bHhvaGFjcHBueWJmc3NoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI3MDA1NzgsImV4cCI6MjA5ODI3NjU3OH0.mz5srsxdbZa4__oqKjlcysWuDo00w7UQaV8n2VNP4eE'
 };
 const SYSTEM_TYPE = 'reading-writing';
@@ -638,7 +638,7 @@ function renderArticleList() {
         <div class="article-index">${String(index + 1).padStart(2, '0')}</div>
         <div class="article-main">
           <div class="article-badges">
-            ${officialYear ? `<span class="official-exam-badge">${officialYear} 新疆中考真题</span>` : ''}${article.source.includes('乌鲁木齐市第一中学') ? '<span class="latest-update-badge">20260913 更新</span>' : ''}
+            ${officialYear ? `<span class="official-exam-badge">${officialYear} 新疆中考真题</span>` : ''}${article.source === '2027年新疆中考英语一模模拟卷｜喀什古城' ? '<span class="latest-update-badge">20261212 更新</span>' : ''}
           </div>
           <strong>${escapeHtml(article.title)}</strong>
           <div class="article-detail-row">

@@ -53,6 +53,7 @@ let stageTabsBound = false;
       .sort((a, b) => {
         return getPassageGroupRank(a.item) - getPassageGroupRank(b.item)
           || getPassageTypeRank(a.item) - getPassageTypeRank(b.item)
+          || Number(b.item.importBatch === window.LATEST_IMPORT_BATCH) - Number(a.item.importBatch === window.LATEST_IMPORT_BATCH)
           || getUpdatedSourceRank(a.item.source) - getUpdatedSourceRank(b.item.source)
           || a.sourceIndex - b.sourceIndex;
       })
@@ -245,7 +246,7 @@ let stageTabsBound = false;
         <button type="button" class="catalog-row${finished ? ' is-done' : ''}" data-open-passage="${i}">
           <span class="catalog-index">${serial}</span>
           <span class="catalog-main">
-            <span class="catalog-badges">${officialBadge}${p.updateLabel ? `<span class="latest-update-badge">${escapeHtml(p.updateLabel)}</span>` : ""}</span>
+            <span class="catalog-badges">${officialBadge}${p.importBatch === window.LATEST_IMPORT_BATCH ? `<span class="latest-update-badge">${escapeHtml(window.LATEST_IMPORT_BATCH + " 更新")}</span>` : ""}</span>
             <strong>${escapeHtml(cleanTitle(p))}</strong>
             <span class="catalog-detail-row">
               <span class="row-meta" title="${escapeHtml(source)}">${escapeHtml(source)}</span>
