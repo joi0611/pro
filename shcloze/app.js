@@ -2243,6 +2243,9 @@ function updateHeroStats() {
   if (ks) ks.textContent = "每个知识点包含讲解和 5-10 道专项训练题。从具体技能开始，一道一道练透。覆盖 " + library.length + " 篇、共 " + totalQ + " 道空。";
   var sl = $("scopeLessons"); if (sl) sl.textContent = library.length;
   var sq = $("scopeQuestions"); if (sq) sq.textContent = totalQ;
+  /* 首页统计与题库同源：以后增删篇目不需要再手改 HTML 里的数字 */
+  var hl = $("homeLessonCount"); if (hl) hl.textContent = library.length;
+  var hq = $("homeQuestionCount"); if (hq) hq.textContent = totalQ;
   updateNavBadge();
 }
 
@@ -2751,21 +2754,23 @@ function planClueMatches(question, blankPos) {
   (question.clues || []).forEach(function (clue, clueIndex) {
     var targets = getClueSearchTargets(clue);
     if (!targets.length) return;
+    /* targets 已按长度降序：先试完整线索，再退到较短片段。
+     * 关键：一旦某个长度命中，就用它，不能再让更短的子串靠「离空格近」抢走高亮，
+     * 否则 "know other people's thoughts" 会被截成 "other people's"。 */
     var best = null;
-    targets.forEach(function (target) {
+    for (var ti = 0; ti < targets.length && !best; ti += 1) {
+      var target = targets[ti];
       var lowTarget = String(target || "").toLowerCase();
-      if (!lowTarget) return;
+      if (!lowTarget) continue;
       var from = 0, at;
       while ((at = lowFull.indexOf(lowTarget, from)) !== -1) {
         var end = at + target.length;
         from = end;
         if (full.slice(at, end).indexOf("__") >= 0) continue;        // 跨空格的匹配不作数
         var dist = blankDistance(at, end, blankPos);
-        if (!best || dist < best.dist || (dist === best.dist && (end - at) > (best.end - best.start))) {
-          best = { start: at, end: end, dist: dist };
-        }
+        if (!best || dist < best.dist) best = { start: at, end: end, dist: dist };
       }
-    });
+    }
     if (!best) return;
     /* 紧跟中文释义时（如 "mix water and flour (面粉)"）把释义一并纳入高亮，学生一眼看懂 */
     var gloss = /^\s*\([^)]{1,12}\)/.exec(full.slice(best.end, best.end + 16));
@@ -2827,8 +2832,11 @@ function getClueSearchTargets(clue) {
   if (!raw) return [];
   var cleaned = raw.replace(/["""]/g, "").replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim();
   var stopWords = new Set(["a","an","the","of","to","for","with","and","or","but","who","i","you","he","she","it","we","they","me","him","her","us","them","my","your","his","its","our","their","this","that","these","those","am","is","are","was","were","be","been","being","do","does","did"]);
+  /* 转折/因果等单个功能词本身就是线索（如第 29 题的 "But"），不能一律过滤掉 */
+  var logicMarkers = new Set(["but","however","although","though","yet","instead","therefore","thus","because","so","then","moreover","besides"]);
   var words = cleaned.match(/[A-Za-z]+(?:'[A-Za-z]+)?/g) || [];
-  if (words.length === 1 && stopWords.has(words[0].toLowerCase())) return [];
+  if (words.length === 1 && stopWords.has(words[0].toLowerCase()) &&
+      !logicMarkers.has(words[0].toLowerCase())) return [];
   var targets = [raw];
   var meaningful = words.filter(function (w) { return !stopWords.has(w.toLowerCase()); });
   for (var size = Math.min(4, meaningful.length); size >= 2; size -= 1) {

@@ -349,7 +349,7 @@ window.BUILTIN_LESSONS = [
         "options": ["speak", "warm", "shout", "talk"],
         "answer": "shout",
         "clues": ["Way to go Mikey", "both teams"],
-        "clueTypes": {"Way to go Mikey": "语境线索·直接复现", "begin to": "语法考点"},
+        "clueTypes": {"Way to go Mikey": "语境线索·直接复现", "both teams": "复现线索·同场复现"},
         "explanation": "原题44。begin to 后接动词原形，且后面是带感叹号的鼓励话语，说明是大声喊 shout。speak、talk 只表示说话，不能准确体现现场为Mikey欢呼的动作。",
         "collocation": "开始大声喊",
         "collocationType": "固定搭配·结构骨架",

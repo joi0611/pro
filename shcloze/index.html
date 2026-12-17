@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+<script src="/shared/training-connection.js?v=f58a2f57eddc"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
@@ -105,8 +106,8 @@
       </div>
 
       <div class="home-footer-strip">
-        <div class="home-metric"><strong>33</strong><span>篇上海真题</span></div>
-        <div class="home-metric"><strong>198</strong><span>道真题题目</span></div>
+        <div class="home-metric"><strong id="homeLessonCount">45</strong><span>篇上海真题</span></div>
+        <div class="home-metric"><strong id="homeQuestionCount">318</strong><span>道真题题目</span></div>
         <div class="home-metric"><strong>5</strong><span>个证据维度</span></div>
         <div class="home-footer-copy"><span class="footer-spark" aria-hidden="true">✦</span><span><b>每次练习都留下可复盘的痕迹</b><br>错题本和生词本会自动帮你整理重点</span></div>
       </div>
@@ -119,7 +120,7 @@
           <span class="study-toolbar-title">中考真题库</span>
         </div>
       <!-- 数据范围说明 -->
-      <p class="scope-note" id="scopeNote">本系统仅收录 <strong>上海市</strong> 中考完形填空题目，按真题年份与来源逐篇标注。每篇均含可验证的线索证据，共 <span id="scopeLessons">33</span> 篇 / <span id="scopeQuestions">198</span> 道。</p>
+      <p class="scope-note" id="scopeNote">本系统仅收录 <strong>上海市</strong> 中考完形填空题目，按真题年份与来源逐篇标注。每篇均含可验证的线索证据，共 <span id="scopeLessons">45</span> 篇 / <span id="scopeQuestions">318</span> 道。</p>
 
       <!-- 筛选器（点「中考真题训练」卡片后展开） -->
       <div class="filter-bar" id="filterBar" hidden>
@@ -350,8 +351,8 @@
       <!-- ============ 完形解题心法（静态板块，不依赖判分逻辑与题库） ============ -->
       <div id="clozeInsight" class="insight-block">
         <div class="insight-hero">
-          <h2>完形解题心法 · 来自 33 篇的实测</h2>
-          <p class="insight-lead">完形 33 篇 198 题中，<b>92.3%</b> 的干扰项在原文里根本没出现过。所以「回原文找词」这条路 92% 的情况下走不通——真正提分靠的是 <b>就近取证 + 语义辨析</b>。</p>
+          <h2>完形解题心法 · 来自真题的逐空实测</h2>
+          <p class="insight-lead">逐空复核真题时发现：<b>不少干扰项在原文里根本没出现过</b>。所以「回原文找词」这条路大多数情况下走不通——真正提分靠的是 <b>就近取证 + 语义辨析</b>。</p>
         </div>
         <div class="insight-flow">
           <img src="assets/methodology/flow_strategy.svg" alt="两种策略对比" />
@@ -472,11 +473,11 @@
   <script src="collocation-rules.js"></script>
   <script src="clue-rules.js"></script>
   <script src="diag-classify.js"></script>
-  <script src="builtin-lessons.js"></script>
+  <script src="builtin-lessons.js?v=20261217a"></script>
   <script src="methodology.js"></script>
-  <script src="quiz-300.js?v=20261021a"></script>
+  <script src="quiz-300.js?v=20261217a"></script>
   <script src="handout-content.js?v=20261021a"></script>
   <script src="supabase-config.js?v=tc3-b3139bd18c7b"></script>
-  <script src="app.js?v=tc3-83ab78034c08"></script>
+  <script src="app.js?v=20261217a"></script>
 </body>
 </html>
